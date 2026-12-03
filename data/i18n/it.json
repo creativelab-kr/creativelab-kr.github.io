@@ -394,6 +394,13 @@
    "pitch": "Ora, luogo, meteo e la tua nota finiscono su ogni foto, e la verifica mostra se una foto è cambiata dopo.",
    "summary": "Un'app che applica a ogni foto di lavoro l'ora e il luogo, per registri di cantiere, ispezioni, pulizie, gestione immobili e visite sul campo. Ogni foto riceve ora, data, coordinate GPS, meteo e una nota, e l'app non permette di cambiare ora o luogo. Scegli una foto per vedere se questo telefono l'ha scattata e se è cambiata da allora, confrontando l'impronta del file (SHA-256) con il registro delle foto. La verifica funziona solo sul telefono che ha scattato la foto. Senza registrazione né pubblicità; foto e registro restano sul tuo telefono.",
    "why": "L'app non permette di cambiare ora o luogo di una foto. Una posizione simulata, o un'ora precedente alla foto prima, viene annotata sulla foto, e senza posizione non si ipotizza nulla."
+  },
+  "91": {
+   "title": "Lanewise: Permit Test Prep",
+   "headline": "Ogni risposta cita il manuale del tuo stato.",
+   "pitch": "Esercitati con l'esame teorico del tuo stato nel suo formato e scopri la probabilità di superarlo oggi.",
+   "summary": "Un'app per prepararsi all'esame teorico della patente (permit test) in California, Texas, Florida e New York, ciascuno con il proprio archivio di domande e il proprio formato d'esame. Tutte le domande sono scritte a partire dal manuale del conducente dello stato e la spiegazione indica la sezione e la pagina del manuale; ogni archivio è stato ricontrollato con il manuale, domanda per domanda. Le domande sbagliate tornano poco prima che le dimentichi, le simulazioni hanno lo stesso numero di domande e la stessa soglia di superamento dell'esame dello stato, e un indicatore di preparazione stima la probabilità di superare l'esame oggi in base alle risposte recenti. L'interfaccia è in inglese o coreano e le domande sono in inglese, come nell'esame vero. Senza account, senza pubblicità, senza tracciamento; funziona offline e i progressi restano sul telefono. Un'app di studio indipendente, non collegata ad alcun ente governativo.",
+   "why": "Ogni domanda è scritta a partire dal manuale del conducente dello stato, indica sezione e pagina ed è stata ricontrollata con il manuale. Senza account, senza pubblicità, senza tracciamento."
   }
  },
  "categories": {

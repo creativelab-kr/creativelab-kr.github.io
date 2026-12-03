@@ -394,6 +394,13 @@
    "pitch": "La hora, el lugar, el clima y tu nota se añaden a cada foto, y la verificación muestra si una foto cambió después.",
    "summary": "Una app que marca las fotos de trabajo con la hora y el lugar, para registros de obra, inspecciones, limpieza, gestión de inmuebles y visitas de campo. Cada foto recibe la hora, la fecha, las coordenadas GPS, el clima y una nota, y la app no tiene forma de cambiar la hora ni el lugar. Elige una foto para ver si este teléfono la tomó y si cambió después, comparando la huella del archivo (SHA-256) con el registro de fotos. La verificación solo funciona en el teléfono que tomó la foto. Sin registro ni anuncios; las fotos y el registro se quedan en tu teléfono.",
    "why": "La app no tiene forma de cambiar la hora ni el lugar de una foto. Una ubicación simulada, o una hora anterior a la de la foto previa, se anota en la foto, y si no hay ubicación, no se adivina nada."
+  },
+  "91": {
+   "title": "Lanewise: Permit Test Prep",
+   "headline": "Cada respuesta cita el manual de tu estado.",
+   "pitch": "Practica el examen teórico de tu estado con su propio formato y mira tu probabilidad de aprobar hoy.",
+   "summary": "Una app para preparar el examen teórico de la licencia de conducir (permit test) en California, Texas, Florida y Nueva York, cada uno con su propio banco de preguntas y formato de examen. Todas las preguntas están escritas a partir del manual del conductor del estado y la explicación indica la sección y la página del manual; cada banco se revisó de nuevo con el manual, pregunta por pregunta. Las preguntas falladas vuelven justo cuando estás por olvidarlas, los simulacros tienen el mismo número de preguntas y la misma nota de aprobado que el examen del estado, y un indicador de preparación estima tu probabilidad de aprobar hoy a partir de tus respuestas recientes. La interfaz está en inglés o coreano y las preguntas están en inglés, como en el examen real. Sin cuenta, sin anuncios, sin seguimiento; funciona sin conexión y tu progreso se queda en tu teléfono. Una app de estudio independiente, sin relación con ningún organismo gubernamental.",
+   "why": "Cada pregunta se escribió a partir del manual del conductor del estado, indica la sección y la página y se revisó de nuevo con el manual. Sin cuenta, sin anuncios, sin seguimiento."
   }
  },
  "categories": {

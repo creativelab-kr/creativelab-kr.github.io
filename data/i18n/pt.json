@@ -394,6 +394,13 @@
    "pitch": "Hora, local, clima e a sua nota entram em cada foto, e a verificação mostra se uma foto mudou depois.",
    "summary": "Um app que marca fotos de trabalho com hora e local, para registros de obra, inspeções, limpeza, administração de imóveis e visitas de campo. Cada foto recebe hora, data, coordenadas GPS, clima e uma nota, e o app não tem como alterar a hora nem o local. Escolha uma foto para ver se este telefone a tirou e se ela mudou desde então, comparando a impressão digital do arquivo (SHA-256) com o registro de fotos. A verificação só funciona no telefone que tirou a foto. Sem cadastro nem anúncios; as fotos e o registro ficam no seu telefone.",
    "why": "O app não tem como alterar a hora nem o local de uma foto. Um local simulado, ou uma hora anterior à da foto anterior, é anotado na foto, e se não houver local, nada é presumido."
+  },
+  "91": {
+   "title": "Lanewise: Permit Test Prep",
+   "headline": "Cada resposta cita o manual do seu estado.",
+   "pitch": "Pratique a prova teórica do seu estado no formato dela e veja sua chance de passar hoje.",
+   "summary": "Um app para se preparar para a prova teórica da carteira de motorista (permit test) na Califórnia, no Texas, na Flórida e em Nova York, cada um com seu próprio banco de questões e formato de prova. Todas as questões são escritas a partir do manual do motorista do estado e a explicação mostra a seção e a página do manual; cada banco foi conferido de novo com o manual, questão por questão. As questões erradas voltam quando você está prestes a esquecê-las, os simulados têm o mesmo número de questões e a mesma nota de aprovação da prova do estado, e um indicador de preparo estima sua chance de passar hoje com base nas respostas recentes. A interface está em inglês ou coreano e as questões estão em inglês, como na prova real. Sem conta, sem anúncios, sem rastreamento; funciona offline e seu progresso fica no seu celular. Um app de estudo independente, sem ligação com nenhum órgão do governo.",
+   "why": "Cada questão é escrita a partir do manual do motorista do estado, mostra a seção e a página e foi conferida de novo com o manual. Sem conta, sem anúncios, sem rastreamento."
   }
  },
  "categories": {
