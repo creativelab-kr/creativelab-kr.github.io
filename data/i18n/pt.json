@@ -398,7 +398,7 @@
   "91": {
    "title": "Lanewise: Permit Test Prep",
    "headline": "Cada resposta cita o manual do seu estado.",
-   "pitch": "Pratique a prova teórica do seu estado no formato dela e veja sua chance de passar hoje.",
+   "pitch": "Pratique a prova teórica do seu estado no formato dela e veja uma estimativa da sua chance de passar hoje.",
    "summary": "Um app para se preparar para a prova teórica da carteira de motorista (permit test) na Califórnia, no Texas, na Flórida e em Nova York, cada um com seu próprio banco de questões e formato de prova. Todas as questões são escritas a partir do manual do motorista do estado e a explicação mostra a seção e a página do manual; cada banco foi conferido de novo com o manual, questão por questão. As questões erradas voltam quando você está prestes a esquecê-las, os simulados têm o mesmo número de questões e a mesma nota de aprovação da prova do estado, e um indicador de preparo estima sua chance de passar hoje com base nas respostas recentes. A interface está em inglês ou coreano e as questões estão em inglês, como na prova real. Sem conta, sem anúncios, sem rastreamento; funciona offline e seu progresso fica no seu celular. Um app de estudo independente, sem ligação com nenhum órgão do governo.",
    "why": "Cada questão é escrita a partir do manual do motorista do estado, mostra a seção e a página e foi conferida de novo com o manual. Sem conta, sem anúncios, sem rastreamento."
   }
