@@ -401,6 +401,13 @@
    "pitch": "Esercitati con l'esame teorico del tuo stato nel suo formato e scopri una stima della probabilità di superarlo oggi.",
    "summary": "Un'app per prepararsi all'esame teorico della patente (permit test) in California, Texas, Florida e New York, ciascuno con il proprio archivio di domande e il proprio formato d'esame. Tutte le domande sono scritte a partire dal manuale del conducente dello stato e la spiegazione indica la sezione e la pagina del manuale; ogni archivio è stato ricontrollato con il manuale, domanda per domanda. Le domande sbagliate tornano poco prima che le dimentichi, le simulazioni hanno lo stesso numero di domande e la stessa soglia di superamento dell'esame dello stato, e un indicatore di preparazione stima la probabilità di superare l'esame oggi in base alle risposte recenti. L'interfaccia è in inglese o coreano e le domande sono in inglese, come nell'esame vero. Senza account, senza pubblicità, senza tracciamento; funziona offline e i progressi restano sul telefono. Un'app di studio indipendente, non collegata ad alcun ente governativo.",
    "why": "Ogni domanda è scritta a partire dal manuale del conducente dello stato, indica sezione e pagina ed è stata ricontrollata con il manuale. Senza account, senza pubblicità, senza tracciamento."
+  },
+  "92": {
+   "title": "WHV Pass: Working Holiday Prep",
+   "headline": "The working holiday countries open to your age.",
+   "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
+   "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
+   "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
   }
  },
  "categories": {

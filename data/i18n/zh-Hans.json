@@ -401,6 +401,13 @@
    "pitch": "按各州不同的考试形式练习笔试，并查看今天通过概率的估计。",
    "summary": "用于准备美国加利福尼亚、得克萨斯、佛罗里达和纽约州驾照笔试（permit test）的应用，各州有各自的题库和考试形式。所有题目都根据各州驾驶员手册编写，解析中标明手册的章节和页码，题库还逐题与手册重新核对过。答错的题会在快要忘记时再次出现，模拟考试的题数和及格线与该州考试一致，并根据最近的作答估算今天通过的概率。界面支持英文或韩文，题目与真实考试一样为英文。无需注册，无广告，无追踪，可离线使用，学习记录只保存在手机上。这是独立的学习应用，与任何政府机构无关。",
    "why": "每道题都根据所在州的驾驶员手册编写，标明章节和页码，并与手册重新核对过。无需注册，无广告，无追踪。"
+  },
+  "92": {
+   "title": "WHV Pass: Working Holiday Prep",
+   "headline": "The working holiday countries open to your age.",
+   "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
+   "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
+   "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
   }
  },
  "categories": {
