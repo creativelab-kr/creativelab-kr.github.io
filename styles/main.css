@@ -866,6 +866,8 @@ a { color: inherit; text-decoration: none; }
 }
 .footer-social a:hover, .footer-social a:focus-visible { color: #2563eb; background: rgba(37, 99, 235, .08); }
 .footer-links a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+/* 학교·학원 안내는 한국어 전용 — 다른 언어 화면에서는 숨김 */
+html:not([lang="ko"]) .footer-edu { display: none; }
 
 /* ---------- 알림 ---------- */
 .toast {
