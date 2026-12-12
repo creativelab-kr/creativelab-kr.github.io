@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="../assets/brand/symbol.svg" type="image/svg+xml">
+    <link rel="icon" href="../assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png" sizes="180x180">
+    <meta name="description" content="크리에이티브랩이 AI로 직접 만든 장르별 음악을 「오늘의 노래」 앱에서 들을 수 있습니다.">
+    <meta name="author" content="CreativeLab">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="장르별 AI 음악 — 오늘의 노래">
+    <meta property="og:description" content="크리에이티브랩이 AI로 직접 만든 장르별 음악을 「오늘의 노래」 앱에서 들을 수 있습니다.">
+    <meta property="og:url" content="https://creativelabai.kr/music/">
+    <meta property="og:image" content="https://creativelabai.kr/assets/brand/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>장르별 AI 음악 — 오늘의 노래</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css"></noscript>
+    <link rel="stylesheet" href="../styles/main.css">
+    <style>
+        .ops { padding-block: var(--sp-7) var(--sp-8); }
+        .ops-wrap { max-width: 760px; }
+        .ops h1 { margin: 0 0 var(--sp-4); font-size: clamp(1.75rem, 5vw, 2.5rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.2; color: var(--text); }
+        .ops h2 { margin: var(--sp-7) 0 var(--sp-3); font-size: 1.5rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.3; color: var(--text); }
+        .ops p, .ops li { font-size: var(--fs-body); line-height: 1.7; color: var(--text-mid); }
+        .ops p { margin: 0 0 var(--sp-3); }
+        .ops ul { margin: 0 0 var(--sp-3); padding-left: 1.4em; }
+        .ops li + li { margin-top: var(--sp-2); }
+        .ops strong { color: var(--text); font-weight: 600; }
+        .ops-lead { font-size: 1.1875rem; line-height: 1.65; color: var(--text); }
+        .ops-cta { margin-top: var(--sp-4); display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="../" class="brand" aria-label="CreativeLab 홈">
+                <img class="brand-mark" src="../assets/brand/symbol.svg" width="28" height="28" alt="">
+                <span class="brand-word"><b>Creative</b>Lab</span>
+                <span class="brand-tag">Ideas to Reality</span>
+            </a>
+        </div>
+    </nav>
+
+    <main id="main" class="ops">
+        <div class="container ops-wrap">
+            <h1>장르별 AI 음악 — 오늘의 노래</h1>
+            <p class="ops-lead">크리에이티브랩이 AI로 직접 만든 음악을 장르별로 모았습니다. 「오늘의 노래」 앱에서 들을 수 있습니다.</p>
+
+            <h2>장르</h2>
+            <ul>
+                <li><strong>캐럴</strong> — 겨울 저녁에 어울리는 포근한 캐럴</li>
+                <li><strong>인디 K팝</strong> — 서울의 하루를 담은 인디 팝</li>
+                <li><strong>클래식</strong> — 공부하거나 쉴 때 듣기 좋은 잔잔한 곡</li>
+            </ul>
+            <p id="genreNote" hidden></p>
+
+            <h2>알아 두세요</h2>
+            <ul>
+                <li>이 곡들은 AI로 만들었고, 크리에이티브랩이 직접 만든 곡입니다.</li>
+                <li>새 곡은 장르마다 꾸준히 추가됩니다.</li>
+                <li>앱의 'AI 음악' 장르 듣기는 앱 업데이트로 추가됩니다. 업데이트 전에는 앱의 날씨·기분 노래 추천을 쓸 수 있습니다.</li>
+            </ul>
+
+            <p class="ops-cta">
+                <a id="iosBtn" class="btn btn-primary" href="https://apps.apple.com/app/id6785766359?pt=129098724&amp;ct=music-web&amp;mt=8">App Store에서 받기</a>
+                <a id="andBtn" class="btn" href="https://play.google.com/store/apps/details?id=com.creativelab.todays_song&amp;referrer=utm_source%3Dmusic-web">Google Play에서 받기</a>
+            </p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-text">&copy; 2026 CreativeLab</p>
+            <nav class="footer-links" aria-label="바깥 링크">
+                <a href="../">CreativeLab 홈</a>
+                <a href="../privacy.html">개인정보 처리방침</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        // ?ct=yt-<장르> 를 스토어 링크의 유입 표시로 넘긴다(영문 소문자·숫자·하이픈만, 40자까지). 개인정보는 다루지 않는다.
+        (function () {
+            var m = /[?&]ct=([a-z0-9-]{1,40})/.exec(location.search);
+            if (!m) return;
+            var ct = m[1];
+            document.getElementById('iosBtn').href = 'https://apps.apple.com/app/id6785766359?pt=129098724&ct=' + ct + '&mt=8';
+            document.getElementById('andBtn').href = 'https://play.google.com/store/apps/details?id=com.creativelab.todays_song&referrer=' + encodeURIComponent('utm_source=' + ct);
+            var names = { carol: '캐럴', kpop: '인디 K팝', classic: '클래식', rock: '락', ballad: '발라드' };
+            var g = ct.replace(/^yt-/, '');
+            if (names[g]) { var n = document.getElementById('genreNote'); n.textContent = names[g] + ' 채널에서 오셨군요. 앱에서 ' + names[g] + ' 장르를 골라 들어 보세요.'; n.hidden = false; }
+        })();
+    </script>
+</body>
+</html>

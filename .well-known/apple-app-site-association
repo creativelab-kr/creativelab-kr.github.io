@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3W3B8Z5C65.com.creativelab.todaysSong"
+        ],
+        "components": [
+          {
+            "/": "/music",
+            "comment": "AI 음악 랜딩"
+          },
+          {
+            "/": "/music/*"
+          }
+        ]
+      }
+    ]
+  }
+}
