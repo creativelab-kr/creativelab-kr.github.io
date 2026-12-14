@@ -35,10 +35,7 @@
       <li><strong>60분 끝의 군주</strong><span>60분을 버티면 군주와 엔딩이 기다려요</span></li>
     </ul>
     <figure class="play">
-      <video controls playsinline preload="none" poster="../media/gameplay-poster-ko.jpg" width="1280" height="576" aria-label="게임 플레이 영상">
-        <source src="../media/gameplay-ko.mp4" type="video/mp4">
-      </video>
-      <figcaption>플레이 영상 · 70초 · 소리가 나요</figcaption>
+      <a class="yt" href="https://www.youtube.com/watch?v=NtNGIz2oSfY" data-yt="NtNGIz2oSfY" data-title="게임 플레이 영상" aria-label="게임 플레이 영상 재생(YouTube)" target="_blank" rel="noopener"><img src="../media/gameplay-poster-ko.jpg" alt="" width="1280" height="576" loading="lazy" decoding="async"><span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></a>
     </figure>
     <div class="shots" tabindex="0" aria-label="게임 화면">
       <img src="../img/lw-ko-01.jpg" alt="무리 속에서 버티는 화면" loading="lazy" width="1000" height="461">
@@ -66,10 +63,15 @@ function ui(){var on=!a.paused;b.setAttribute('aria-pressed',on?'true':'false');
 function play(){var p=a.play();if(p)p.catch(ui)}
 a.addEventListener('play',ui);a.addEventListener('pause',ui);
 b.addEventListener('click',function(){if(a.paused){off=false;try{localStorage.removeItem(K)}catch(e){}play()}else{off=true;try{localStorage.setItem(K,'off')}catch(e){}a.pause()}});
-function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
+function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.yt,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
 if(!off){play();document.addEventListener('pointerdown',first,true);document.addEventListener('keydown',first,true)}
 var held=false;function chk(){var loud=[].some.call(document.querySelectorAll('video'),function(v){return !v.paused&&!v.muted});if(loud){if(!a.paused){held=true;a.pause()}}else if(held&&!off){held=false;play()}}
 document.querySelectorAll('video').forEach(function(v){['play','pause','volumechange','ended'].forEach(function(n){v.addEventListener(n,chk)})});
-addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script>
+document.addEventListener('lw-yt',function(){held=false;if(!a.paused)a.pause()});
+addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script><script>document.addEventListener('click',function(e){var y=e.target.closest&&e.target.closest('a.yt[data-yt]');if(!y)return;e.preventDefault();
+var d=document.createElement('div');d.className='yt on';var f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(y.dataset.yt)+'?autoplay=1&rel=0&playsinline=1';f.title=y.dataset.title||'';
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+d.appendChild(f);y.replaceWith(d);document.dispatchEvent(new Event('lw-yt'))});</script>
 </body>
 </html>

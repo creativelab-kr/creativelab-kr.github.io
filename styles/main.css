@@ -1166,3 +1166,13 @@ html:not([lang="ko"]) .footer-edu { display: none; }
     /* 76px 고정 폭은 큰 글자에서 한 글자씩 끊긴다 → 글자 크기에 비례(보통 글자 14px에서 약 76px로 같음). */
     .nav-link { max-width: 5.43em; }
 }
+
+/* Lostward 플레이 영상(유튜브): 누르기 전엔 그림만 */
+.lw-film .yt { position: relative; display: block; width: 100%; aspect-ratio: 1280 / 576; overflow: hidden; margin-top: clamp(20px, 3vw, 32px); border-radius: var(--radius-lg); background: #0d1222; }
+.lw-film .yt img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.lw-film .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lw-film .yt-btn { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; background: rgba(13, 18, 34, .72); color: #fff; transition: transform .2s ease, background .2s ease; }
+.lw-film .yt-btn svg { width: 34px; height: 34px; margin-left: 4px; }
+.lw-film .yt:hover .yt-btn, .lw-film .yt:focus-visible .yt-btn { transform: scale(1.06); background: rgba(13, 18, 34, .88); }
+.lw-film .yt:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .lw-film .yt-btn { transition: none; } }

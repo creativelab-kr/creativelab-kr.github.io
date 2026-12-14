@@ -1022,8 +1022,9 @@ function gamePage(category) {
             <section class="lw-sec lw-film" id="lwFilm" aria-labelledby="lwFilmH">
                 <h2 class="lw-h" id="lwFilmH">${escapeHtml(t('lw_film_h'))}</h2>
                 <p class="lw-sub">${escapeHtml(t('lw_film_s'))}</p>
-                <video controls playsinline preload="none" poster="${pick(g.filmPoster)}" width="1280" height="576" aria-label="${escapeHtml(t('lw_video'))}">
-                    <source src="${pick(g.film)}" type="video/mp4"></video>
+                ${g.yt ? `<a class="yt" href="https://www.youtube.com/watch?v=${pick(g.yt)}" data-yt="${pick(g.yt)}" data-title="${escapeHtml(t('lw_video'))}" aria-label="${escapeHtml(t('lw_video'))} (YouTube)" target="_blank" rel="noopener"><img src="${pick(g.filmPoster)}" alt="" width="1280" height="576" loading="lazy" decoding="async"><span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></a>`
+                    : `<video controls playsinline preload="none" poster="${pick(g.filmPoster)}" width="1280" height="576" aria-label="${escapeHtml(t('lw_video'))}">
+                    <source src="${pick(g.film)}" type="video/mp4"></video>`}
             </section>
             ${novel ? `<section class="lw-sec lw-story">
                 <img src="${encodeURI(g.novel)}" alt="${escapeHtml(novel.alt || '')}" width="1200" height="750" loading="lazy" decoding="async">
@@ -1078,9 +1079,9 @@ function setupGamePage(root) {
     const watch = root.querySelector('[data-lw-watch]'), film = root.querySelector('#lwFilm');
     if (watch && film) watch.addEventListener('click', () => {
         film.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
-        const v = film.querySelector('video');
+        const v = film.querySelector('video'), y = film.querySelector('a.yt');
         if (loop) loop.pause();
-        v.play().catch(() => {});
+        if (v) v.play().catch(() => {}); else if (y) y.click();
     });
 }
 
@@ -1343,7 +1344,7 @@ function escapeHtml(text) {
 function getDefaultCategories() {
     // data/categories.json 과 같은 내용. 그 파일을 고치면 여기도 같이 고친다.
     return [
-        {"id": "lostward", "group": "domain", "name": "Lostward", "vision": "잃어버린 것은, 이 마을 아래로.", "lede": "길 잃은 사람들이 도착하는 마을의 이야기. 생존 액션 게임 Lostward와 소설 「문 아래의 발소리」로 이어지는 크리에이티브랩의 세계입니다.", "image": "assets/areas/lostward.webp", "site": {"ko": "/lostward/", "other": "/lostward/en/"}, "game": {"logo": "assets/lostward/logo.webp", "loop": "assets/lostward/teaser.mp4", "loopPoster": "assets/lostward/teaser-poster.webp", "film": {"ko":"lostward/media/gameplay-ko.mp4","other":"lostward/media/gameplay-en.mp4"}, "filmPoster": {"ko":"lostward/media/gameplay-poster-ko.jpg","other":"lostward/media/gameplay-poster-en.jpg"}, "hl": {"ko": "assets/lostward/hl-ko-", "other": "assets/lostward/hl-en-"}, "novel": "assets/works/lostward-novel.webp", "story": {"ko": "/lostward/story/#sample", "other": "/lostward/en/story/#sample"}}},
+        {"id": "lostward", "group": "domain", "name": "Lostward", "vision": "잃어버린 것은, 이 마을 아래로.", "lede": "길 잃은 사람들이 도착하는 마을의 이야기. 생존 액션 게임 Lostward와 소설 「문 아래의 발소리」로 이어지는 크리에이티브랩의 세계입니다.", "image": "assets/areas/lostward.webp", "site": {"ko": "/lostward/", "other": "/lostward/en/"}, "game": {"logo": "assets/lostward/logo.webp", "loop": "assets/lostward/teaser.mp4", "loopPoster": "assets/lostward/teaser-poster.webp", "film": {"ko":"lostward/media/gameplay-ko.mp4","other":"lostward/media/gameplay-en.mp4"}, "yt": {"ko":"NtNGIz2oSfY","other":"94vYhZ1_-4o"}, "filmPoster": {"ko":"lostward/media/gameplay-poster-ko.jpg","other":"lostward/media/gameplay-poster-en.jpg"}, "hl": {"ko": "assets/lostward/hl-ko-", "other": "assets/lostward/hl-en-"}, "novel": "assets/works/lostward-novel.webp", "story": {"ko": "/lostward/story/#sample", "other": "/lostward/en/story/#sample"}}},
         {"id": "ai", "group": "domain", "name": "AI · 인프라", "vision": "지능을, 손안에.", "lede": "인식과 추론이 기기 안에서 일어납니다. 연결이 끊겨도 생각은 멈추지 않고, 당신의 말과 사진은 당신 곁에 남습니다.", "image": "assets/areas/ai.webp"},
         {"id": "platform", "group": "domain", "name": "플랫폼 · 서비스", "vision": "보이지 않는 곳까지, 단단하게.", "lede": "사람과 사람, 조직 안의 일을 잇는 바탕. 화면 뒤의 구조까지 같은 기준으로 다듬습니다.", "image": "assets/areas/platform.webp"},
         {"id": "fintech", "group": "domain", "name": "핀테크 · 투자", "vision": "숫자를, 읽히게.", "lede": "시세와 가계의 숫자를 누구나 읽을 수 있는 모양으로. 계산은 정확하게, 설명은 간결하게.", "image": "assets/areas/fintech.webp"},
@@ -1522,3 +1523,17 @@ if (document.readyState === 'loading') {
 } else {
     initializeApp();
 }
+
+// 유튜브 플레이 영상: 누르면 그 자리에 youtube-nocookie 재생기를 넣는다(누르기 전에는 그림만, 외부 요청 없음).
+document.addEventListener('click', (e) => {
+    const y = e.target.closest && e.target.closest('a.yt[data-yt]');
+    if (!y) return;
+    e.preventDefault();
+    const d = document.createElement('div'); d.className = 'yt on';
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(y.dataset.yt) + '?autoplay=1&rel=0&playsinline=1';
+    f.title = y.dataset.title || '';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    d.appendChild(f); y.replaceWith(d);
+});

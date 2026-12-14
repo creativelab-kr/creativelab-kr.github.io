@@ -41,9 +41,7 @@
   <section class="lw-sec lw-film" id="play" aria-labelledby="lwFilm">
     <h2 class="lw-h" id="lwFilm">All the tension of a run.</h2>
     <p class="lw-sub">Swarms closing in from every side, a new card at every level-up, rifts that tear open without warning. Last until the end to win.</p>
-    <video controls playsinline preload="none" poster="../media/gameplay-poster-en.jpg" width="1280" height="576" aria-label="Gameplay video">
-      <source src="../media/gameplay-en.mp4" type="video/mp4">
-    </video>
+    <a class="yt" href="https://www.youtube.com/watch?v=94vYhZ1_-4o" data-yt="94vYhZ1_-4o" data-title="Gameplay video" aria-label="Play Gameplay video (YouTube)" target="_blank" rel="noopener"><img src="../media/gameplay-poster-en.jpg" alt="" width="1280" height="576" loading="lazy" decoding="async"><span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></a>
   </section>
   <section class="lw-sec lw-story paper" id="story">
     <img src="../img/novel.webp" alt="Footsteps Beneath the Door" width="1200" height="750" loading="lazy" decoding="async">
@@ -76,7 +74,7 @@ tg.addEventListener('click',function(){loop.paused?loop.play().catch(show):loop.
 sd.addEventListener('click',function(){loop.muted=!loop.muted;if(!loop.muted&&loop.paused)loop.play().catch(show)});
 if(!still)loop.play().catch(show);show();snd();
 var row=R.querySelector('.lw-cards');R.querySelectorAll('[data-lw-step]').forEach(function(b){b.addEventListener('click',function(){var c=row.querySelector('.lw-card');row.scrollBy({left:+b.dataset.lwStep*(c?c.getBoundingClientRect().width+16:320),behavior:still?'auto':'smooth'})})});
-var w=R.querySelector('[data-lw-watch]'),f=document.getElementById('play');if(w&&f)w.addEventListener('click',function(){f.scrollIntoView({behavior:still?'auto':'smooth',block:'center'});loop.pause();f.querySelector('video').play().catch(function(){})})})();</script>
+var w=R.querySelector('[data-lw-watch]'),f=document.getElementById('play');if(w&&f)w.addEventListener('click',function(){f.scrollIntoView({behavior:still?'auto':'smooth',block:'center'});loop.pause();var v=f.querySelector('video');if(v)v.play().catch(function(){});else{var y=f.querySelector('a.yt');if(y)y.click()}})})();</script>
 </main>
 <footer class="foot">
   <p><a class="mail" href="#" data-u="creativelab.choi" data-d="gmail.com">Contact us by email</a> · <a href="https://creativelab-lee.github.io/lostward-privacy/">Privacy policy</a></p>
@@ -91,10 +89,15 @@ function ui(){var on=!a.paused;b.setAttribute('aria-pressed',on?'true':'false');
 function play(){var p=a.play();if(p)p.catch(ui)}
 a.addEventListener('play',ui);a.addEventListener('pause',ui);
 b.addEventListener('click',function(){if(a.paused){off=false;try{localStorage.removeItem(K)}catch(e){}play()}else{off=true;try{localStorage.setItem(K,'off')}catch(e){}a.pause()}});
-function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
+function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.yt,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
 if(!off){play();document.addEventListener('pointerdown',first,true);document.addEventListener('keydown',first,true)}
 var held=false;function chk(){var loud=[].some.call(document.querySelectorAll('video'),function(v){return !v.paused&&!v.muted});if(loud){if(!a.paused){held=true;a.pause()}}else if(held&&!off){held=false;play()}}
 document.querySelectorAll('video').forEach(function(v){['play','pause','volumechange','ended'].forEach(function(n){v.addEventListener(n,chk)})});
-addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script>
+document.addEventListener('lw-yt',function(){held=false;if(!a.paused)a.pause()});
+addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script><script>document.addEventListener('click',function(e){var y=e.target.closest&&e.target.closest('a.yt[data-yt]');if(!y)return;e.preventDefault();
+var d=document.createElement('div');d.className='yt on';var f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(y.dataset.yt)+'?autoplay=1&rel=0&playsinline=1';f.title=y.dataset.title||'';
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+d.appendChild(f);y.replaceWith(d);document.dispatchEvent(new Event('lw-yt'))});</script>
 </body>
 </html>
