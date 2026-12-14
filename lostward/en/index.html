@@ -3,57 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lostward · Portal Town</title>
+<title>Lostward</title>
 <meta name="description" content="A town where lost things drift down. The survival action game Lostward and the illustrated novel Footsteps Beneath the Door.">
-<meta property="og:title" content="Lostward · Portal Town">
+<meta property="og:title" content="Lostward">
 <meta property="og:description" content="A town where lost things drift down. The survival action game Lostward and the illustrated novel Footsteps Beneath the Door.">
 <meta property="og:image" content="https://creativelabai.kr/lostward/img/cover.jpg">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="../img/lw-icon.png">
 <link rel="stylesheet" href="../site.css">
 </head>
-<body>
+<body class="t-game">
 <header class="bar">
-  <a class="brand" href="../en/"><img src="../img/lw-icon.png" alt="" width="28" height="28">Lostward · Portal Town</a>
-  <nav aria-label="menu"><a href="../en/notice/">Notices</a><a href="../en/story/">Story</a><a href="../en/game/">Game</a><a class="lang" href="../" lang="ko">한국어</a></nav>
+  <a class="brand" href="../en/"><img src="../img/lw-icon.png" alt="" width="28" height="28">Lostward</a>
+  <nav aria-label="menu"><a href="../en/notice/">Notices</a><a href="../en/story/">Story</a><a href="../en/game/">Game</a><a class="lang" href="../" lang="ko">한국어</a><button type="button" class="bgm" aria-pressed="false" data-src="../media/theme.mp3" data-on="Music on" data-off="Music off" title="Lostward theme song · 2:59"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>Music on</span></button></nav>
 </header>
 <main id="top">
-  <section class="hero">
-    <div class="hero-text">
-      <p class="eyebrow">An original world by creativelab</p>
-      <h1>Everything that is lost<br>drifts down beneath this town.</h1>
-      <p class="lead">Portal Town is where lost travelers arrive. Follow the journey down through its five layers, in a novel and in a game.</p>
-    </div>
-    <figure class="hero-art"><img src="../img/cover.jpg" alt="A child looking down a stairway beneath a lantern-lit stone door, with layers of water and fire under the ground" width="900" height="1350"></figure>
-  </section>
-  <nav class="tiles" aria-label="menu"><a class="tile" href="../en/notice/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4a1 1 0 0 0 1 1h2l5 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a8 8 0 0 1 0 11"/></svg><strong>Notices</strong><span>News and updates</span></a><a class="tile" href="../en/story/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg><strong>Story</strong><span>The novel Footsteps Beneath the Door</span></a><a class="tile" href="../en/game/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.5" cy="13.8" r=".9"/></svg><strong>Game</strong><span>Survival action Lostward</span></a></nav>
-  <section class="block media" id="media">
-    <h2 class="h3">Film and song</h2>
-    <p class="body">Watch the door to Portal Town open in a short film, and listen to the town&#x27;s theme song.</p>
-    <div class="media-grid">
-      <figure class="teaser">
-        <video controls playsinline preload="none" poster="../media/teaser-poster.jpg" width="1280" height="720" aria-label="A traveler holding a lantern opens a swirl of light at a vine-covered stone door">
-          <source src="../media/teaser.mp4" type="video/mp4">
-        </video>
-        <figcaption>Teaser · 10 seconds</figcaption>
-      </figure>
-      <figure class="theme">
-        <audio controls preload="none"><source src="../media/theme.mp3" type="audio/mpeg"></audio>
-        <figcaption>Portal Town theme song · 2:59<span>Has sound. Playback starts only when you press play.</span></figcaption>
-      </figure>
+  <div class="lw" data-pause="Pause video" data-play="Play video" data-son="Turn sound on" data-soff="Turn sound off">
+  <section class="lw-hero">
+    <h1 class="lw-logo"><img src="../img/lw-logo.png" alt="Lostward" width="1428" height="408"></h1>
+    <p class="lw-title">Everything that is lost<br>drifts down beneath this town.</p>
+    <p class="lw-lede">Just move and you attack automatically. Hold out against the swarm to the very end.</p>
+    <div class="lw-actions"><button type="button" class="lw-btn" data-lw-watch><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg><span>Watch gameplay</span></button><a class="lw-more" href="../en/story/">Read the novel<svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a></div>
+    <p class="lw-soon"><span class="chip">Coming soon · App Store</span></p>
+    <div class="lw-stage" id="teaser">
+      <video class="lw-loop" muted loop playsinline preload="metadata" poster="../media/teaser-poster.jpg" width="1280" height="720" aria-label="A traveler holding a lantern opens a swirl of light at a vine-covered stone door">
+        <source src="../media/teaser.mp4" type="video/mp4">
+      </video>
+      <div class="lw-ctrls"><button type="button" class="lw-toggle" data-lw-sound aria-label="Turn sound on"></button><button type="button" class="lw-toggle" data-lw-toggle aria-label="Pause video"></button></div>
     </div>
   </section>
-  <section class="block">
-    <h2 class="h3">Latest news</h2>
-    <details class="notice" open><summary><time datetime="2026-12-14">2026.12.14</time><span>The Portal Town website is open</span></summary><p>Welcome to Portal Town, the town where lost travelers arrive.</p><p>Find news under Notices, the novel under Story, and Lostward under Game.</p></details>
-    <p><a href="../en/notice/">All notices</a></p>
+  <div class="lw-body">
+  <section class="lw-sec" id="game" aria-labelledby="lwHl">
+    <div class="lw-row-head"><h2 class="lw-h" id="lwHl">Get the highlights.</h2>
+      <div class="lw-arrows"><button type="button" data-lw-step="-1" aria-label="Previous"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" data-lw-step="1" aria-label="Next"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div>
+    <div class="lw-cards" tabindex="0"><figure class="lw-card"><img src="../img/hl-en-1.webp" alt="Surviving inside the swarm" width="788" height="355" loading="lazy" decoding="async"><figcaption><b>Hold out against the swarm.</b> Just move and you attack automatically. Survive the enemies closing in, to the very end.</figcaption></figure><figure class="lw-card"><img src="../img/hl-en-2.webp" alt="Picking a level-up card" width="788" height="355" loading="lazy" decoding="async"><figcaption><b>Pick a card, grow stronger.</b> At every level-up, choose one skill or upgrade card.</figcaption></figure><figure class="lw-card"><img src="../img/hl-en-3.webp" alt="Choosing a mode" width="788" height="355" loading="lazy" decoding="async"><figcaption><b>13 modes.</b> Normal, Daily Challenge, Boss Rush, The Tower, Rift Time Attack, Survival by Type and more.</figcaption></figure><figure class="lw-card"><img src="../img/hl-en-4.webp" alt="The 60-floor tower" width="788" height="355" loading="lazy" decoding="async"><figcaption><b>A 60-floor tower.</b> A set boss waits on every floor.</figcaption></figure><figure class="lw-card"><img src="../img/hl-en-5.webp" alt="Collecting characters" width="788" height="355" loading="lazy" decoding="async"><figcaption><b>Draw and collect.</b> Collect all 64 original characters.</figcaption></figure><figure class="lw-card"><img src="../img/hl-en-6.webp" alt="The lord at minute 60" width="788" height="355" loading="lazy" decoding="async"><figcaption><b>The lord at minute 60.</b> Survive 60 minutes to face the lord and the ending.</figcaption></figure></div>
   </section>
-
+  <section class="lw-sec lw-film" id="play" aria-labelledby="lwFilm">
+    <h2 class="lw-h" id="lwFilm">Straight from the game.</h2>
+    <p class="lw-sub">Edited from a real on-device recording. 70 seconds, with sound.</p>
+    <video controls playsinline preload="none" poster="../media/gameplay-poster-en.jpg" width="1280" height="576" aria-label="Gameplay video">
+      <source src="../media/gameplay-en.mp4" type="video/mp4">
+    </video>
+  </section>
+  <section class="lw-sec lw-story paper" id="story">
+    <img src="../img/novel.webp" alt="Footsteps Beneath the Door" width="1200" height="750" loading="lazy" decoding="async">
+    <div>
+      <p class="lw-eyebrow">Story · Book 1</p>
+      <h2 class="lw-h">Footsteps Beneath the Door</h2>
+      <p>An illustrated fantasy novel with 14 plates (Korean edition). Read the opening right here.</p>
+      <p class="links"><a class="more" href="../en/story/">About the novel<svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a><a class="more" href="../en/story/#sample">Read the opening<svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a></p>
+    </div>
+  </section>
+  <section class="lw-sec" id="news">
+    <h2 class="lw-h">Latest news</h2>
+    <div class="notices"><details class="notice" open><summary><time datetime="2026-12-14">2026.12.14</time><span>The Lostward website is open</span></summary><p>Welcome to Lostward, the story of a town where lost travelers arrive.</p><p>Find news under Notices, the novel under Story, and the survival action game under Game.</p></details></div>
+    <p class="links"><a class="more" href="../en/notice/">All notices<svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a></p>
+  </section>
+  <section class="lw-sec lw-close">
+    <img class="lw-logo" src="../img/lw-logo.png" alt="" width="1428" height="408" loading="lazy">
+    <p class="lw-soon"><span class="chip">Coming soon · App Store</span></p>
+    <a class="lw-btn" href="../en/story/">Read the novel</a>
+  </section>
+  </div>
+  </div>
+<script>(function(){var R=document.querySelector('.lw');if(!R)return;var L=R.dataset,loop=R.querySelector('.lw-loop'),tg=R.querySelector('[data-lw-toggle]'),sd=R.querySelector('[data-lw-sound]');
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData);
+var I={pause:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6v12M15 6v12"/></svg>',play:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>',on:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg>',off:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="m17 9 5 6M22 9l-5 6"/></svg>'};
+function show(){var on=!loop.paused;tg.innerHTML=on?I.pause:I.play;tg.setAttribute('aria-label',on?L.pause:L.play)}
+function snd(){sd.innerHTML=loop.muted?I.off:I.on;sd.setAttribute('aria-label',loop.muted?L.son:L.soff)}
+loop.addEventListener('play',show);loop.addEventListener('pause',show);loop.addEventListener('volumechange',snd);
+tg.addEventListener('click',function(){loop.paused?loop.play().catch(show):loop.pause()});
+sd.addEventListener('click',function(){loop.muted=!loop.muted;if(!loop.muted&&loop.paused)loop.play().catch(show)});
+if(!still)loop.play().catch(show);show();snd();
+var row=R.querySelector('.lw-cards');R.querySelectorAll('[data-lw-step]').forEach(function(b){b.addEventListener('click',function(){var c=row.querySelector('.lw-card');row.scrollBy({left:+b.dataset.lwStep*(c?c.getBoundingClientRect().width+16:320),behavior:still?'auto':'smooth'})})});
+var w=R.querySelector('[data-lw-watch]'),f=document.getElementById('play');if(w&&f)w.addEventListener('click',function(){f.scrollIntoView({behavior:still?'auto':'smooth',block:'center'});loop.pause();f.querySelector('video').play().catch(function(){})})})();</script>
 </main>
 <footer class="foot">
   <p><a class="mail" href="#" data-u="creativelab.choi" data-d="gmail.com">Contact us by email</a> · <a href="https://creativelab-lee.github.io/lostward-privacy/">Privacy policy</a></p>
-  <p>© creativelab</p>
+  <p>© creativelab · <a href="https://creativelabai.kr/">creativelab website</a></p>
 </footer>
 <script>document.querySelectorAll('a.mail').forEach(function(a){a.href='mailto:'+a.dataset.u+'@'+a.dataset.d;});</script>
+<script>(function(){var b=document.querySelector('.bgm');if(!b)return;var K='lw-bgm',a=new Audio(b.dataset.src),off=false,st=0;
+a.loop=true;a.volume=.35;a.preload='auto';
+try{off=localStorage.getItem(K)==='off'}catch(e){}try{st=parseFloat(sessionStorage.getItem(K))||0}catch(e){}
+if(st)a.addEventListener('loadedmetadata',function(){try{a.currentTime=st%(a.duration||1e9)}catch(e){}},{once:true});
+function ui(){var on=!a.paused;b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('span').textContent=on?b.dataset.off:b.dataset.on}
+function play(){var p=a.play();if(p)p.catch(ui)}
+a.addEventListener('play',ui);a.addEventListener('pause',ui);
+b.addEventListener('click',function(){if(a.paused){off=false;try{localStorage.removeItem(K)}catch(e){}play()}else{off=true;try{localStorage.setItem(K,'off')}catch(e){}a.pause()}});
+function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
+if(!off){play();document.addEventListener('pointerdown',first,true);document.addEventListener('keydown',first,true)}
+var held=false;function chk(){var loud=[].some.call(document.querySelectorAll('video'),function(v){return !v.paused&&!v.muted});if(loud){if(!a.paused){held=true;a.pause()}}else if(held&&!off){held=false;play()}}
+document.querySelectorAll('video').forEach(function(v){['play','pause','volumechange','ended'].forEach(function(n){v.addEventListener(n,chk)})});
+addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script>
 </body>
 </html>

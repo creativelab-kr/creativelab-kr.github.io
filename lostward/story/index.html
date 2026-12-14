@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>이야기 · Lostward · 포털타운</title>
-<meta name="description" content="잃어버린 것이 흘러드는 마을, 포털타운. 생존 액션 게임 Lostward와 삽화 소설 「문 아래의 발소리」.">
-<meta property="og:title" content="이야기 · Lostward · 포털타운">
-<meta property="og:description" content="잃어버린 것이 흘러드는 마을, 포털타운. 생존 액션 게임 Lostward와 삽화 소설 「문 아래의 발소리」.">
+<title>이야기 · Lostward</title>
+<meta name="description" content="잃어버린 것이 흘러드는 마을의 이야기, Lostward. 생존 액션 게임과 삽화 소설 「문 아래의 발소리」.">
+<meta property="og:title" content="이야기 · Lostward">
+<meta property="og:description" content="잃어버린 것이 흘러드는 마을의 이야기, Lostward. 생존 액션 게임과 삽화 소설 「문 아래의 발소리」.">
 <meta property="og:image" content="https://creativelabai.kr/lostward/img/cover.jpg">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="../img/lw-icon.png">
@@ -14,15 +14,15 @@
 </head>
 <body>
 <header class="bar">
-  <a class="brand" href="../"><img src="../img/lw-icon.png" alt="" width="28" height="28">Lostward · 포털타운</a>
-  <nav aria-label="menu"><a href="../notice/">공지사항</a><a href="../story/" aria-current="page">이야기</a><a href="../game/">게임</a><a class="lang" href="../en/story/" lang="en">English</a></nav>
+  <a class="brand" href="../"><img src="../img/lw-icon.png" alt="" width="28" height="28">Lostward</a>
+  <nav aria-label="menu"><a href="../notice/">공지사항</a><a href="../story/" aria-current="page">이야기</a><a href="../game/">게임</a><a class="lang" href="../en/story/" lang="en">English</a><button type="button" class="bgm" aria-pressed="false" data-src="../media/theme.mp3" data-on="음악 켜기" data-off="음악 끄기" title="Lostward 주제가 · 2분 59초"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>음악 켜기</span></button></nav>
 </header>
 <main id="top">
   <section class="block first book" id="book">
     <div class="book-grid">
       <figure class="book-cover"><img src="../img/cover.jpg" alt="소설 「문 아래의 발소리」 표지 그림" width="900" height="1350"></figure>
       <div>
-        <p class="eyebrow">이야기 · 판타지 소설 · 포털타운 1권</p>
+        <p class="eyebrow">이야기 · 판타지 소설 · Lostward 1권</p>
         <h1 class="h2">문 아래의 발소리</h1>
         <div class="blurb">
           <p>잃어버린 것은 모두, 이 마을 아래로 흘러든다.</p>
@@ -125,8 +125,21 @@
 </main>
 <footer class="foot">
   <p><a class="mail" href="#" data-u="creativelab.choi" data-d="gmail.com">메일로 문의하기</a> · <a href="https://creativelab-lee.github.io/lostward-privacy/">개인정보처리방침</a></p>
-  <p>© 크리에이티브랩</p>
+  <p>© 크리에이티브랩 · <a href="https://creativelabai.kr/">크리에이티브랩 홈페이지</a></p>
 </footer>
 <script>document.querySelectorAll('a.mail').forEach(function(a){a.href='mailto:'+a.dataset.u+'@'+a.dataset.d;});</script>
+<script>(function(){var b=document.querySelector('.bgm');if(!b)return;var K='lw-bgm',a=new Audio(b.dataset.src),off=false,st=0;
+a.loop=true;a.volume=.35;a.preload='auto';
+try{off=localStorage.getItem(K)==='off'}catch(e){}try{st=parseFloat(sessionStorage.getItem(K))||0}catch(e){}
+if(st)a.addEventListener('loadedmetadata',function(){try{a.currentTime=st%(a.duration||1e9)}catch(e){}},{once:true});
+function ui(){var on=!a.paused;b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('span').textContent=on?b.dataset.off:b.dataset.on}
+function play(){var p=a.play();if(p)p.catch(ui)}
+a.addEventListener('play',ui);a.addEventListener('pause',ui);
+b.addEventListener('click',function(){if(a.paused){off=false;try{localStorage.removeItem(K)}catch(e){}play()}else{off=true;try{localStorage.setItem(K,'off')}catch(e){}a.pause()}});
+function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
+if(!off){play();document.addEventListener('pointerdown',first,true);document.addEventListener('keydown',first,true)}
+var held=false;function chk(){var loud=[].some.call(document.querySelectorAll('video'),function(v){return !v.paused&&!v.muted});if(loud){if(!a.paused){held=true;a.pause()}}else if(held&&!off){held=false;play()}}
+document.querySelectorAll('video').forEach(function(v){['play','pause','volumechange','ended'].forEach(function(n){v.addEventListener(n,chk)})});
+addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script>
 </body>
 </html>
