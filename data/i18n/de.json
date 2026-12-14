@@ -87,7 +87,33 @@
   "nav_links": "Kaufen & Kontakt",
   "shop_lead": "Fallsammlung kaufen oder Zusammenarbeit anfragen – alles an einem Ort.",
   "shop_btn": "Kaufen & Kontakt",
-  "shop_book_btn": "Fallsammlung kaufen"
+  "shop_book_btn": "Fallsammlung kaufen",
+  "lw_site": "Zur Lostward-Website",
+  "lw_video": "Gameplay-Video",
+  "lw_soon": "Demnächst",
+  "lw_store": "Demnächst im App Store",
+  "lw_watch": "Gameplay ansehen",
+  "lw_pause": "Video anhalten",
+  "lw_play": "Video abspielen",
+  "lw_hl": "Die Highlights.",
+  "lw_g1_t": "Halte dem Schwarm stand.",
+  "lw_g1_b": "Einfach bewegen – du greifst automatisch an. Überlebe die heranstürmenden Gegner bis zum Schluss.",
+  "lw_g2_t": "Karte wählen, stärker werden.",
+  "lw_g2_b": "Bei jedem Levelaufstieg wählst du eine Fähigkeits- oder Verbesserungskarte.",
+  "lw_g3_t": "13 Modi.",
+  "lw_g3_b": "Normal, Tägliche Herausforderung, Boss-Rush, Der Turm, Riss-Zeitrennen, Überleben nach Typ und mehr.",
+  "lw_g4_t": "Ein Turm mit 60 Etagen.",
+  "lw_g4_b": "Auf jeder Etage wartet ein fester Boss.",
+  "lw_g5_t": "Ziehen und sammeln.",
+  "lw_g5_b": "Sammle alle 64 eigenen Charaktere.",
+  "lw_g6_t": "Der Herrscher nach 60 Minuten.",
+  "lw_g6_b": "Überlebe 60 Minuten – dann warten der Herrscher und das Ende.",
+  "lw_film_h": "Direkt aus dem Spiel.",
+  "lw_film_s": "Geschnitten aus einer echten Aufnahme auf dem Gerät. 70 Sekunden, mit Ton.",
+  "lw_story_link": "Den Anfang lesen (Koreanisch)",
+  "lw_teaser": "Teaser · 10 Sekunden",
+  "lw_sound_on": "Ton einschalten",
+  "lw_sound_off": "Ton ausschalten"
  },
  "projects": {
   "1": {
@@ -490,6 +516,11 @@
    "name": "Einkaufen und Preisvergleich",
    "vision": "Weniger Zeit mit der Auswahl.",
    "lede": "Verstreute Preise an einem Ort gesammelt, nur das, was zu Ihren Wünschen passt."
+  },
+  "lostward": {
+   "name": "Lostward",
+   "vision": "Was verloren geht, sinkt unter diese Stadt.",
+   "lede": "Die Geschichte einer Stadt, in der Verirrte ankommen. Eine Welt von CreativeLab, erzählt im Survival-Actionspiel Lostward und im Roman „Footsteps Beneath the Door“."
   }
  },
  "works": {
@@ -693,6 +724,20 @@
     "title": "Alles, was entsteht, bleibt.",
     "body": "Jedes Projekt behält Dateien, Ausführungsverlauf und Änderungen – zum Herunterladen, Abgleichen mit GitHub und Weiterentwickeln.",
     "alt": "Projektliste – Karten der erstellten Projekte"
+   }
+  ],
+  "lostward": [
+   {
+    "name": "Spiel",
+    "title": "Beweg dich, und der Kampf beginnt.",
+    "body": "Ein Survival-Actionspiel, in dem du beim Bewegen automatisch angreifst. 64 eigene Charaktere, ein Turm mit 60 Etagen und ein Fürst, der nach 60 Minuten wartet. Für iOS in Vorbereitung.",
+    "alt": "Lostward-Spielszene: Kampf gegen einen Schwarm auf einer Wiese"
+   },
+   {
+    "name": "Roman",
+    "title": "Footsteps Beneath the Door.",
+    "body": "Band 1 eines illustrierten Fantasyromans mit 14 Bildtafeln (koreanische Ausgabe).",
+    "alt": "Romanillustration: Ein Reisender bekommt auf einem verregneten Platz ein Handtuch gereicht"
    }
   ]
  }

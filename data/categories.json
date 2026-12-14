@@ -1,5 +1,39 @@
 [
   {
+    "id": "lostward",
+    "group": "domain",
+    "name": "Lostward",
+    "vision": "잃어버린 것은, 이 마을 아래로.",
+    "lede": "길 잃은 사람들이 도착하는 마을의 이야기. 생존 액션 게임 Lostward와 소설 「문 아래의 발소리」로 이어지는 크리에이티브랩의 세계입니다.",
+    "image": "assets/areas/lostward.webp",
+    "site": {
+      "ko": "/lostward/",
+      "other": "/lostward/en/"
+    },
+    "game": {
+      "logo": "assets/lostward/logo.webp",
+      "loop": "assets/lostward/teaser.mp4",
+      "loopPoster": "assets/lostward/teaser-poster.webp",
+      "film": {
+        "ko": "lostward/media/gameplay-ko.mp4",
+        "other": "lostward/media/gameplay-en.mp4"
+      },
+      "filmPoster": {
+        "ko": "lostward/media/gameplay-poster-ko.jpg",
+        "other": "lostward/media/gameplay-poster-en.jpg"
+      },
+      "hl": {
+        "ko": "assets/lostward/hl-ko-",
+        "other": "assets/lostward/hl-en-"
+      },
+      "novel": "assets/works/lostward-novel.webp",
+      "story": {
+        "ko": "/lostward/story/#sample",
+        "other": "/lostward/en/story/#sample"
+      }
+    }
+  },
+  {
     "id": "ai",
     "group": "domain",
     "name": "AI · 인프라",

@@ -87,7 +87,33 @@
   "nav_links": "Shop & Contact",
   "shop_lead": "Buy our casebook or ask about working together, all in one place.",
   "shop_btn": "Shop & Contact",
-  "shop_book_btn": "Buy the casebook"
+  "shop_book_btn": "Buy the casebook",
+  "lw_site": "Visit the Lostward website",
+  "lw_video": "Gameplay video",
+  "lw_soon": "Coming soon",
+  "lw_store": "Coming soon to the App Store",
+  "lw_watch": "Watch gameplay",
+  "lw_pause": "Pause video",
+  "lw_play": "Play video",
+  "lw_hl": "Get the highlights.",
+  "lw_g1_t": "Hold out against the swarm.",
+  "lw_g1_b": "Just move and you attack automatically. Survive the enemies closing in, to the very end.",
+  "lw_g2_t": "Pick a card, grow stronger.",
+  "lw_g2_b": "At every level-up, choose one skill or upgrade card.",
+  "lw_g3_t": "13 modes.",
+  "lw_g3_b": "Normal, Daily Challenge, Boss Rush, The Tower, Rift Time Attack, Survival by Type and more.",
+  "lw_g4_t": "A 60-floor tower.",
+  "lw_g4_b": "A set boss waits on every floor.",
+  "lw_g5_t": "Draw and collect.",
+  "lw_g5_b": "Collect all 64 original characters.",
+  "lw_g6_t": "The lord at minute 60.",
+  "lw_g6_b": "Survive 60 minutes to face the lord and the ending.",
+  "lw_film_h": "Straight from the game.",
+  "lw_film_s": "Edited from a real on-device recording. 70 seconds, with sound.",
+  "lw_story_link": "Read the opening",
+  "lw_teaser": "Teaser · 10 seconds",
+  "lw_sound_on": "Turn sound on",
+  "lw_sound_off": "Turn sound off"
  },
  "projects": {
   "1": {
@@ -490,6 +516,11 @@
    "name": "Shopping and Price Comparison",
    "vision": "Spend less time choosing.",
    "lede": "Scattered prices gathered in one place, showing only what fits your conditions."
+  },
+  "lostward": {
+   "name": "Lostward",
+   "vision": "What is lost drifts beneath this town.",
+   "lede": "The story of a town where lost travelers arrive. A CreativeLab world told through Lostward, a survival action game, and the novel Footsteps Beneath the Door."
   }
  },
  "works": {
@@ -693,6 +724,20 @@
     "title": "Everything you build stays.",
     "body": "Each project keeps its files, run history and changes, so you can download it, sync it with GitHub and keep improving it.",
     "alt": "Project list screen — cards of built projects"
+   }
+  ],
+  "lostward": [
+   {
+    "name": "Game",
+    "title": "Move, and the fight begins.",
+    "body": "A survival action game where you attack automatically as you move. 64 original characters, a 60-floor tower, and a lord waiting at the 60-minute mark. Coming to iOS.",
+    "alt": "Lostward gameplay: fighting a swarm on a meadow"
+   },
+   {
+    "name": "Novel",
+    "title": "Footsteps Beneath the Door.",
+    "body": "Book one of an illustrated fantasy novel with 14 plates (Korean edition).",
+    "alt": "Novel illustration: a traveler is handed a towel in a rainy square"
    }
   ]
  }
