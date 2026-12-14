@@ -1021,6 +1021,7 @@ function gamePage(category) {
             </section>
             <section class="lw-sec lw-film" id="lwFilm" aria-labelledby="lwFilmH">
                 <h2 class="lw-h" id="lwFilmH">${escapeHtml(t('lw_film_h'))}</h2>
+                <p class="lw-sub">${escapeHtml(t('lw_film_s'))}</p>
                 <video controls playsinline preload="none" poster="${pick(g.filmPoster)}" width="1280" height="576" aria-label="${escapeHtml(t('lw_video'))}">
                     <source src="${pick(g.film)}" type="video/mp4"></video>
             </section>
