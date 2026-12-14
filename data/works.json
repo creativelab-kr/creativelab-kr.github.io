@@ -242,5 +242,21 @@
       "image": "assets/works/studio-projects.webp",
       "alt": "프로젝트 목록 화면 — 만들어진 프로젝트 카드"
     }
+  ],
+  "lostward": [
+    {
+      "name": "게임",
+      "title": "움직이면, 싸움이 시작됩니다.",
+      "body": "움직이기만 하면 자동으로 공격하는 생존 액션. 자체 제작 캐릭터 64명, 60층 탑, 60분 끝에 기다리는 군주. iOS 출시를 준비하고 있습니다.",
+      "image": "assets/works/lostward-game.webp",
+      "alt": "Lostward 게임 화면 — 풀밭에서 몰려오는 무리와 싸우는 장면"
+    },
+    {
+      "name": "소설",
+      "title": "문 아래의 발소리.",
+      "body": "본문 삽화 14장이 들어간 판타지 소설 1권. 홈페이지에서 서장을 미리 읽을 수 있습니다.",
+      "image": "assets/works/lostward-novel.webp",
+      "alt": "소설 삽화 — 비 오는 광장에서 수건을 건네받는 나그네"
+    }
   ]
 }

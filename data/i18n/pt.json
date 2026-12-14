@@ -87,7 +87,33 @@
   "nav_links": "Compra e contato",
   "shop_lead": "Compre nosso livro de casos ou fale conosco sobre uma colaboração, tudo em um só lugar.",
   "shop_btn": "Compra e contato",
-  "shop_book_btn": "Comprar o livro"
+  "shop_book_btn": "Comprar o livro",
+  "lw_site": "Visitar o site de Lostward",
+  "lw_video": "Vídeo de jogo",
+  "lw_soon": "Em breve",
+  "lw_store": "Em breve na App Store",
+  "lw_watch": "Ver o gameplay",
+  "lw_pause": "Pausar vídeo",
+  "lw_play": "Reproduzir vídeo",
+  "lw_hl": "Os destaques.",
+  "lw_g1_t": "Resista à horda.",
+  "lw_g1_b": "Basta se mover para atacar automaticamente. Sobreviva até o fim aos inimigos que avançam.",
+  "lw_g2_t": "Escolha uma carta e fique mais forte.",
+  "lw_g2_b": "A cada nível, escolha uma carta de habilidade ou de melhoria.",
+  "lw_g3_t": "13 modos.",
+  "lw_g3_b": "Normal, Desafio do dia, Sequência de chefes, A Torre, Contra o tempo na fenda, Sobrevivência por tipo e mais.",
+  "lw_g4_t": "Uma torre de 60 andares.",
+  "lw_g4_b": "Em cada andar, um chefe definido espera por você.",
+  "lw_g5_t": "Sorteie e colecione.",
+  "lw_g5_b": "Reúna todos os 64 personagens originais.",
+  "lw_g6_t": "O lorde do minuto 60.",
+  "lw_g6_b": "Sobreviva 60 minutos e o lorde e o final esperam por você.",
+  "lw_film_h": "Direto do jogo.",
+  "lw_film_s": "Editado a partir de uma gravação real no aparelho. 70 segundos, com som.",
+  "lw_story_link": "Ler o início (em coreano)",
+  "lw_teaser": "Teaser · 10 segundos",
+  "lw_sound_on": "Ativar som",
+  "lw_sound_off": "Desativar som"
  },
  "projects": {
   "1": {
@@ -490,6 +516,11 @@
    "name": "Compras e comparação de preços",
    "vision": "Menos tempo escolhendo.",
    "lede": "Preços espalhados reunidos num só lugar, mostrando apenas o que atende às suas condições."
+  },
+  "lostward": {
+   "name": "Lostward",
+   "vision": "O que se perde vai parar debaixo desta vila.",
+   "lede": "A história de uma vila aonde chegam os que perderam o caminho. Um mundo da CreativeLab contado em Lostward, um jogo de ação e sobrevivência, e no romance “Footsteps Beneath the Door”."
   }
  },
  "works": {
@@ -693,6 +724,20 @@
     "title": "Tudo o que você cria fica.",
     "body": "Cada projeto guarda arquivos, histórico de execuções e alterações, para baixar, sincronizar com o GitHub e continuar melhorando.",
     "alt": "Lista de projetos — cartões dos projetos criados"
+   }
+  ],
+  "lostward": [
+   {
+    "name": "Jogo",
+    "title": "Mova-se, e a luta começa.",
+    "body": "Um jogo de ação e sobrevivência em que você ataca automaticamente ao se mover. 64 personagens originais, uma torre de 60 andares e um senhor à espera ao fim de 60 minutos. Em preparação para iOS.",
+    "alt": "Tela de Lostward: luta contra uma horda em um prado"
+   },
+   {
+    "name": "Romance",
+    "title": "Footsteps Beneath the Door.",
+    "body": "Primeiro volume de um romance de fantasia ilustrado com 14 gravuras (edição coreana).",
+    "alt": "Ilustração do romance: um viajante recebe uma toalha em uma praça sob a chuva"
    }
   ]
  }

@@ -87,7 +87,33 @@
   "nav_links": "Acquisto e contatti",
   "shop_lead": "Acquista la nostra raccolta di casi o chiedici di collaborare, tutto in un unico posto.",
   "shop_btn": "Acquisto e contatti",
-  "shop_book_btn": "Acquista la raccolta"
+  "shop_book_btn": "Acquista la raccolta",
+  "lw_site": "Visita il sito di Lostward",
+  "lw_video": "Video di gioco",
+  "lw_soon": "In arrivo",
+  "lw_store": "Presto su App Store",
+  "lw_watch": "Guarda il gameplay",
+  "lw_pause": "Metti in pausa il video",
+  "lw_play": "Riproduci il video",
+  "lw_hl": "I momenti salienti.",
+  "lw_g1_t": "Resisti all’orda.",
+  "lw_g1_b": "Basta muoversi per attaccare in automatico. Sopravvivi fino alla fine ai nemici che avanzano.",
+  "lw_g2_t": "Scegli una carta, diventa più forte.",
+  "lw_g2_b": "A ogni aumento di livello, scegli una carta abilità o potenziamento.",
+  "lw_g3_t": "13 modalità.",
+  "lw_g3_b": "Normale, Sfida del giorno, Boss in serie, La Torre, A tempo nella fenditura, Sopravvivenza per tipo e altro.",
+  "lw_g4_t": "Una torre di 60 piani.",
+  "lw_g4_b": "A ogni piano ti aspetta un boss prestabilito.",
+  "lw_g5_t": "Pesca e colleziona.",
+  "lw_g5_b": "Raccogli tutti i 64 personaggi originali.",
+  "lw_g6_t": "Il signore al minuto 60.",
+  "lw_g6_b": "Sopravvivi 60 minuti: ti aspettano il signore e il finale.",
+  "lw_film_h": "Direttamente dal gioco.",
+  "lw_film_s": "Montato da una vera registrazione sul dispositivo. 70 secondi, con audio.",
+  "lw_story_link": "Leggi l’inizio (in coreano)",
+  "lw_teaser": "Teaser · 10 secondi",
+  "lw_sound_on": "Attiva audio",
+  "lw_sound_off": "Disattiva audio"
  },
  "projects": {
   "1": {
@@ -490,6 +516,11 @@
    "name": "Acquisti e confronto prezzi",
    "vision": "Meno tempo a scegliere.",
    "lede": "Prezzi sparsi raccolti in un unico posto, con solo ciò che risponde ai tuoi criteri."
+  },
+  "lostward": {
+   "name": "Lostward",
+   "vision": "Ciò che si perde finisce sotto questa città.",
+   "lede": "La storia di una città dove arriva chi ha smarrito la strada. Un mondo di CreativeLab raccontato da Lostward, un gioco d’azione e sopravvivenza, e dal romanzo «Footsteps Beneath the Door»."
   }
  },
  "works": {
@@ -693,6 +724,20 @@
     "title": "Tutto ciò che crei resta.",
     "body": "Ogni progetto conserva file, cronologia delle esecuzioni e modifiche: puoi scaricarlo, sincronizzarlo con GitHub e continuare a migliorarlo.",
     "alt": "Elenco progetti — schede dei progetti creati"
+   }
+  ],
+  "lostward": [
+   {
+    "name": "Gioco",
+    "title": "Muoviti, e la battaglia comincia.",
+    "body": "Un gioco d’azione e sopravvivenza in cui attacchi automaticamente mentre ti muovi. 64 personaggi originali, una torre di 60 piani e un signore che attende allo scadere dei 60 minuti. In preparazione per iOS.",
+    "alt": "Schermata di Lostward: combattimento contro un’orda in un prato"
+   },
+   {
+    "name": "Romanzo",
+    "title": "Footsteps Beneath the Door.",
+    "body": "Primo volume di un romanzo fantasy illustrato con 14 tavole (edizione coreana).",
+    "alt": "Illustrazione del romanzo: un viandante riceve un asciugamano in una piazza sotto la pioggia"
    }
   ]
  }

@@ -926,15 +926,30 @@ function renderCategoryView(categoryId) {
         const list = domains();
         const i = list.findIndex(c => c.id === category.id);
         const prev = list[i - 1], next = list[i + 1];
+        const pdNav = `<nav class="pd-nav">
+                ${prev ? `<a href="#/c/${prev.id}"><span class="pd-nav-label">${escapeHtml(t('prev'))}</span>${escapeHtml(prev.name)}</a>` : '<span></span>'}
+                ${next ? `<a href="#/c/${next.id}" style="text-align:right"><span class="pd-nav-label">${escapeHtml(t('next'))}</span>${escapeHtml(next.name)}</a>` : '<span></span>'}
+            </nav>`;
+        if (category.game) {
+            body.innerHTML = gamePage(category) + pdNav;
+            setupGamePage(body);
+            return true;
+        }
         body.innerHTML = `
             <a class="back-link" href="#areas">${ICONS.arrowLeft} ${escapeHtml(t('back_home'))}</a>
             <header class="detail-head detail-head-center">
                 <p class="detail-eyebrow">${escapeHtml(category.name)}</p>
                 <h1 class="detail-title">${escapeHtml(category.vision)}</h1>
                 <p class="detail-intro">${escapeHtml(category.lede)}</p>
+                ${category.site ? `<p class="area-cta"><a class="btn btn-primary" href="${encodeURI(state.lang === 'ko' ? category.site.ko : category.site.other)}">${escapeHtml(t('lw_site'))}</a></p>` : ''}
             </header>
             ${category.image ? `<div class="area-hero"><img src="${encodeURI(category.image)}" alt=""
                 width="1440" height="900" fetchpriority="high" decoding="async"></div>` : ''}
+            ${category.video ? `<figure class="area-video">
+                <video controls playsinline preload="none" poster="${encodeURI(category.video.poster)}" aria-label="${escapeHtml(t('lw_video'))}">
+                    <source src="${encodeURI(category.video.src)}" type="video/mp4"></video>
+                <figcaption>${escapeHtml(t('lw_video'))}</figcaption>
+            </figure>` : ''}
             ${worksSection(category.id)}
             <nav class="pd-nav">
                 ${prev ? `<a href="#/c/${prev.id}"><span class="pd-nav-label">${escapeHtml(t('prev'))}</span>${escapeHtml(prev.name)}</a>` : '<span></span>'}
@@ -956,6 +971,117 @@ function renderCategoryView(categoryId) {
         <div class="card-grid">${items.map(productCard).join('')}</div>
     `;
     return true;
+}
+
+/**
+ * 게임 소개 화면(Lostward) — apple.com 제품 페이지 구성(12/14 대표님 "애플 스타일로… 앱 스토어 처럼 만들면 안되고 동영상 있으니 확인해서").
+ * 큰 로고·제목 → 티저 10초(소리 끈 채 반복, 대표님 12/14 17:2x "메인 상단 티저 영상으로 교체") → 하이라이트(가로로 넘김) → 소리 있는 플레이 영상 → 소설 → 마무리.
+ * 영상은 App Store 심사에 낸 실기기 녹화를 편집한 것. 숫자 칸은 대표님 12/14 17:2x "지워"로 뺌. 출시 전이라 받기 단추는 없다.
+ */
+function gamePage(category) {
+    const g = category.game;
+    const pick = (o) => encodeURI(state.lang === 'ko' ? o.ko : o.other);
+    const site = category.site ? pick(category.site) : '';
+    const novel = worksOf(category.id).find(w => w.image && w.image.includes('novel'));
+    const hl = Array.from({ length: 6 }, (_, k) => `<figure class="lw-card">
+                    <img src="${pick(g.hl)}${k + 1}.webp" alt="" width="788" height="355" loading="lazy" decoding="async">
+                    <figcaption><b>${escapeHtml(t('lw_g' + (k + 1) + '_t'))}</b> ${escapeHtml(t('lw_g' + (k + 1) + '_b'))}</figcaption>
+                </figure>`).join('');
+    const play = svg('<path d="M8 5.5v13l11-6.5z"/>', 16);
+    return `
+            <a class="back-link" href="#areas">${ICONS.arrowLeft} ${escapeHtml(t('back_home'))}</a>
+            <article class="lw">
+            <section class="lw-hero">
+                <img class="lw-logo" src="${encodeURI(g.logo)}" alt="${escapeHtml(category.name)}" width="1428" height="408" decoding="async">
+                <h1 class="lw-title">${escapeHtml(category.vision)}</h1>
+                <p class="lw-lede">${escapeHtml(category.lede)}</p>
+                <div class="lw-actions">
+                    <button type="button" class="lw-btn" data-lw-watch>${play}<span>${escapeHtml(t('lw_watch'))}</span></button>
+                    ${site ? `<a class="lw-more" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
+                </div>
+                <p class="lw-soon">${escapeHtml(t('lw_store'))}</p>
+                <div class="lw-stage">
+                    <video class="lw-loop" muted loop playsinline preload="metadata" poster="${encodeURI(g.loopPoster)}" width="1280" height="720" aria-label="${escapeHtml(t('lw_teaser'))}">
+                        <source src="${encodeURI(g.loop)}" type="video/mp4"></video>
+                    <div class="lw-ctrls">
+                        <button type="button" class="lw-toggle" data-lw-sound aria-label="${escapeHtml(t('lw_sound_on'))}"></button>
+                        <button type="button" class="lw-toggle" data-lw-toggle aria-label="${escapeHtml(t('lw_pause'))}"></button>
+                    </div>
+                </div>
+            </section>
+            <section class="lw-sec" aria-labelledby="lwHl">
+                <div class="lw-row-head">
+                    <h2 class="lw-h" id="lwHl">${escapeHtml(t('lw_hl'))}</h2>
+                    <div class="lw-arrows">
+                        <button type="button" data-lw-step="-1" aria-label="${escapeHtml(t('prev'))}">${svg('<path d="m15 6-6 6 6 6"/>', 18)}</button>
+                        <button type="button" data-lw-step="1" aria-label="${escapeHtml(t('next'))}">${svg('<path d="m9 6 6 6-6 6"/>', 18)}</button>
+                    </div>
+                </div>
+                <div class="lw-cards" tabindex="0">${hl}</div>
+            </section>
+            <section class="lw-sec lw-film" id="lwFilm" aria-labelledby="lwFilmH">
+                <h2 class="lw-h" id="lwFilmH">${escapeHtml(t('lw_film_h'))}</h2>
+                <p class="lw-sub">${escapeHtml(t('lw_film_s'))}</p>
+                <video controls playsinline preload="none" poster="${pick(g.filmPoster)}" width="1280" height="576" aria-label="${escapeHtml(t('lw_video'))}">
+                    <source src="${pick(g.film)}" type="video/mp4"></video>
+            </section>
+            ${novel ? `<section class="lw-sec lw-story">
+                <img src="${encodeURI(g.novel)}" alt="${escapeHtml(novel.alt || '')}" width="1200" height="750" loading="lazy" decoding="async">
+                <div class="lw-story-copy">
+                    <p class="lw-eyebrow">${escapeHtml(novel.name)}</p>
+                    <h2 class="lw-h">${escapeHtml(novel.title)}</h2>
+                    ${novel.body ? `<p>${escapeHtml(novel.body)}</p>` : ''}
+                    <a class="lw-more" href="${pick(g.story)}">${escapeHtml(t('lw_story_link'))} ${ICONS.chevronSmall}</a>
+                </div>
+            </section>` : ''}
+            <section class="lw-sec lw-close">
+                <img class="lw-logo" src="${encodeURI(g.logo)}" alt="" width="1428" height="408" loading="lazy" decoding="async">
+                <p class="lw-soon">${escapeHtml(t('lw_store'))}</p>
+                ${site ? `<a class="lw-btn" href="${site}">${escapeHtml(t('lw_site'))}</a>` : ''}
+            </section>
+            </article>`;
+}
+
+/** 게임 소개 화면의 움직임: 위 영상 자동 재생(움직임 줄이기·데이터 절약이면 멈춘 채), 멈춤 단추, 하이라이트 넘기기, 플레이 영상으로 이동. */
+function setupGamePage(root) {
+    const loop = root.querySelector('.lw-loop'), toggle = root.querySelector('[data-lw-toggle]');
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
+    const icon = { pause: svg('<path d="M9 6v12M15 6v12"/>', 16), play: svg('<path d="M8 5.5v13l11-6.5z"/>', 16) };
+    const show = () => {
+        const on = loop && !loop.paused;
+        toggle.innerHTML = on ? icon.pause : icon.play;
+        toggle.setAttribute('aria-label', t(on ? 'lw_pause' : 'lw_play'));
+    };
+    const sound = root.querySelector('[data-lw-sound]');
+    const vol = { on: svg('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>', 16),
+                  off: svg('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="m17 9 5 6M22 9l-5 6"/>', 16) };
+    const showSound = () => {
+        sound.innerHTML = loop.muted ? vol.off : vol.on;
+        sound.setAttribute('aria-label', t(loop.muted ? 'lw_sound_on' : 'lw_sound_off'));
+    };
+    if (loop && sound) {
+        loop.addEventListener('volumechange', showSound);
+        sound.addEventListener('click', () => { loop.muted = !loop.muted; if (!loop.muted && loop.paused) loop.play().catch(() => {}); });
+        showSound();
+    }
+    if (loop && toggle) {
+        loop.addEventListener('play', show); loop.addEventListener('pause', show);
+        toggle.addEventListener('click', () => { loop.paused ? loop.play().catch(() => {}) : loop.pause(); });
+        if (!still) loop.play().catch(show);
+        show();
+    }
+    const row = root.querySelector('.lw-cards');
+    root.querySelectorAll('[data-lw-step]').forEach((b) => b.addEventListener('click', () => {
+        const card = row.querySelector('.lw-card');
+        row.scrollBy({ left: Number(b.dataset.lwStep) * (card ? card.getBoundingClientRect().width + 16 : 320), behavior: still ? 'auto' : 'smooth' });
+    }));
+    const watch = root.querySelector('[data-lw-watch]'), film = root.querySelector('#lwFilm');
+    if (watch && film) watch.addEventListener('click', () => {
+        film.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' });
+        const v = film.querySelector('video');
+        if (loop) loop.pause();
+        v.play().catch(() => {});
+    });
 }
 
 /**
@@ -1217,6 +1343,7 @@ function escapeHtml(text) {
 function getDefaultCategories() {
     // data/categories.json 과 같은 내용. 그 파일을 고치면 여기도 같이 고친다.
     return [
+        {"id": "lostward", "group": "domain", "name": "Lostward", "vision": "잃어버린 것은, 이 마을 아래로.", "lede": "길 잃은 사람들이 도착하는 마을의 이야기. 생존 액션 게임 Lostward와 소설 「문 아래의 발소리」로 이어지는 크리에이티브랩의 세계입니다.", "image": "assets/areas/lostward.webp", "site": {"ko": "/lostward/", "other": "/lostward/en/"}, "game": {"logo": "assets/lostward/logo.webp", "loop": "assets/lostward/teaser.mp4", "loopPoster": "assets/lostward/teaser-poster.webp", "film": {"ko":"lostward/media/gameplay-ko.mp4","other":"lostward/media/gameplay-en.mp4"}, "filmPoster": {"ko":"lostward/media/gameplay-poster-ko.jpg","other":"lostward/media/gameplay-poster-en.jpg"}, "hl": {"ko": "assets/lostward/hl-ko-", "other": "assets/lostward/hl-en-"}, "novel": "assets/works/lostward-novel.webp", "story": {"ko": "/lostward/story/#sample", "other": "/lostward/en/story/#sample"}}},
         {"id": "ai", "group": "domain", "name": "AI · 인프라", "vision": "지능을, 손안에.", "lede": "인식과 추론이 기기 안에서 일어납니다. 연결이 끊겨도 생각은 멈추지 않고, 당신의 말과 사진은 당신 곁에 남습니다.", "image": "assets/areas/ai.webp"},
         {"id": "platform", "group": "domain", "name": "플랫폼 · 서비스", "vision": "보이지 않는 곳까지, 단단하게.", "lede": "사람과 사람, 조직 안의 일을 잇는 바탕. 화면 뒤의 구조까지 같은 기준으로 다듬습니다.", "image": "assets/areas/platform.webp"},
         {"id": "fintech", "group": "domain", "name": "핀테크 · 투자", "vision": "숫자를, 읽히게.", "lede": "시세와 가계의 숫자를 누구나 읽을 수 있는 모양으로. 계산은 정확하게, 설명은 간결하게.", "image": "assets/areas/fintech.webp"},
