@@ -113,12 +113,7 @@
   "lw_story_link": "Lire le début (en coréen)",
   "lw_teaser": "Teaser · 10 secondes",
   "lw_sound_on": "Activer le son",
-  "lw_sound_off": "Couper le son",
-  "updates_title": "Mises à jour récentes.",
-  "updates_sub": "Apps nouvellement ajoutées et apps avec une nouvelle version récente.",
-  "badge_new": "Nouvel ajout",
-  "badge_update": "Mise à jour · {v}",
-  "carousel_updates": "Liste des mises à jour récentes"
+  "lw_sound_off": "Couper le son"
  },
  "projects": {
   "1": {

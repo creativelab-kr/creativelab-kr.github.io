@@ -113,12 +113,7 @@
   "lw_story_link": "序章を試し読み（韓国語）",
   "lw_teaser": "ティーザー映像・10秒",
   "lw_sound_on": "音をオンにする",
-  "lw_sound_off": "音をオフにする",
-  "updates_title": "最近のアップデート。",
-  "updates_sub": "新しく加わったアプリと、最近新しいバージョンが出たアプリです。",
-  "badge_new": "新しく追加",
-  "badge_update": "アップデート · {v}",
-  "carousel_updates": "最近のアップデート一覧"
+  "lw_sound_off": "音をオフにする"
  },
  "projects": {
   "1": {

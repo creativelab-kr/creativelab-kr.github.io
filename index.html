@@ -36,12 +36,12 @@
 
     <!-- 첫 화면 회전 링 맨 앞 폰 사진(가장 큰 요소)을 미리 받는다. 링 맨 앞 앱을 바꾸면 여기도 같이 바꾼다. -->
     <link rel="preload" as="image" href="assets/shots/singon.webp" imagesrcset="assets/shots/singon-360.webp 360w, assets/shots/singon.webp 600w" imagesizes="(max-width: 767px) 210px, 340px" fetchpriority="high">
-    <link rel="preload" href="data/projects.json?v=fe83a223fb" as="fetch" crossorigin>
-    <link rel="preload" href="data/categories.json?v=fe83a223fb" as="fetch" crossorigin>
-    <link rel="preload" href="data/works.json?v=fe83a223fb" as="fetch" crossorigin>
-    <link rel="preload" href="data/i18n/ko.json?v=fe83a223fb" as="fetch" crossorigin>
+    <link rel="preload" href="data/projects.json?v=14da24f93c" as="fetch" crossorigin>
+    <link rel="preload" href="data/categories.json?v=14da24f93c" as="fetch" crossorigin>
+    <link rel="preload" href="data/works.json?v=14da24f93c" as="fetch" crossorigin>
+    <link rel="preload" href="data/i18n/ko.json?v=14da24f93c" as="fetch" crossorigin>
     <!-- Styles -->
-    <link rel="stylesheet" href="styles/main.css?v=fe83a223fb">
+    <link rel="stylesheet" href="styles/main.css?v=14da24f93c">
 </head>
 <body>
     <a href="#main" class="skip-link" data-i18n="skip">본문으로 건너뛰기</a>
@@ -121,15 +121,6 @@
             </section>
 
             <!-- 나머지 제품: 좌우로 넘기는 캐러셀 -->
-            <section id="updates" class="lineup lineup-updates" aria-labelledby="updatesTitle">
-                <div class="container">
-                    <header class="lineup-head">
-                        <h2 class="section-title" id="updatesTitle" data-i18n="updates_title">최근 업데이트.</h2>
-                        <p class="section-sub" data-i18n="updates_sub">새로 추가한 앱과 최근 새 버전이 나온 앱입니다.</p>
-                    </header>
-                </div>
-                <div class="carousel" id="updatesCarousel"></div>
-            </section>
             <section id="lineup" class="lineup" aria-labelledby="lineupTitle">
                 <div class="container">
                     <header class="lineup-head">
@@ -266,6 +257,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="scripts/main.js?v=fe83a223fb"></script>
+    <script src="scripts/main.js?v=14da24f93c"></script>
 </body>
 </html>

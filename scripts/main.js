@@ -215,7 +215,6 @@ async function initializeApp() {
 
     renderRing();
     renderProducts();
-    renderUpdates();
     renderLineup();
     renderAreas();
     setupContact();
@@ -395,7 +394,9 @@ const FEATURED_IDS = [74, 41, 20, 1, 2, 16, 6, 85]; // 하루 AI, 군웅천하, 
 /** 캐러셀 앞쪽 순서. 화면 사진이 있는 것을 먼저, 나머지는 아이콘 카드로 뒤에 붙는다. */
 /** 아래 "모든 제품" 목록 맨 끝 8개(대표님 10/16 22:5x). */
 const LINEUP_TOP = [74, 41, 20, 1, 2, 16, 6, 85];
-const LINEUP_LEAD = [15, 72, 41, 17, 34, 20, 18, 9, 2, 8, 4, 31, 14];
+// 새로 추가한 앱(대표님 12/15 10:5x "모든 제품에 추가"·"상단에 회전에도 추가") — 모든 제품 줄 맨 앞, 회전 링은 맨 앞 앱 바로 다음.
+const NEW_IDS = [94, 93];
+const LINEUP_LEAD = [...NEW_IDS, 15, 72, 41, 17, 34, 20, 18, 9, 2, 8, 4, 31, 14];
 
 function byId(id) {
     return state.projects.find(p => p.id === id);
@@ -469,7 +470,11 @@ function krStoreNote(project) {
  * — 첫 화면과 그 아래 타일에 같은 화면이 연달아 보이지 않게.
  */
 function ringProjects() {
-    return lineupProjects().filter(isShipped);
+    // 기존 회전 순서는 그대로 두고(맨 앞 앱 = 첫 화면 미리 받기 그림), 새 앱만 맨 앞 바로 다음에 끼운다.
+    const all = lineupProjects().filter(isShipped);
+    const fresh = all.filter(p => NEW_IDS.includes(p.id));
+    const base = all.filter(p => !NEW_IDS.includes(p.id));
+    return base.slice(0, 1).concat(fresh, base.slice(1));
 }
 
 /** 폰 틀 한 장. 화면 사진이 없는 앱은 같은 틀 안에 앱 아이콘을 크게 세운다. */
@@ -515,9 +520,8 @@ function renderProducts() {
 }
 
 /** 캐러셀 카드 하나. 화면 사진이 있으면 폰 틀, 없으면 앱 아이콘을 크게. */
-function productCard(project, note = '') {
+function productCard(project) {
     const category = categoryOf(project);
-    const badge = note ? `<span class="ccard-badge">${escapeHtml(note)}</span>` : '';
     const media = project.shot
         ? phone(project, { extra: 'phone-card' })
         : `<span class="ccard-icon"><img src="${encodeURI(project.icon)}" alt="${escapeHtml(t('alt_icon', {name: project.title}))}"
@@ -541,7 +545,7 @@ function productCard(project, note = '') {
         <${soon ? 'div' : 'a'} class="ccard-hit"${soon ? '' : ` href="#/p/${project.id}"`}>
             <span class="ccard-media">${media}</span>
             <span class="ccard-copy">
-                ${badge}<span class="ccard-cat">${escapeHtml(category ? category.name : '')}</span>
+                <span class="ccard-cat">${escapeHtml(category ? category.name : '')}</span>
                 <span class="ccard-name">${escapeHtml(project.title)}</span>
                 <span class="ccard-line">${escapeHtml(project.headline || '')}</span>
             </span>
@@ -643,30 +647,6 @@ function enableDragScroll(track, page) {
     window.addEventListener('pointerup', end);
     window.addEventListener('pointercancel', end);
     track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
-}
-
-/**
- * 최근 업데이트 — App Store Connect 실측(business-plan/homepage/launched-apps-ios-2026-12-15.md) 기준,
- * 새 앱 먼저, 그다음 최근 출시 버전 날짜가 늦은 순. 버전은 출시된 것만 적는다(심사 중·준비 중 금지).
- * [사이트 id, 'new' | 출시 버전]
- */
-const RECENT = [
-    [94, 'new'], [93, 'new'],
-    [41, '1.2.0'], [9, '1.0.7'], [73, '1.0.1'], [90, '1.3.1'], [12, '1.1.0'], [20, '1.2.0'],
-    [7, '1.1.0'], [33, '1.0.4'], [80, '1.1.0'], [6, '1.2.0'], [35, '1.0.4'], [84, '1.1.0'],
-    [36, '1.0.3'], [18, '1.1.1'], [34, '1.2.0'], [16, '1.0.20'],
-];
-
-function renderUpdates() {
-    const host = document.getElementById('updatesCarousel');
-    if (!host) return;
-    const cards = RECENT
-        .map(([id, v]) => [byId(id), v])
-        .filter(([p]) => p && isShipped(p))
-        .map(([p, v]) => productCard(p, v === 'new' ? t('badge_new') : t('badge_update', { v })));
-    const section = document.getElementById('updates');
-    if (!cards.length) { if (section) section.hidden = true; return; }
-    carousel(host, cards.join(''), t('carousel_updates'));
 }
 
 function renderLineup() {

@@ -113,12 +113,7 @@
   "lw_story_link": "試讀序章（韓文）",
   "lw_teaser": "預告片 · 10 秒",
   "lw_sound_on": "開啟聲音",
-  "lw_sound_off": "關閉聲音",
-  "updates_title": "最近更新。",
-  "updates_sub": "新加入的 App，以及最近推出新版本的 App。",
-  "badge_new": "新加入",
-  "badge_update": "已更新 · {v}",
-  "carousel_updates": "最近更新列表"
+  "lw_sound_off": "關閉聲音"
  },
  "projects": {
   "1": {

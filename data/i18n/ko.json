@@ -113,11 +113,6 @@
   "lw_story_link": "서장 미리 읽기",
   "lw_teaser": "티저 영상 · 10초",
   "lw_sound_on": "소리 켜기",
-  "lw_sound_off": "소리 끄기",
-  "updates_title": "최근 업데이트.",
-  "updates_sub": "새로 추가한 앱과 최근 새 버전이 나온 앱입니다.",
-  "badge_new": "새로 추가",
-  "badge_update": "업데이트 · {v}",
-  "carousel_updates": "최근 업데이트 목록"
+  "lw_sound_off": "소리 끄기"
  }
 }

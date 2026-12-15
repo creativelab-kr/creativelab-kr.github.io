@@ -113,12 +113,7 @@
   "lw_story_link": "Den Anfang lesen (Koreanisch)",
   "lw_teaser": "Teaser · 10 Sekunden",
   "lw_sound_on": "Ton einschalten",
-  "lw_sound_off": "Ton ausschalten",
-  "updates_title": "Neueste Updates.",
-  "updates_sub": "Neu aufgenommene Apps und Apps mit einer neuen Version.",
-  "badge_new": "Neu aufgenommen",
-  "badge_update": "Aktualisiert · {v}",
-  "carousel_updates": "Liste der neuesten Updates"
+  "lw_sound_off": "Ton ausschalten"
  },
  "projects": {
   "1": {

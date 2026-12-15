@@ -113,12 +113,7 @@
   "lw_story_link": "Read the opening",
   "lw_teaser": "Teaser · 10 seconds",
   "lw_sound_on": "Turn sound on",
-  "lw_sound_off": "Turn sound off",
-  "updates_title": "Recent updates.",
-  "updates_sub": "Newly added apps and apps with a recent new version.",
-  "badge_new": "Newly added",
-  "badge_update": "Updated · {v}",
-  "carousel_updates": "Recent updates list"
+  "lw_sound_off": "Turn sound off"
  },
  "projects": {
   "1": {

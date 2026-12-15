@@ -113,12 +113,7 @@
   "lw_story_link": "试读序章（韩文）",
   "lw_teaser": "预告片 · 10 秒",
   "lw_sound_on": "打开声音",
-  "lw_sound_off": "关闭声音",
-  "updates_title": "最近更新。",
-  "updates_sub": "新加入的应用，以及最近推出新版本的应用。",
-  "badge_new": "新加入",
-  "badge_update": "已更新 · {v}",
-  "carousel_updates": "最近更新列表"
+  "lw_sound_off": "关闭声音"
  },
  "projects": {
   "1": {
