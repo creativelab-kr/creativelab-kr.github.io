@@ -466,6 +466,11 @@ a { color: inherit; text-decoration: none; }
     overflow: hidden;
 }
 .ftile-media .phone { width: clamp(230px, 30vw, 340px); }
+/* Lostward 큰 타일(대표님 12/15 "Tidal Kart 위에") — 로고와 티저 첫 장면 */
+.ftile-lw .ftile-name { line-height: 0; }
+.ftile-logo { display: inline-block; width: min(100%, 420px); height: auto; }
+.ftile-media-wide { height: auto; padding: 0 var(--gutter) clamp(52px, 7vw, 88px); }
+.ftile-media-wide img { display: block; width: min(100%, 960px); height: auto; border-radius: var(--radius-lg); }
 
 /* ---------- 넓은 틀 ---------- */
 .container-wide {

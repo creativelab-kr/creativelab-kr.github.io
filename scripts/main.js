@@ -392,6 +392,12 @@ function shippedOf(categoryId) {
  */
 const FEATURED_IDS = [74, 41, 20, 1, 2, 16, 6, 85]; // 하루 AI, 군웅천하, Q-City, 달력, 오늘의 노래, 수담, DailyMap, Tidal Kart (대표님 10/16 최종)
 /**
+ * 고정 예외 — 대표님 12/15 13:1x "회사 홈페이지에서 메인화면에서 Lostward는 Tidal Kart 위에다 추가해".
+ * 대표 큰 타일 구역에서 Tidal Kart(85) 바로 앞에 Lostward 타일을 둔다. 인기·매출 자동 정렬(app_order.py --apply)은
+ * LINEUP_ORDER 한 줄만 고치므로 이 자리를 건드리지 않는다. 바꿀 때는 대표님 지시로만.
+ */
+const FEATURED_LOSTWARD_BEFORE = 85;
+/**
  * "모든 제품" 줄과 첫 화면 회전 링의 순서 — 대표님 12/15 11:2x "홈페이지 앱 순서는 인기앱, 매출 순".
  * 최근 30일 매출 순 → 같으면 최근 30일 다운로드 순 → 숫자 없으면 그 전 순서(12/15 내부 실측, 숫자는 화면·소스에 쓰지 않음).
  * 여기 없는 새 출시 앱은 맨 뒤.
@@ -500,7 +506,14 @@ function renderRing() {
 function renderProducts() {
     const feature = document.getElementById('featureTiles');
     if (!feature) return;
-    feature.innerHTML = withShot(FEATURED_IDS).map((p, i) => {
+    const items = [];
+    withShot(FEATURED_IDS).forEach(p => {
+        if (p.id === FEATURED_LOSTWARD_BEFORE) items.push('lostward');
+        items.push(p);
+    });
+    if (!items.includes('lostward')) items.push('lostward');
+    feature.innerHTML = items.map((p, i) => {
+        if (p === 'lostward') return lostwardTile(i % 2 === 0);
         const category = categoryOf(p);
         return `<article class="ftile ${i % 2 ? '' : 'ftile-soft'}">
             <div class="ftile-copy">
@@ -513,6 +526,30 @@ function renderProducts() {
             <div class="ftile-media">${p.shot ? phone(p) : ringPhone(p, false)}</div>
         </article>`;
     }).join('');
+}
+
+/**
+ * Lostward 큰 타일 — /lostward 표지의 로고·한 줄·소개 글과 티저 첫 장면 그대로. 출시 전이라 받기 단추·가격은 없다.
+ */
+function lostwardTile(soft) {
+    const c = state.categories.find(x => x.id === 'lostward');
+    if (!c || !c.game) return '';
+    const site = c.site ? encodeURI(state.lang === 'ko' ? c.site.ko : c.site.other) : '';
+    return `<article class="ftile ftile-lw ${soft ? 'ftile-soft' : ''}">
+            <div class="ftile-copy">
+                <p class="ftile-eyebrow">${escapeHtml(t('lw_store'))}</p>
+                <h2 class="ftile-name"><img class="ftile-logo" src="${encodeURI(c.game.logo)}" alt="${escapeHtml(c.name)}"
+                    width="1428" height="408" loading="lazy" decoding="async"></h2>
+                <p class="ftile-headline">${escapeHtml(c.vision)}</p>
+                <p class="ftile-pitch">${escapeHtml(c.lede)}</p>
+                <p class="tile-links">
+                    <a class="tile-link" href="#/c/lostward">${escapeHtml(t('more'))} ${ICONS.chevronSmall}</a>
+                    ${site ? `<a class="tile-link" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
+                </p>
+            </div>
+            <div class="ftile-media ftile-media-wide"><img src="${encodeURI(c.game.loopPoster)}" alt=""
+                width="1280" height="720" loading="lazy" decoding="async"></div>
+        </article>`;
 }
 
 /** 캐러셀 카드 하나. 화면 사진이 있으면 폰 틀, 없으면 앱 아이콘을 크게. */
