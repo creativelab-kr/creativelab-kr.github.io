@@ -181,6 +181,7 @@ a.more:hover { text-decoration: underline; }
 .sample { background: var(--card); border-radius: var(--radius); padding: clamp(28px, 5vw, 56px) clamp(20px, 6vw, 72px); margin: 20px auto 0; max-width: 760px; }
 .sample h3 { font-family: var(--serif); text-align: center; margin-bottom: 1.2em; }
 .sample p { font-family: var(--serif); font-size: 19px; line-height: 1.9; margin: 0 0 1em; text-indent: 1em; }
+.sample .cta-end { justify-content: center; margin-top: 18px; }
 .sample p.more { text-indent: 0; text-align: center; color: var(--ink-2); font-family: var(--sans); font-size: 16px; margin-top: 1.6em; }
 .seller h2 { font-size: 17px; letter-spacing: 0; }
 .seller dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; margin: 12px 0 0; max-width: 760px; }
@@ -198,6 +199,12 @@ a.more:hover { text-decoration: underline; }
 @media (max-width: 820px) {
   .book-grid { grid-template-columns: 1fr; gap: 24px; }
   .book-cover { max-width: 260px; }
+  /* 모바일: 구매 단추를 제목 바로 아래로(12/15 검수 ②) — 줄거리는 그 아래 */
+  .book-copy { display: flex; flex-direction: column; }
+  .book-copy > * { order: 4; }
+  .book-copy > .eyebrow { order: 1; }
+  .book-copy > .h2 { order: 2; }
+  .book-copy > .cta { order: 3; margin: 16px 0 20px; }
   .plates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .two { grid-template-columns: 1fr; }
 }
