@@ -391,12 +391,12 @@ function shippedOf(categoryId) {
  * 영역 이미지는 tools/render-areas 로 렌더링한 것(assets/areas)이다.
  */
 const FEATURED_IDS = [74, 41, 20, 1, 2, 16, 6, 85]; // 하루 AI, 군웅천하, Q-City, 달력, 오늘의 노래, 수담, DailyMap, Tidal Kart (대표님 10/16 최종)
-/** 캐러셀 앞쪽 순서. 화면 사진이 있는 것을 먼저, 나머지는 아이콘 카드로 뒤에 붙는다. */
-/** 아래 "모든 제품" 목록 맨 끝 8개(대표님 10/16 22:5x). */
-const LINEUP_TOP = [74, 41, 20, 1, 2, 16, 6, 85];
-// 새로 추가한 앱(대표님 12/15 10:5x "모든 제품에 추가"·"상단에 회전에도 추가") — 모든 제품 줄 맨 앞, 회전 링은 맨 앞 앱 바로 다음.
-const NEW_IDS = [94, 93];
-const LINEUP_LEAD = [...NEW_IDS, 15, 72, 41, 17, 34, 20, 18, 9, 2, 8, 4, 31, 14];
+/**
+ * "모든 제품" 줄과 첫 화면 회전 링의 순서 — 대표님 12/15 11:2x "홈페이지 앱 순서는 인기앱, 매출 순".
+ * 최근 30일 매출 순 → 같으면 최근 30일 다운로드 순 → 숫자 없으면 그 전 순서(12/15 내부 실측, 숫자는 화면·소스에 쓰지 않음).
+ * 여기 없는 새 출시 앱은 맨 뒤.
+ */
+const LINEUP_ORDER = [1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 75, 91, 93, 21, 35];
 
 function byId(id) {
     return state.projects.find(p => p.id === id);
@@ -466,15 +466,11 @@ function krStoreNote(project) {
 
 /**
  * 첫 화면의 회전 링에 올릴 앱 — 출시한 앱 전부.
- * 맨 앞은 캐러셀 앞줄(LINEUP_LEAD) 첫 앱이고, 바로 아래 큰 타일(달력·수담)은 링의 뒤쪽 끝에 둔다
- * — 첫 화면과 그 아래 타일에 같은 화면이 연달아 보이지 않게.
+ * 순서는 LINEUP_ORDER(인기·매출 순).
  */
 function ringProjects() {
-    // 기존 회전 순서는 그대로 두고(맨 앞 앱 = 첫 화면 미리 받기 그림), 새 앱만 맨 앞 바로 다음에 끼운다.
-    const all = lineupProjects().filter(isShipped);
-    const fresh = all.filter(p => NEW_IDS.includes(p.id));
-    const base = all.filter(p => !NEW_IDS.includes(p.id));
-    return base.slice(0, 1).concat(fresh, base.slice(1));
+    // "모든 제품" 줄과 같은 순서(LINEUP_ORDER). 맨 앞 앱의 화면 사진은 index.html 이 미리 받는다.
+    return lineupProjects().filter(isShipped);
 }
 
 /** 폰 틀 한 장. 화면 사진이 없는 앱은 같은 틀 안에 앱 아이콘을 크게 세운다. */
@@ -555,15 +551,13 @@ function productCard(project) {
 }
 
 function lineupProjects() {
-    // 나머지 앱은 원래 순서(앞줄 → 화면 사진 있는 순), 대표 8개는 그 뒤 맨 끝에 정해진 순서로
-    const top = LINEUP_TOP.map(byId).filter(p => isShipped(p) || isComing(p));
-    const topIds = new Set(top.map(p => p.id));
-    const lead = LINEUP_LEAD.map(byId).filter(p => isShipped(p) && !topIds.has(p.id));
-    const seen = new Set([...topIds, ...lead.map(p => p.id)]);
+    // 인기·매출 순(LINEUP_ORDER), 목록에 없는 출시 앱은 화면 사진 있는 것 먼저 맨 뒤에
+    const ranked = LINEUP_ORDER.map(byId).filter(p => p && isShipped(p));
+    const seen = new Set(ranked.map(p => p.id));
     const rest = state.projects
         .filter(p => isShipped(p) && !seen.has(p.id))
         .sort((a, b) => (b.shot ? 1 : 0) - (a.shot ? 1 : 0) || a.id - b.id);
-    return lead.concat(rest, top);
+    return ranked.concat(rest);
 }
 
 /**
