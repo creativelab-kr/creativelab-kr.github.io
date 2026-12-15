@@ -392,11 +392,11 @@ function shippedOf(categoryId) {
  */
 const FEATURED_IDS = [74, 41, 20, 1, 2, 16, 6, 85]; // 하루 AI, 군웅천하, Q-City, 달력, 오늘의 노래, 수담, DailyMap, Tidal Kart (대표님 10/16 최종)
 /**
- * 고정 예외 — 대표님 12/15 13:1x "회사 홈페이지에서 메인화면에서 Lostward는 Tidal Kart 위에다 추가해".
- * 대표 큰 타일 구역에서 Tidal Kart(85) 바로 앞에 Lostward 타일을 둔다. 인기·매출 자동 정렬(app_order.py --apply)은
+ * 고정 예외 — 대표님 12/15 13:3x "순서를 Tidal Kart 밑애 lostward 해줘"(13:1x "위에다"를 대체).
+ * 대표 큰 타일 구역에서 Tidal Kart(85) 바로 뒤(아래)에 Lostward 타일을 둔다. 인기·매출 자동 정렬(app_order.py --apply)은
  * LINEUP_ORDER 한 줄만 고치므로 이 자리를 건드리지 않는다. 바꿀 때는 대표님 지시로만.
  */
-const FEATURED_LOSTWARD_BEFORE = 85;
+const FEATURED_LOSTWARD_AFTER = 85;
 /**
  * "모든 제품" 줄과 첫 화면 회전 링의 순서 — 대표님 12/15 11:2x "홈페이지 앱 순서는 인기앱, 매출 순".
  * 최근 30일 매출 순 → 같으면 최근 30일 다운로드 순 → 숫자 없으면 그 전 순서(12/15 내부 실측, 숫자는 화면·소스에 쓰지 않음).
@@ -508,8 +508,8 @@ function renderProducts() {
     if (!feature) return;
     const items = [];
     withShot(FEATURED_IDS).forEach(p => {
-        if (p.id === FEATURED_LOSTWARD_BEFORE) items.push('lostward');
         items.push(p);
+        if (p.id === FEATURED_LOSTWARD_AFTER) items.push('lostward');
     });
     if (!items.includes('lostward')) items.push('lostward');
     feature.innerHTML = items.map((p, i) => {
