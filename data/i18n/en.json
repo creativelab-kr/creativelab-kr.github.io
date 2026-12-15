@@ -113,7 +113,12 @@
   "lw_story_link": "Read the opening",
   "lw_teaser": "Teaser · 10 seconds",
   "lw_sound_on": "Turn sound on",
-  "lw_sound_off": "Turn sound off"
+  "lw_sound_off": "Turn sound off",
+  "updates_title": "Recent updates.",
+  "updates_sub": "Newly added apps and apps with a recent new version.",
+  "badge_new": "Newly added",
+  "badge_update": "Updated · {v}",
+  "carousel_updates": "Recent updates list"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "Janggi, with the official rules.",
    "pitch": "Setup variants, passing, and point scoring included.",
    "summary": "An app for playing traditional Korean Janggi with the official rules, including 4 setup variants, passing, and point scoring. The new engine genuinely reads deeper at higher difficulty levels, and the game screen shows the depth the AI just calculated. The rules are implemented in two independent versions whose results are compared automatically.",
-   "why": "An app for playing traditional Korean Janggi with the official rules. It has 4 setup variants, passing, and point scoring, in 5 languages. We stripped out servers, sign-in, and the cloud, so not a single piece of data leaves the device."
+   "why": "An app for playing traditional Korean Janggi with the official rules. It has 4 setup variants, passing, and point scoring, in 5 languages. Play and lessons run on the device, with no sign-in."
   },
   "19": {
    "title": "Ttorang",
@@ -258,7 +263,7 @@
    "title": "Retro Arcade",
    "headline": "An arcade we made ourselves.",
    "pitch": "A collection of original arcade games. No ads, no purchases, no account.",
-   "summary": "An arcade of 27 original arcade games we made ourselves (1.1.0). We use no one else's game files, and every game is our own, with no ads, no purchases, and no account. Available in 175 regions.",
+   "summary": "An arcade of 27 original arcade games we made ourselves. We use no one else's game files, and every game is our own, with no ads, no purchases, and no account. Available in 175 regions.",
    "why": "It began as an app that imitated old game consoles, but it relied on other people's game files, so we changed direction. We built every game ourselves and rebuilt it as an arcade collection that runs the same way on the web with the same engine. It started with 7 games in 1.0 and grew to 27 in 1.1.0."
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "Rival Kingdoms",
    "headline": "Unify the realm, no gacha.",
    "pitch": "Domestic affairs, diplomacy, schemes, and battle. A turn-based Three Kingdoms strategy played one month at a time.",
-   "summary": "A turn-based strategy simulation set in the Central Plains at the end of the Han dynasty, where you handle domestic affairs, diplomacy, schemes, and battle one month at a time. Portraits and stats are original, and with no gacha, ads, purchases, or accounts, a full game runs to the end even in airplane mode. In 5 languages.",
+   "summary": "A turn-based strategy simulation set in the Central Plains at the end of the Han dynasty, where you handle domestic affairs, diplomacy, schemes, and battle one month at a time. Portraits and stats are original, and with no gacha and no accounts, a full game runs to the end even in airplane mode. In 5 languages.",
    "why": "When we researched, we found a gap on mobile. A turn-based Three Kingdoms game that runs offline, has no gacha, is lightweight, and supports many languages. With no server, there is no shutdown either."
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield: Offline 3D Survival Match",
    "headline": "Drop in with 29 others and outlast them.",
    "pitch": "Stay inside the shrinking safe zone to the end and you win. Play offline against AI players, with no sign-up. A match takes about 8 minutes.",
-   "summary": "A 3D survival match where 30 players drop into one arena and the last one standing inside the shrinking safe zone wins. You play offline against up to 29 AI players. Use buildings and vehicles, and if you are tagged by a paint round you can keep watching the rest of the match. A match takes about 8 minutes, no internet connection or sign-up is needed, there are no ads or loot boxes, and no personal data is collected.",
+   "summary": "A 3D survival match where 30 players drop into one arena and the last one standing inside the shrinking safe zone wins. You play offline against up to 29 AI players. Use buildings and vehicles, and if you are tagged by a paint round you can keep watching the rest of the match. A match takes about 8 minutes, no internet connection or sign-up is needed, there are no loot boxes or in-app purchases, and no personal data is collected.",
    "why": "The match runs on the device against AI players, so it opens without an internet connection, and there is no sign-up and no personal data collected."
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "Compare remittances by what your family receives.",
+   "pitch": "For the same amount sent, it splits out the fee and the cost built into the exchange rate, and ranks methods by what your family actually gets.",
+   "summary": "A calculator that compares ways to send money abroad by what your family receives, not just the fee. It sets bank counters, bank apps, specialist remittance apps and express money transfer services side by side for the same amount, and if you copy three numbers from your own remittance app's quote, it works out the cost built into the exchange rate. It never sends money or asks for account numbers or names, and it covers 17 countries in 7 languages.",
+   "why": "The same amount sent home can arrive as different sums depending on the method. Fees alone don't show the full cost: the exchange rate also affects how much your family receives, so we built a calculator that shows those differences in numbers. It does not send money on your behalf and is not affiliated with any remittance company."
+  },
+  "94": {
+   "title": "Chart Tutor",
+   "headline": "Learn chart indicators, one day at a time.",
+   "pitch": "Step through a simulated stock day by day, make virtual trades, and learn what the day's indicators mean in plain language.",
+   "summary": "A chart study app: step through simulated stocks one day at a time, make virtual trades, and learn in plain language how that day's RSI, MACD, moving averages and Bollinger Bands are generally read. A new practice scenario becomes available each day, alongside 7 lessons, knowledge-check quizzes and a virtual practice account. All charts use practice data; there are no live market prices or real trades.",
+   "why": "Knowing the name of an indicator is not the same as understanding it. Using practice data instead of real money or live market prices, you make decisions one trading day at a time, and the app also explains the limit: indicators alone cannot tell you the next move. It is an educational app and does not recommend buying or selling any stock."
   }
  },
  "categories": {

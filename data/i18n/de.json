@@ -113,7 +113,12 @@
   "lw_story_link": "Den Anfang lesen (Koreanisch)",
   "lw_teaser": "Teaser · 10 Sekunden",
   "lw_sound_on": "Ton einschalten",
-  "lw_sound_off": "Ton ausschalten"
+  "lw_sound_off": "Ton ausschalten",
+  "updates_title": "Neueste Updates.",
+  "updates_sub": "Neu aufgenommene Apps und Apps mit einer neuen Version.",
+  "badge_new": "Neu aufgenommen",
+  "badge_update": "Aktualisiert · {v}",
+  "carousel_updates": "Liste der neuesten Updates"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "Janggi nach den offiziellen Regeln.",
    "pitch": "Mit Aufstellungsvarianten, Aussetzen und Punktewertung.",
    "summary": "Eine App für das traditionelle koreanische Janggi nach den offiziellen Regeln, mit 4 Aufstellungsvarianten, Aussetzen und Punktewertung. Die neue Engine rechnet auf höheren Stufen tatsächlich tiefer, und der Spielbildschirm zeigt die Tiefe, die die KI gerade berechnet hat. Die Regeln sind in zwei unabhängigen Fassungen umgesetzt, deren Ergebnisse automatisch verglichen werden.",
-   "why": "Eine App für das traditionelle koreanische Janggi nach den offiziellen Regeln. Sie bietet 4 Aufstellungsvarianten, Aussetzen und Punktewertung, in 5 Sprachen. Server, Anmeldung und Cloud haben wir komplett entfernt, sodass kein einziges Datum das Gerät verlässt."
+   "why": "Eine App für das traditionelle koreanische Janggi nach den offiziellen Regeln. Sie bietet 4 Aufstellungsvarianten, Aussetzen und Punktewertung, in 5 Sprachen. Partien und Lektionen laufen auf dem Gerät, ohne Anmeldung."
   },
   "19": {
    "title": "Ttorang",
@@ -258,7 +263,7 @@
    "title": "Retro Arcade",
    "headline": "Eine Spielhalle, selbst gebaut.",
    "pitch": "Eine Sammlung originaler Arcade-Spiele. Ohne Werbung, ohne Käufe, ohne Konto.",
-   "summary": "Eine Spielhalle mit 27 selbst entwickelten Arcade-Spielen (1.1.0). Wir verwenden keine fremden Spieldateien, jedes Spiel ist unser eigenes, ohne Werbung, ohne Käufe und ohne Konto. In 175 Regionen verfügbar.",
+   "summary": "Eine Spielhalle mit 27 selbst entwickelten Arcade-Spielen. Wir verwenden keine fremden Spieldateien, jedes Spiel ist unser eigenes, ohne Werbung, ohne Käufe und ohne Konto. In 175 Regionen verfügbar.",
    "why": "Ursprünglich war es eine App, die alte Spielkonsolen nachahmte, doch sie beruhte auf fremden Spieldateien, deshalb haben wir die Richtung geändert. Wir haben alle Spiele selbst gebaut und die App als Arcade-Sammlung neu aufgesetzt, die mit derselben Engine auch im Web läuft. Sie begann in Version 1.0 mit 7 Spielen und wuchs in 1.1.0 auf 27."
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "Rival Kingdoms",
    "headline": "Das Reich einen, ohne Gacha.",
    "pitch": "Innenpolitik, Diplomatie, Intrigen und Schlachten. Eine rundenbasierte Strategie der Drei Reiche, Monat für Monat.",
-   "summary": "Eine rundenbasierte Strategiesimulation in den Zentralebenen am Ende der Han-Dynastie, in der Sie Innenpolitik, Diplomatie, Intrigen und Schlachten Monat für Monat lenken. Porträts und Werte sind eigene Arbeiten, und ohne Gacha, Werbung, Käufe oder Konten läuft eine ganze Partie bis zum Ende, sogar im Flugmodus. In 5 Sprachen.",
+   "summary": "Eine rundenbasierte Strategiesimulation in den Zentralebenen am Ende der Han-Dynastie, in der Sie Innenpolitik, Diplomatie, Intrigen und Schlachten Monat für Monat lenken. Porträts und Werte sind eigene Arbeiten, und ohne Gacha und ohne Konto läuft eine ganze Partie bis zum Ende, sogar im Flugmodus. In 5 Sprachen.",
    "why": "Bei unserer Recherche fanden wir eine Lücke auf dem Handy. Ein rundenbasiertes Spiel der Drei Reiche, das offline läuft, kein Gacha hat, schlank ist und viele Sprachen unterstützt. Ohne Server gibt es auch keine Abschaltung."
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield: Offline 3D Survival Match",
    "headline": "Mit 29 anderen abspringen und am längsten durchhalten.",
    "pitch": "Wer bis zum Ende in der schrumpfenden Sicherheitszone bleibt, gewinnt. Offline gegen KI-Spieler, ohne Anmeldung. Ein Spiel dauert etwa 8 Minuten.",
-   "summary": "Ein 3D-Survival-Match: 30 Spieler springen in einer Arena ab, und wer zuletzt in der schrumpfenden Sicherheitszone übrig bleibt, gewinnt. Du spielst offline gegen bis zu 29 KI-Spieler. Nutze Gebäude und Fahrzeuge, und wenn dich eine Farbkugel trifft, kannst du den Rest des Spiels weiter ansehen. Ein Spiel dauert etwa 8 Minuten, es braucht weder eine Internetverbindung noch eine Anmeldung, es gibt keine Werbung und keine Lootboxen, und es werden keine personenbezogenen Daten erhoben.",
+   "summary": "Ein 3D-Survival-Match: 30 Spieler springen in einer Arena ab, und wer zuletzt in der schrumpfenden Sicherheitszone übrig bleibt, gewinnt. Du spielst offline gegen bis zu 29 KI-Spieler. Nutze Gebäude und Fahrzeuge, und wenn dich eine Farbkugel trifft, kannst du den Rest des Spiels weiter ansehen. Ein Spiel dauert etwa 8 Minuten, es braucht weder eine Internetverbindung noch eine Anmeldung, es gibt keine Lootboxen und keine In-App-Käufe, und es werden keine personenbezogenen Daten erhoben.",
    "why": "Das Match läuft auf dem Gerät gegen KI-Spieler, daher startet es auch ohne Internetverbindung, ohne Anmeldung und ohne erhobene personenbezogene Daten."
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "Überweisungen danach vergleichen, was Ihre Familie bekommt.",
+   "pitch": "Trennt bei gleichem Betrag die Gebühr von den im Wechselkurs enthaltenen Kosten und sortiert nach dem Betrag, der wirklich ankommt.",
+   "summary": "Ein Rechner, der Wege für Auslandsüberweisungen danach vergleicht, was Ihre Familie erhält, nicht nur nach der Gebühr. Er stellt Bankschalter, Banking-App, spezialisierte Überweisungs-Apps und Express-Überweisungsdienste für denselben Betrag nebeneinander, und wenn Sie drei Zahlen aus dem Angebot Ihrer Überweisungs-App übertragen, berechnet er auch die im Wechselkurs enthaltenen Kosten. Er überweist kein Geld, fragt weder Kontonummern noch Namen ab und deckt 17 Länder in 7 Sprachen ab.",
+   "why": "Derselbe Betrag kann je nach Methode unterschiedlich ankommen. Die Gebühr allein zeigt nicht die vollen Kosten: Auch der Wechselkurs beeinflusst, wie viel Ihre Familie erhält. Deshalb haben wir einen Rechner gebaut, der diese Unterschiede in Zahlen zeigt. Er überweist kein Geld für Sie und arbeitet mit keinem Überweisungsanbieter zusammen."
+  },
+  "94": {
+   "title": "Chart Tutor",
+   "headline": "Chart-Indikatoren lernen, Tag für Tag.",
+   "pitch": "Eine simulierte Aktie Tag für Tag weiterschalten, virtuell handeln und in einfachen Worten sehen, was die Indikatoren des Tages bedeuten.",
+   "summary": "Eine App zum Chart-Lernen: Schalten Sie simulierte Aktien Tag für Tag weiter, handeln Sie virtuell und erfahren Sie in einfachen Worten, wie RSI, MACD, gleitende Durchschnitte und Bollinger-Bänder an diesem Tag üblicherweise gelesen werden. Jeden Tag gibt es ein neues Übungsszenario, dazu 7 Lektionen, Wissensquiz und ein virtuelles Übungskonto. Alle Charts nutzen Übungsdaten; echte Kurse oder echte Orders gibt es nicht.",
+   "why": "Den Namen eines Indikators zu kennen ist nicht dasselbe, wie ihn zu verstehen. Mit Übungsdaten statt echtem Geld oder Live-Kursen entscheiden Sie Tag für Tag, und die App erklärt auch die Grenze: Indikatoren allein sagen die nächste Bewegung nicht voraus. Es ist eine Lern-App und empfiehlt weder Kauf noch Verkauf einer Aktie."
   }
  },
  "categories": {

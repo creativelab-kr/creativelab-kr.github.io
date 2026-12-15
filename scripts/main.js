@@ -215,6 +215,7 @@ async function initializeApp() {
 
     renderRing();
     renderProducts();
+    renderUpdates();
     renderLineup();
     renderAreas();
     setupContact();
@@ -514,8 +515,9 @@ function renderProducts() {
 }
 
 /** 캐러셀 카드 하나. 화면 사진이 있으면 폰 틀, 없으면 앱 아이콘을 크게. */
-function productCard(project) {
+function productCard(project, note = '') {
     const category = categoryOf(project);
+    const badge = note ? `<span class="ccard-badge">${escapeHtml(note)}</span>` : '';
     const media = project.shot
         ? phone(project, { extra: 'phone-card' })
         : `<span class="ccard-icon"><img src="${encodeURI(project.icon)}" alt="${escapeHtml(t('alt_icon', {name: project.title}))}"
@@ -539,7 +541,7 @@ function productCard(project) {
         <${soon ? 'div' : 'a'} class="ccard-hit"${soon ? '' : ` href="#/p/${project.id}"`}>
             <span class="ccard-media">${media}</span>
             <span class="ccard-copy">
-                <span class="ccard-cat">${escapeHtml(category ? category.name : '')}</span>
+                ${badge}<span class="ccard-cat">${escapeHtml(category ? category.name : '')}</span>
                 <span class="ccard-name">${escapeHtml(project.title)}</span>
                 <span class="ccard-line">${escapeHtml(project.headline || '')}</span>
             </span>
@@ -641,6 +643,30 @@ function enableDragScroll(track, page) {
     window.addEventListener('pointerup', end);
     window.addEventListener('pointercancel', end);
     track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+}
+
+/**
+ * 최근 업데이트 — App Store Connect 실측(business-plan/homepage/launched-apps-ios-2026-12-15.md) 기준,
+ * 새 앱 먼저, 그다음 최근 출시 버전 날짜가 늦은 순. 버전은 출시된 것만 적는다(심사 중·준비 중 금지).
+ * [사이트 id, 'new' | 출시 버전]
+ */
+const RECENT = [
+    [94, 'new'], [93, 'new'],
+    [41, '1.2.0'], [9, '1.0.7'], [73, '1.0.1'], [90, '1.3.1'], [12, '1.1.0'], [20, '1.2.0'],
+    [7, '1.1.0'], [33, '1.0.4'], [80, '1.1.0'], [6, '1.2.0'], [35, '1.0.4'], [84, '1.1.0'],
+    [36, '1.0.3'], [18, '1.1.1'], [34, '1.2.0'], [16, '1.0.20'],
+];
+
+function renderUpdates() {
+    const host = document.getElementById('updatesCarousel');
+    if (!host) return;
+    const cards = RECENT
+        .map(([id, v]) => [byId(id), v])
+        .filter(([p]) => p && isShipped(p))
+        .map(([p, v]) => productCard(p, v === 'new' ? t('badge_new') : t('badge_update', { v })));
+    const section = document.getElementById('updates');
+    if (!cards.length) { if (section) section.hidden = true; return; }
+    carousel(host, cards.join(''), t('carousel_updates'));
 }
 
 function renderLineup() {
@@ -1378,10 +1404,10 @@ function getDefaultProjects() {
           icon: 'assets/icons/song.png', links: {'appstore':'https://apps.apple.com/app/id6785766359','googleplay':'https://play.google.com/store/apps/details?id=com.creativelab.todays_song'} },
         { id: 3, title: 'myTV', category: 'life', status: '출시',
           summary: '웹에서 보던 영상을 스마트TV로 바로 띄워 주는 캐스팅 앱. TV 종류마다 다른 세 가지 연결 방식을 각각 직접 구현해, 화면 미러링이 아니라 원본 스트림을 넘깁니다.',
-          icon: 'assets/icons/mytv.png', links: {'appstore':'https://apps.apple.com/app/id6792300908'} },
+          icon: 'assets/icons/mytv.png', links: {'appstore':'https://apps.apple.com/app/id6792300908','googleplay':'https://play.google.com/store/apps/details?id=com.creativelab.mytv'} },
         { id: 4, title: '음성노트', category: 'work', status: '출시',
           summary: '녹음하면 곧바로 글로 받아 적어 회의록을 만드는 노트. 음성 인식이 전부 기기 안에서 돌아 오디오가 네트워크로 나가지 않고, 인터넷 없이도 동작합니다.',
-          icon: 'assets/icons/voicenotes.png', links: {'appstore':'https://apps.apple.com/app/id6795930564'} },
+          icon: 'assets/icons/voicenotes.png', links: {'appstore':'https://apps.apple.com/app/id6795930564','googleplay':'https://play.google.com/store/apps/details?id=com.creativelab.voicenotes'} },
         { id: 5, title: 'Cardly', category: 'work', status: '출시',
           summary: '명함을 찍으면 이름·연락처를 읽어 정리해 주는 명함 관리. 문자 인식을 기기 안에서 처리하고, 연락처 저장과 엑셀 내보내기까지 오프라인으로 끝냅니다.',
           icon: 'assets/icons/cardly.png', links: {'appstore':'https://apps.apple.com/app/id6802890268'} },
@@ -1408,7 +1434,7 @@ function getDefaultProjects() {
           icon: 'assets/icons/studentlife.png', links: {'appstore':'https://apps.apple.com/app/id6807406672'} },
         { id: 13, title: '진로나침반', category: 'learn', status: '출시',
           summary: '성격 유형으로 맞는 전공과 직업을 좁혀 주는 진로 탐색. 검사 결과를 서버로 보내지 않고 기기 안에서 매칭하며 5개 언어를 지원합니다.',
-          icon: 'assets/icons/careercompass.png', links: {'appstore':'https://apps.apple.com/app/id6807407170'} },
+          icon: 'assets/icons/careercompass.png', links: {'appstore':'https://apps.apple.com/app/id6807407170','googleplay':'https://play.google.com/store/apps/details?id=com.creativelab.careercompass'} },
         { id: 14, title: 'Fretwise', category: 'learn', status: '출시',
           summary: '기타와 우쿨렐레의 코드 운지와 진행을 단계별로 익히는 연습 앱. 학습 이론을 그대로 구현한 코치가 오늘 연습할 코드를 골라 주고, 곡집의 반주를 앱이 박자에 맞춰 들려줘 함께 칠 수 있습니다. 코치가 고른 오늘의 연습은 홈 화면·잠금 화면 위젯에 보이고, 곡마다 YouTube에서 연주 영상을 찾아 열 수 있습니다. 연습 계산은 전부 기기 안에서 합니다.',
           icon: 'assets/icons/fretwise.png', links: {'appstore':'https://apps.apple.com/app/id6797015161'} },
@@ -1437,7 +1463,7 @@ function getDefaultProjects() {
           summary: '진료 전 7일 동안 아침·저녁 가정혈압을 재도록 안내하고, 의사가 보는 평균을 한 줄로 만들어 주는 기록 수첩. 7·30·90일 평균과 추이를 진료실 화면 하나로 보고, 기록은 기기 안에만 남습니다.',
           icon: 'assets/icons/bpdiary.png', links: {'appstore':'https://apps.apple.com/app/id6813703005'} },
         { id: 34, title: '추억의 오락실', category: 'game', status: '출시',
-          summary: '직접 만든 오리지널 아케이드 게임 27종을 모은 오락실(1.1.0). 남의 게임 파일을 쓰지 않고 전부 자작했으며, 광고도 결제도 계정도 없습니다. 175개 지역에서 받을 수 있습니다.',
+          summary: '직접 만든 오리지널 아케이드 게임 27종을 모은 오락실. 남의 게임 파일을 쓰지 않고 전부 자작했으며, 광고도 결제도 계정도 없습니다. 175개 지역에서 받을 수 있습니다.',
           icon: 'assets/icons/retroarcade.png', links: {'appstore':'https://apps.apple.com/app/id6814755524'} },
         { id: 72, title: '수담 사활', category: 'game', status: '출시',
           summary: '정답이 하나뿐임을 증명한 바둑 사활 318문제를 입문부터 최상급까지 6단계로 푸는 앱. 1–2단계 106문제는 무료이고, 틀린 문제는 자동으로 모아 다시 풉니다. 광고·회원가입 없이 인터넷 없이 풀립니다.',
@@ -1455,7 +1481,7 @@ function getDefaultProjects() {
           summary: 'TOEIC 유형 LC·RC를 자체 제작 문항과 한국어 해설로 연습하는 영어시험 학습 앱. 받아쓰기 훈련, 간격 반복 단어장, 자동으로 쌓이는 오답노트까지 회원가입 없이 기기 안에서 동작합니다.',
           icon: 'assets/icons/englishtrainer.png', links: {'appstore':'https://apps.apple.com/app/id6807410596'} },
         { id: 41, title: '군웅천하', category: 'game', status: '출시',
-          summary: '후한 말 중원을 무대로 내정·외교·계략·전투를 한 달씩 두는 턴제 전략 시뮬레이션. 초상과 능력치는 자체 제작이고, 뽑기·광고·결제·계정 없이 비행기 모드에서도 한 판이 끝까지 이어집니다. 5개 언어.',
+          summary: '후한 말 중원을 무대로 내정·외교·계략·전투를 한 달씩 두는 턴제 전략 시뮬레이션. 초상과 능력치는 자체 제작이고, 뽑기와 계정 없이 비행기 모드에서도 한 판이 끝까지 이어집니다. 5개 언어.',
           icon: 'assets/icons/warlords.png', links: {'appstore':'https://apps.apple.com/app/id6815300497'} },
         { id: 73, title: '펼침', category: 'life', status: '출시',
           summary: '내 TXT·만화·PDF 파일을 깨진 글자 없이 여는 뷰어. EUC-KR·Shift_JIS 같은 옛 인코딩을 스스로 알아내 열고, 제목을 찾아 목차를 만들며, ZIP·CBZ 만화를 1·2·10화 순서로 정렬합니다. 서버 없이 파일과 읽은 위치는 기기 안에만 남습니다.',
@@ -1503,14 +1529,20 @@ function getDefaultProjects() {
           summary: '미국 주별 운전면허 필기시험(퍼밋) 준비 앱. 캘리포니아·텍사스·플로리다·뉴욕의 문제를 주마다 다른 시험 형식 그대로 풀 수 있습니다. 모든 문제는 각 주 운전자 핸드북으로 직접 만들었고, 해설마다 핸드북의 절과 쪽수를 보여 줍니다. 틀린 문제는 잊을 때쯤 다시 나오고, 모의고사는 주 시험과 같은 문항 수·합격선이며, 최근 답을 바탕으로 오늘 합격할 확률을 추정합니다. 화면은 한국어나 영어, 문제는 실제 시험처럼 영어입니다. 가입·광고·추적 없이 인터넷 없이도 동작하고 기록은 내 폰에만 저장됩니다. 독립 학습 앱이며 정부 기관과 관련이 없습니다.',
           icon: 'assets/icons/lanewise.png', links: {'appstore':'https://apps.apple.com/app/id6817265981'} },
         { id: 90, title: '드롭필드', category: 'game', status: '출시',
-          summary: '30명이 한 경기장에 낙하하며 시작하는 3D 서바이벌 대전. 줄어드는 안전 구역 안에서 마지막까지 남으면 우승이며, 나와 AI 선수 최대 29명이 오프라인으로 겨룹니다. 건물과 탈것을 활용하고, 페인트탄에 맞아 탈락하면 남은 경기를 관전할 수 있습니다. 한 경기 약 8분, 인터넷 연결도 회원가입도 필요 없고 광고와 뽑기(확률형 아이템)가 없으며 개인정보를 수집하지 않습니다.',
+          summary: '30명이 한 경기장에 낙하하며 시작하는 3D 서바이벌 대전. 줄어드는 안전 구역 안에서 마지막까지 남으면 우승이며, 나와 AI 선수 최대 29명이 오프라인으로 겨룹니다. 건물과 탈것을 활용하고, 페인트탄에 맞아 탈락하면 남은 경기를 관전할 수 있습니다. 한 경기 약 8분, 인터넷 연결도 회원가입도 필요 없고 뽑기(확률형 아이템)와 앱 안 결제가 없으며 개인정보를 수집하지 않습니다.',
           icon: 'assets/icons/dropfield.png', links: {'appstore':'https://apps.apple.com/app/id6839493173'} },
         { id: 89, title: '현장 스탬프', category: 'work', status: '출시',
           summary: '현장 사진에 시각과 위치를 찍어 남기는 앱. 공사 기록, 설비 점검, 청소, 시설 관리, 외근 방문에 씁니다. 사진마다 시각, 날짜, 좌표, 날씨, 메모가 들어가고 촬영 시각·장소를 바꾸는 기능은 없습니다. 사진을 고르면 파일 지문(SHA-256)과 촬영 기록을 대조해 이 폰으로 찍었는지, 찍은 뒤 바뀌었는지 확인할 수 있습니다. 확인은 사진을 찍은 폰에서만 됩니다. 가입·광고 없이, 사진과 촬영 기록은 내 폰에만 저장됩니다.',
           icon: 'assets/icons/levelshot.png', links: {'appstore':'https://apps.apple.com/app/id6817639895'} },
         { id: 88, title: '밥상노트', category: 'health', status: '출시',
           summary: '한식 식단을 빠르게 기록하는 앱. 자주 함께 먹은 밥·국·반찬 조합이 상차림으로 묶여 한 번에 기록되고, 양념과 기름은 적게·보통·많이로 조절합니다. 오늘 남은 열량에 맞춘 끼니 추천, 체중 추세, 홈 화면 위젯을 갖췄으며 묶는 계산과 추천은 기기 안에서만 이뤄집니다.',
-          icon: 'assets/icons/bapsang.png', links: {'appstore':'https://apps.apple.com/app/id6839073870'} }
+          icon: 'assets/icons/bapsang.png', links: {'appstore':'https://apps.apple.com/app/id6839073870'} },
+        { id: 93, title: '송금체크', category: 'life', status: '출시',
+          summary: '해외송금 방법을 수수료가 아니라 가족이 받는 돈으로 비교하는 계산기. 은행 창구·은행 앱·소액해외송금 앱·특급송금을 같은 금액 기준으로 견주고, 쓰는 송금 앱의 견적 숫자 세 개만 옮겨 적으면 환율에 반영된 비용까지 계산합니다. 돈을 보내거나 계좌번호·이름을 묻지 않으며, 17개 나라와 7개 언어를 지원합니다.',
+          icon: 'assets/icons/sendcheck.png', links: {'appstore':'https://apps.apple.com/app/id6816329250'} },
+        { id: 94, title: '차트선생', category: 'learn', status: '출시',
+          summary: '가상 연습 종목의 차트를 하루씩 넘기며 가상으로 사고팔아 보고, 그날의 RSI·MACD·이동평균·볼린저 밴드가 일반적으로 어떻게 읽히는지 쉬운 말로 확인하는 차트 공부 앱. 날마다 새 연습 판이 열리고, 강의 7개와 확인 퀴즈, 가상 모의계좌를 갖췄습니다. 모든 차트는 연습 데이터이며 실제 시세나 주문 기능은 없습니다.',
+          icon: 'assets/icons/charttutor.png', links: {'appstore':'https://apps.apple.com/app/id6816328817'} }
     ];
 }
 

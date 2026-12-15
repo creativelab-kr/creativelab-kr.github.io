@@ -113,7 +113,12 @@
   "lw_story_link": "試讀序章（韓文）",
   "lw_teaser": "預告片 · 10 秒",
   "lw_sound_on": "開啟聲音",
-  "lw_sound_off": "關閉聲音"
+  "lw_sound_off": "關閉聲音",
+  "updates_title": "最近更新。",
+  "updates_sub": "新加入的 App，以及最近推出新版本的 App。",
+  "badge_new": "新加入",
+  "badge_update": "已更新 · {v}",
+  "carousel_updates": "最近更新列表"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "韓國象棋，完全依照正式規則。",
    "pitch": "擺陣、虛手與計分制，一應俱全。",
    "summary": "完全依照正式規則下的韓國傳統象棋（將棋）App，備有 4 種擺陣、虛手與計分制。新引擎的難度越高，思考就真的越深，對弈畫面還會直接顯示 AI 剛剛推算的深度。規則以兩套不同的實作完成，並自動比對結果。",
-   "why": "這是完全依照正式規則下的韓國傳統象棋 App，備有 4 種擺陣、虛手與計分制，並支援 5 種語言。我們撤掉了伺服器、登入與雲端，沒有任何一筆對外通訊。"
+   "why": "這是完全依照正式規則下的韓國傳統象棋 App，備有 4 種擺陣、虛手與計分制，並支援 5 種語言。不需登入，對弈與學習功能在裝置上執行。"
   },
   "19": {
    "title": "Ttorang",
@@ -258,7 +263,7 @@
    "title": "懷舊電玩廳",
    "headline": "自己做的電玩廳。",
    "pitch": "收錄原創街機遊戲。沒有廣告、沒有付費、不用帳號。",
-   "summary": "收錄 27 款自製原創街機遊戲的電玩廳（1.1.0）。不使用他人的遊戲檔案，全部自行製作，沒有廣告、沒有付費，也不需要帳號。可在 175 個地區下載。",
+   "summary": "收錄 27 款自製原創街機遊戲的電玩廳。不使用他人的遊戲檔案，全部自行製作，沒有廣告、沒有付費，也不需要帳號。可在 175 個地區下載。",
    "why": "它原本是模擬舊遊戲機的 App，但因為架構會用到他人的遊戲檔案，所以我們改變了方向。所有遊戲都自己製作，並以同一套引擎重新打造，成為在網頁上也能原樣執行的街機合集。從 1.0 的 7 款開始，到了 1.1.0 增加為 27 款。"
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "群雄天下",
    "headline": "沒有抽卡的天下統一。",
    "pitch": "內政、外交、計謀與戰鬥。以月為單位的回合制三國策略。",
-   "summary": "以東漢末年中原為舞台，每月一回合進行內政、外交、計謀與戰鬥的回合制策略模擬遊戲。肖像與能力值皆為自製，沒有抽卡、廣告、付費與帳號，在飛航模式下也能完整玩完一局。支援 5 種語言。",
+   "summary": "以東漢末年中原為舞台，每月一回合進行內政、外交、計謀與戰鬥的回合制策略模擬遊戲。肖像與能力值皆為自製，沒有抽卡，也不需要帳號，在飛航模式下也能完整玩完一局。支援 5 種語言。",
    "why": "調查之後，我們發現行動平台上還有一塊空缺：可離線執行、沒有抽卡、輕量，並支援多種語言的回合制三國遊戲。因為沒有伺服器，也就不會有停止營運的一天。"
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield - 離線 3D 生存對戰",
    "headline": "30 人降落賽場，離線也能玩的生存對戰。",
    "pitch": "在不斷縮小的安全區內堅持到最後就能獲勝。不需網路、不需註冊的 AI 對戰，一場約 8 分鐘。",
-   "summary": "30 名選手降落到同一賽場的 3D 生存對戰，在不斷縮小的安全區內堅持到最後的人獲勝。你與最多 29 名 AI 選手離線競技。可以運用建築與載具，被螢光彈擊中淘汰後還能繼續觀戰。一場約 8 分鐘，不需連網、不需註冊，沒有廣告與抽卡（機率型道具），也不蒐集任何個人資料。",
+   "summary": "30 名選手降落到同一賽場的 3D 生存對戰，在不斷縮小的安全區內堅持到最後的人獲勝。你與最多 29 名 AI 選手離線競技。可以運用建築與載具，被螢光彈擊中淘汰後還能繼續觀戰。一場約 8 分鐘，不需連網、不需註冊，沒有抽卡（機率型道具）與 App 內購買，也不蒐集任何個人資料。",
    "why": "對戰在裝置本機與 AI 選手進行，沒有網路也能開啟，不需註冊，也不蒐集個人資料。"
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "以家人實際收到的金額比較海外匯款。",
+   "pitch": "以同一匯款金額為準，把手續費和匯率中包含的成本分開，依家人實際收到的金額排序。",
+   "summary": "以家人收到的金額、而不只看手續費來比較海外匯款方式的計算機。以同一金額比較銀行臨櫃、銀行App、小額海外匯款App和快速匯款；只要抄下你所用匯款App報價中的3個數字，就能算出匯率中包含的成本。它不匯款，也不詢問帳號或姓名，支援17個國家和7種語言。",
+   "why": "同樣的錢匯回家，換一種方式，家人收到的金額就不同。只看手續費很難看出實際到帳金額的差別，匯率中包含的成本也會產生影響，所以我們做了這個用數字呈現差距的計算機。它不代為匯款，也不與任何匯款公司合作。"
+  },
+  "94": {
+   "title": "圖表老師",
+   "headline": "一天一天學懂圖表指標。",
+   "pitch": "把練習股一天一天往後翻，進行虛擬買賣，用淺白的話弄懂當天指標的意思。",
+   "summary": "一款圖表學習App：把虛擬練習股的圖表一天一天往後翻，進行虛擬買賣，用淺白的話了解當天的RSI、MACD、移動平均線和布林通道通常如何解讀。每天開放新的練習盤，另有7堂課程、隨堂測驗和虛擬模擬帳戶。所有圖表都是練習資料，沒有真實行情，也沒有下單功能。",
+   "why": "知道指標的名稱，和理解它的意思是兩回事。我們用練習資料取代真錢和真實行情，讓你一天一天做判斷，同時也說明它的局限：只憑指標無法得知下一步走勢。這是一款教育App，不推薦買賣任何股票。"
   }
  },
  "categories": {

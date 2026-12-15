@@ -113,7 +113,12 @@
   "lw_story_link": "Lire le début (en coréen)",
   "lw_teaser": "Teaser · 10 secondes",
   "lw_sound_on": "Activer le son",
-  "lw_sound_off": "Couper le son"
+  "lw_sound_off": "Couper le son",
+  "updates_title": "Mises à jour récentes.",
+  "updates_sub": "Apps nouvellement ajoutées et apps avec une nouvelle version récente.",
+  "badge_new": "Nouvel ajout",
+  "badge_update": "Mise à jour · {v}",
+  "carousel_updates": "Liste des mises à jour récentes"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "Le janggi, selon les règles officielles.",
    "pitch": "Dispositions de départ, passe de tour et décompte des points.",
    "summary": "Une app pour jouer au janggi, le jeu traditionnel coréen, selon les règles officielles : 4 dispositions de départ, passe de tour et décompte des points. Le nouveau moteur lit réellement plus profondément à mesure que la difficulté augmente, et l’écran de jeu montre la profondeur que l’IA vient de calculer. Les règles sont implémentées en deux versions indépendantes dont les résultats sont comparés automatiquement.",
-   "why": "Une app pour jouer au janggi, le jeu traditionnel coréen, selon les règles officielles. Elle propose 4 dispositions de départ, la passe de tour et le décompte des points, en 5 langues. Nous avons retiré serveurs, connexion et cloud : aucune donnée ne quitte l’appareil."
+   "why": "Une app pour jouer au janggi, le jeu traditionnel coréen, selon les règles officielles. Elle propose 4 dispositions de départ, la passe de tour et le décompte des points, en 5 langues. Les parties et les leçons fonctionnent sur l’appareil, sans connexion à un compte."
   },
   "19": {
    "title": "Ttorang",
@@ -258,7 +263,7 @@
    "title": "Retro Arcade",
    "headline": "Une salle d’arcade que nous avons faite nous-mêmes.",
    "pitch": "Une collection de jeux d’arcade originaux. Sans publicité, sans achat, sans compte.",
-   "summary": "Une salle d’arcade de 27 jeux d’arcade originaux que nous avons créés nous-mêmes (1.1.0). Nous n’utilisons les fichiers de jeu de personne d’autre : tous les jeux sont les nôtres, sans publicité, sans achat et sans compte. Disponible dans 175 pays et régions.",
+   "summary": "Une salle d’arcade de 27 jeux d’arcade originaux que nous avons créés nous-mêmes. Nous n’utilisons les fichiers de jeu de personne d’autre : tous les jeux sont les nôtres, sans publicité, sans achat et sans compte. Disponible dans 175 pays et régions.",
    "why": "À l’origine, c’était une app qui imitait d’anciennes consoles, mais elle reposait sur les fichiers de jeu d’autrui : nous avons changé de cap. Nous avons créé tous les jeux nous-mêmes et reconstruit une collection d’arcade qui fonctionne aussi sur le web avec le même moteur. Partie de 7 jeux dans la version 1.0, elle en compte 27 dans la 1.1.0."
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "Rival Kingdoms",
    "headline": "Unifier le royaume, sans tirage.",
    "pitch": "Affaires intérieures, diplomatie, stratagèmes et batailles. Un jeu de stratégie au tour par tour des Trois Royaumes, joué mois par mois.",
-   "summary": "Une simulation de stratégie au tour par tour dans les Plaines centrales de la fin des Han, où vous gérez affaires intérieures, diplomatie, stratagèmes et batailles, un mois à la fois. Portraits et caractéristiques sont originaux ; sans tirage, sans publicité, sans achat ni compte, une partie va jusqu’au bout même en mode avion. En 5 langues.",
+   "summary": "Une simulation de stratégie au tour par tour dans les Plaines centrales de la fin des Han, où vous gérez affaires intérieures, diplomatie, stratagèmes et batailles, un mois à la fois. Portraits et caractéristiques sont originaux ; sans tirage ni compte, une partie va jusqu’au bout même en mode avion. En 5 langues.",
    "why": "En faisant nos recherches, nous avons trouvé une place vacante sur mobile : un jeu des Trois Royaumes au tour par tour, qui fonctionne hors ligne, sans tirage, léger et multilingue. Sans serveur, il n’y a pas non plus de fermeture de service."
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield: Offline 3D Survival Match",
    "headline": "Parachutez-vous à 30 et tenez plus longtemps que les autres.",
    "pitch": "Restez jusqu'au bout dans la zone de sécurité qui rétrécit et vous gagnez. Jouez hors ligne contre des joueurs IA, sans inscription. Une partie dure environ 8 minutes.",
-   "summary": "Un match de survie en 3D : 30 joueurs sautent dans une même arène, et le dernier resté dans la zone de sécurité qui rétrécit l'emporte. Vous jouez hors ligne contre jusqu'à 29 joueurs IA. Utilisez les bâtiments et les véhicules ; si une balle de peinture vous touche, vous pouvez continuer à suivre la fin de la partie. Une partie dure environ 8 minutes, aucune connexion internet ni inscription n'est nécessaire, il n'y a ni publicité ni loot box, et aucune donnée personnelle n'est collectée.",
+   "summary": "Un match de survie en 3D : 30 joueurs sautent dans une même arène, et le dernier resté dans la zone de sécurité qui rétrécit l'emporte. Vous jouez hors ligne contre jusqu'à 29 joueurs IA. Utilisez les bâtiments et les véhicules ; si une balle de peinture vous touche, vous pouvez continuer à suivre la fin de la partie. Une partie dure environ 8 minutes, aucune connexion internet ni inscription n'est nécessaire, il n'y a ni loot box ni achat intégré, et aucune donnée personnelle n'est collectée.",
    "why": "Le match se joue sur l'appareil contre des joueurs IA : il s'ouvre sans connexion internet, sans inscription et sans collecte de données personnelles."
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "Comparez les envois selon ce que reçoit votre famille.",
+   "pitch": "Pour un même montant envoyé, sépare les frais du coût intégré au taux de change et classe les méthodes selon ce que votre famille reçoit vraiment.",
+   "summary": "Une calculatrice qui compare les façons d’envoyer de l’argent à l’étranger selon ce que reçoit votre famille, et pas seulement selon les frais. Elle met côte à côte le guichet de la banque, l’app bancaire, les apps spécialisées dans les transferts et les services de transfert express pour un même montant, et si vous recopiez trois chiffres du devis de votre app de transfert, elle calcule aussi le coût intégré au taux de change. Elle n’envoie pas d’argent, ne demande ni numéro de compte ni nom, et couvre 17 pays en 7 langues.",
+   "why": "La même somme envoyée au pays peut arriver différente selon la méthode. Les frais seuls ne montrent pas le coût complet : le taux de change influe aussi sur ce que reçoit votre famille. Nous avons donc créé une calculatrice qui montre ces écarts en chiffres. Elle n’envoie pas d’argent à votre place et n’est liée à aucune société de transfert."
+  },
+  "94": {
+   "title": "Chart Tutor",
+   "headline": "Apprenez les indicateurs, jour après jour.",
+   "pitch": "Faites avancer une valeur simulée jour par jour, passez des ordres virtuels et voyez en mots simples ce que signifient les indicateurs du jour.",
+   "summary": "Une app pour apprendre à lire les graphiques : faites avancer des valeurs simulées jour par jour, passez des ordres virtuels et découvrez en mots simples comment se lisent généralement ce jour-là le RSI, le MACD, les moyennes mobiles et les bandes de Bollinger. Un nouveau scénario d’entraînement est proposé chaque jour, avec 7 leçons, des quiz de contrôle et un compte d’entraînement virtuel. Tous les graphiques utilisent des données d’entraînement : pas de cours en direct ni d’ordres réels.",
+   "why": "Connaître le nom d’un indicateur n’est pas la même chose que le comprendre. Avec des données d’entraînement au lieu d’argent réel ou de cours en direct, vous décidez jour après jour, et l’app explique aussi la limite : les indicateurs seuls ne prédisent pas le prochain mouvement. C’est une app éducative qui ne recommande d’acheter ni de vendre aucune valeur."
   }
  },
  "categories": {

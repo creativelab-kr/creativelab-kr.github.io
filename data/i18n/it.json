@@ -113,7 +113,12 @@
   "lw_story_link": "Leggi l’inizio (in coreano)",
   "lw_teaser": "Teaser · 10 secondi",
   "lw_sound_on": "Attiva audio",
-  "lw_sound_off": "Disattiva audio"
+  "lw_sound_off": "Disattiva audio",
+  "updates_title": "Aggiornamenti recenti.",
+  "updates_sub": "App aggiunte di recente e app con una nuova versione recente.",
+  "badge_new": "Aggiunta di recente",
+  "badge_update": "Aggiornata · {v}",
+  "carousel_updates": "Elenco degli aggiornamenti recenti"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "Il Janggi, con le regole ufficiali.",
    "pitch": "Varianti di schieramento, passo e punteggio inclusi.",
    "summary": "Un'app per giocare al Janggi, il gioco tradizionale coreano, con le regole ufficiali: 4 varianti di schieramento, passo e punteggio. Il nuovo motore legge davvero più in profondità ai livelli di difficoltà più alti, e la schermata di gioco mostra la profondità appena calcolata dall'IA. Le regole sono realizzate in due versioni indipendenti i cui risultati vengono confrontati automaticamente.",
-   "why": "Un'app per giocare al Janggi, il gioco tradizionale coreano, con le regole ufficiali. Ha 4 varianti di schieramento, passo e punteggio, in 5 lingue. Abbiamo eliminato server, accesso e cloud, quindi nessun dato lascia il dispositivo."
+   "why": "Un'app per giocare al Janggi, il gioco tradizionale coreano, con le regole ufficiali. Ha 4 varianti di schieramento, passo e punteggio, in 5 lingue. Partite e lezioni funzionano sul dispositivo, senza accesso."
   },
   "19": {
    "title": "Ttorang",
@@ -258,7 +263,7 @@
    "title": "Retro Arcade",
    "headline": "Una sala giochi fatta da noi.",
    "pitch": "Una raccolta di giochi arcade originali. Senza pubblicità, senza acquisti, senza account.",
-   "summary": "Una sala giochi con 27 giochi arcade originali fatti da noi (1.1.0). Non usiamo file di gioco di altri: ogni gioco è nostro, senza pubblicità, senza acquisti e senza account. Disponibile in 175 regioni.",
+   "summary": "Una sala giochi con 27 giochi arcade originali fatti da noi. Non usiamo file di gioco di altri: ogni gioco è nostro, senza pubblicità, senza acquisti e senza account. Disponibile in 175 regioni.",
    "why": "Era nata come un'app che imitava le vecchie console, ma si basava sui file di gioco di altri, quindi abbiamo cambiato strada. Abbiamo realizzato ogni gioco da soli e l'abbiamo ricostruita come raccolta arcade che funziona allo stesso modo anche sul web con lo stesso motore. È partita con 7 giochi nella 1.0 ed è arrivata a 27 nella 1.1.0."
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "Rival Kingdoms",
    "headline": "Unifica il regno, senza gacha.",
    "pitch": "Affari interni, diplomazia, stratagemmi e battaglie. Una strategia a turni sui Tre Regni, giocata un mese alla volta.",
-   "summary": "Una simulazione strategica a turni ambientata nelle Pianure Centrali alla fine della dinastia Han, in cui gestisci affari interni, diplomazia, stratagemmi e battaglie un mese alla volta. Ritratti e statistiche sono originali e, senza gacha, pubblicità, acquisti o account, una partita arriva fino in fondo anche in modalità aereo. In 5 lingue.",
+   "summary": "Una simulazione strategica a turni ambientata nelle Pianure Centrali alla fine della dinastia Han, in cui gestisci affari interni, diplomazia, stratagemmi e battaglie un mese alla volta. Ritratti e statistiche sono originali e, senza gacha e senza account, una partita arriva fino in fondo anche in modalità aereo. In 5 lingue.",
    "why": "Facendo ricerche, abbiamo trovato un vuoto sui dispositivi mobili. Un gioco a turni sui Tre Regni che funziona offline, senza gacha, leggero e in molte lingue. Senza server, non c'è nemmeno una chiusura del servizio."
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield: Offline 3D Survival Match",
    "headline": "Lanciati con altri 29 e resisti più di tutti.",
    "pitch": "Resta fino alla fine dentro la zona sicura che si restringe e vinci. Gioca offline contro giocatori IA, senza registrazione. Una partita dura circa 8 minuti.",
-   "summary": "Una partita di sopravvivenza in 3D: 30 giocatori si lanciano in un'unica arena e vince l'ultimo rimasto dentro la zona sicura che si restringe. Giochi offline contro fino a 29 giocatori IA. Usa edifici e veicoli, e se vieni colpito da un proiettile di vernice puoi continuare a guardare il resto della partita. Una partita dura circa 8 minuti, non servono connessione a internet né registrazione, non ci sono pubblicità né loot box e non vengono raccolti dati personali.",
+   "summary": "Una partita di sopravvivenza in 3D: 30 giocatori si lanciano in un'unica arena e vince l'ultimo rimasto dentro la zona sicura che si restringe. Giochi offline contro fino a 29 giocatori IA. Usa edifici e veicoli, e se vieni colpito da un proiettile di vernice puoi continuare a guardare il resto della partita. Una partita dura circa 8 minuti, non servono connessione a internet né registrazione, non ci sono loot box né acquisti in-app e non vengono raccolti dati personali.",
    "why": "La partita si gioca sul dispositivo contro giocatori IA, quindi si apre anche senza connessione a internet, senza registrazione e senza raccogliere dati personali."
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "Confronta i trasferimenti in base a ciò che riceve la tua famiglia.",
+   "pitch": "A parità di importo inviato, separa la commissione dal costo incluso nel tasso di cambio e ordina i metodi in base a quanto arriva davvero.",
+   "summary": "Una calcolatrice che confronta i modi di inviare denaro all’estero in base a ciò che riceve la tua famiglia, non solo alla commissione. Mette a confronto sportello bancario, app della banca, app specializzate nei trasferimenti e servizi di trasferimento espresso a parità di importo, e se copi tre numeri dal preventivo della tua app di trasferimento calcola anche il costo incluso nel tasso di cambio. Non invia denaro, non chiede numeri di conto né nomi e copre 17 paesi in 7 lingue.",
+   "why": "La stessa somma inviata a casa può arrivare diversa a seconda del metodo. La sola commissione non mostra il costo completo: anche il tasso di cambio incide su quanto riceve la tua famiglia, per questo abbiamo creato una calcolatrice che mostra queste differenze in numeri. Non invia denaro al posto tuo e non è affiliata ad alcuna società di trasferimento."
+  },
+  "94": {
+   "title": "Chart Tutor",
+   "headline": "Impara gli indicatori dei grafici, giorno dopo giorno.",
+   "pitch": "Fai avanzare un titolo simulato giorno per giorno, fai operazioni virtuali e scopri con parole semplici cosa significano gli indicatori di quel giorno.",
+   "summary": "Un’app per studiare i grafici: fai avanzare titoli simulati giorno per giorno, fai operazioni virtuali e scopri con parole semplici come si leggono di solito quel giorno RSI, MACD, medie mobili e bande di Bollinger. Ogni giorno è disponibile un nuovo scenario di prova, con 7 lezioni, quiz di verifica e un conto di prova virtuale. Tutti i grafici usano dati di prova: niente prezzi di mercato in tempo reale né operazioni reali.",
+   "why": "Conoscere il nome di un indicatore non è come capirlo. Con dati di prova al posto di denaro reale o prezzi in tempo reale decidi giorno dopo giorno, e l’app spiega anche il limite: gli indicatori da soli non prevedono la prossima mossa. È un’app educativa e non consiglia di comprare o vendere alcun titolo."
   }
  },
  "categories": {

@@ -113,7 +113,12 @@
   "lw_story_link": "序章を試し読み（韓国語）",
   "lw_teaser": "ティーザー映像・10秒",
   "lw_sound_on": "音をオンにする",
-  "lw_sound_off": "音をオフにする"
+  "lw_sound_off": "音をオフにする",
+  "updates_title": "最近のアップデート。",
+  "updates_sub": "新しく加わったアプリと、最近新しいバージョンが出たアプリです。",
+  "badge_new": "新しく追加",
+  "badge_update": "アップデート · {v}",
+  "carousel_updates": "最近のアップデート一覧"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "チャンギを、正式ルールのままで。",
    "pitch": "布陣、一手休み、点数制まで。",
    "summary": "韓国の伝統将棋チャンギを正式ルールのまま打てるアプリ。布陣4種・一手休み・点数制に対応。新しいエンジンは、難易度が高いほど実際に深く読み、対局画面では AI がいま読んだ深さをそのまま表示します。ルールは異なる2系統で実装し、結果を自動で照合しています。",
-   "why": "韓国の伝統将棋チャンギを、正式ルールのまま打てるアプリです。布陣4種、一手休み、点数制まで備え、5言語に対応しています。サーバー、ログイン、クラウドをすべて取り払い、外部への通信は一件もありません。"
+   "why": "韓国の伝統将棋チャンギを、正式ルールのまま打てるアプリです。布陣4種、一手休み、点数制まで備え、5言語に対応しています。ログインなしで、対局と学習の機能が端末の中で動きます。"
   },
   "19": {
    "title": "トラン",
@@ -258,7 +263,7 @@
    "title": "懐かしのゲームセンター",
    "headline": "手作りのゲームセンター。",
    "pitch": "オリジナルのアーケードゲームを集めました。広告も課金もアカウントもなし。",
-   "summary": "手作りのオリジナルアーケードゲーム27種を集めたゲームセンター(1.1.0)。他人のゲームファイルは使わず、すべて自作で、広告も課金もアカウントもありません。175の国と地域でダウンロードできます。",
+   "summary": "手作りのオリジナルアーケードゲーム27種を集めたゲームセンター。他人のゲームファイルは使わず、すべて自作で、広告も課金もアカウントもありません。175の国と地域でダウンロードできます。",
    "why": "もともとは昔のゲーム機をまねるアプリでしたが、他人のゲームファイルを使う仕組みだったため、方向を変えました。ゲームをすべて自分たちで作り、同じエンジンで Web でもそのまま動くアーケード集として作り直しました。1.0の7種から始まり、1.1.0で27種になりました。"
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "群雄天下",
    "headline": "ガチャのない天下統一。",
    "pitch": "内政と外交、計略と戦闘。ひと月ずつ進める、ターン制の三国志ストラテジー。",
-   "summary": "後漢末の中原を舞台に、内政・外交・計略・戦闘をひと月ずつ進めるターン制ストラテジーシミュレーション。肖像と能力値はオリジナルで、ガチャ・広告・課金・アカウントなし。機内モードでも一局を最後まで遊べます。5言語。",
+   "summary": "後漢末の中原を舞台に、内政・外交・計略・戦闘をひと月ずつ進めるターン制ストラテジーシミュレーション。肖像と能力値はオリジナルで、ガチャもアカウントもなし。機内モードでも一局を最後まで遊べます。5言語。",
    "why": "調べてみると、モバイルには空いている場所がありました。オフラインで動き、ガチャがなく、軽く、多言語に対応したターン制の三国志です。サーバーがないので、サービス終了もありません。"
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield - オフライン3Dサバイバル対戦",
    "headline": "30人が降下する、オフラインのサバイバル。",
    "pitch": "縮小する安全エリアの中で最後まで残れば優勝です。ネット接続も登録も不要のAI対戦で、1試合は約8分です。",
-   "summary": "30人が同じ競技場に降下して始まる3Dサバイバル対戦。縮小する安全エリアの中で最後まで残った選手が優勝で、自分とAI選手最大29人でオフライン対戦します。建物や乗り物を使い、ペイント弾に当たって脱落しても残りの試合を観戦できます。1試合は約8分、ネット接続も登録も不要で、広告もガチャ（確率型アイテム）もなく、個人情報も集めません。",
+   "summary": "30人が同じ競技場に降下して始まる3Dサバイバル対戦。縮小する安全エリアの中で最後まで残った選手が優勝で、自分とAI選手最大29人でオフライン対戦します。建物や乗り物を使い、ペイント弾に当たって脱落しても残りの試合を観戦できます。1試合は約8分、ネット接続も登録も不要で、ガチャ（確率型アイテム）もアプリ内課金もなく、個人情報も集めません。",
    "why": "サーバーを使わず端末の中でAI選手と対戦するので、ネットがなくても開け、登録も個人情報の収集もありません。"
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "家族が受け取る額で比べる海外送金。",
+   "pitch": "同じ送金額を基準に、手数料と為替レートに含まれるコストを分けて、家族が実際に受け取る額の順に並べます。",
+   "summary": "海外送金の方法を、手数料ではなく家族が受け取る額で比べる計算アプリ。銀行窓口・銀行アプリ・少額海外送金アプリ・特急送金を同じ金額で比較し、使っている送金アプリの見積もりから数字を3つ写すだけで、為替レートに含まれるコストまで計算します。送金はせず、口座番号や名前も尋ねません。17か国・7言語に対応しています。",
+   "why": "同じ金額を送っても、家族が受け取る額は方法によって違います。手数料だけでは実際に受け取る額の差はわかりにくく、為替レートに含まれるコストも影響するため、その差を数字で見せる計算アプリを作りました。送金を代行せず、どの送金会社とも提携していません。"
+  },
+  "94": {
+   "title": "チャート先生",
+   "headline": "チャート指標を、1日ずつ進めながら学ぶ。",
+   "pitch": "練習用の銘柄を1日ずつ進めて仮想で売買し、その日の指標の意味をやさしい言葉で確かめます。",
+   "summary": "練習用の仮想銘柄のチャートを1日ずつ進めながら仮想で売買し、その日のRSI・MACD・移動平均・ボリンジャーバンドが一般にどう読まれるかをやさしい言葉で確かめるチャート学習アプリ。毎日新しい練習ボードが開き、7つの講義と確認クイズ、仮想の模擬口座もあります。チャートはすべて練習用データで、実際の相場や注文機能はありません。",
+   "why": "指標の名前を知っていることと、意味を理解していることは違います。実際のお金や相場を使わず、練習データで1日ずつ判断してみて、指標だけでは次の動きはわからないという限界まで一緒に伝えるように作りました。特定の銘柄の売買を勧めない教育用アプリです。"
   }
  },
  "categories": {

@@ -113,7 +113,12 @@
   "lw_story_link": "试读序章（韩文）",
   "lw_teaser": "预告片 · 10 秒",
   "lw_sound_on": "打开声音",
-  "lw_sound_off": "关闭声音"
+  "lw_sound_off": "关闭声音",
+  "updates_title": "最近更新。",
+  "updates_sub": "新加入的应用，以及最近推出新版本的应用。",
+  "badge_new": "新加入",
+  "badge_update": "已更新 · {v}",
+  "carousel_updates": "最近更新列表"
  },
  "projects": {
   "1": {
@@ -226,7 +231,7 @@
    "headline": "按正式规则下韩国象棋。",
    "pitch": "包括布阵、休一手和计分制。",
    "summary": "按正式规则对弈韩国传统象棋（将棋）的应用，包含 4 种布阵、休一手和计分制。新引擎的难度越高，实际读得越深，对局界面还会如实显示 AI 刚刚推演的深度。规则由两套不同的实现完成，并自动比对结果。",
-   "why": "这是一款按正式规则对弈韩国传统象棋的应用。4 种布阵、休一手、计分制一应俱全，支持 5 种语言。服务器、登录和云端全部去掉，没有一次向外部发送的通信。"
+   "why": "这是一款按正式规则对弈韩国传统象棋的应用。4 种布阵、休一手、计分制一应俱全，支持 5 种语言。无需登录，对弈和学习功能在设备上运行。"
   },
   "19": {
    "title": "Ttorang",
@@ -258,7 +263,7 @@
    "title": "怀旧游戏厅",
    "headline": "亲手打造的游戏厅。",
    "pitch": "收录原创街机游戏。没有广告，没有付费，也没有账号。",
-   "summary": "收录 27 款亲手制作的原创街机游戏的游戏厅（1.1.0）。不使用他人的游戏文件，全部自行制作，没有广告、没有付费，也没有账号。可在 175 个地区下载。",
+   "summary": "收录 27 款亲手制作的原创街机游戏的游戏厅。不使用他人的游戏文件，全部自行制作，没有广告、没有付费，也没有账号。可在 175 个地区下载。",
    "why": "它原本是一款模仿老式游戏机的应用，但因为要用到他人的游戏文件，我们改变了方向。游戏全部亲手制作，并以同一个引擎重建为在网页上也能原样运行的街机合集。从 1.0 的 7 款，到 1.1.0 增加到 27 款。"
   },
   "72": {
@@ -297,7 +302,7 @@
    "title": "群雄天下",
    "headline": "没有抽卡的天下一统。",
    "pitch": "内政与外交、计谋与战斗。每回合一个月的回合制三国策略。",
-   "summary": "以东汉末年的中原为舞台，内政、外交、计谋、战斗都以一个月为一回合的回合制策略模拟。人物肖像与能力值均为自制，没有抽卡、广告、付费和账号，即使在飞行模式下也能完整打完一局。支持 5 种语言。",
+   "summary": "以东汉末年的中原为舞台，内政、外交、计谋、战斗都以一个月为一回合的回合制策略模拟。人物肖像与能力值均为自制，没有抽卡，也不需要账号，即使在飞行模式下也能完整打完一局。支持 5 种语言。",
    "why": "我们调研后发现，手机上还有一个空位：能离线运行、没有抽卡、轻量、支持多种语言的回合制三国游戏。没有服务器，也就不会有停服。"
   },
   "73": {
@@ -411,7 +416,7 @@
    "title": "Dropfield - 离线 3D 生存对战",
    "headline": "30 人降落赛场，离线也能玩的生存对战。",
    "pitch": "在不断缩小的安全区内坚持到最后就能获胜。无需联网、无需注册的 AI 对战，一局约 8 分钟。",
-   "summary": "30 名选手降落到同一赛场的 3D 生存对战，在不断缩小的安全区内坚持到最后的人获胜。你与最多 29 名 AI 选手离线竞技。可以利用建筑和车辆，被荧光弹击中淘汰后还能继续观战。一局约 8 分钟，无需联网，无需注册，没有广告和抽卡（概率型道具），也不收集任何个人信息。",
+   "summary": "30 名选手降落到同一赛场的 3D 生存对战，在不断缩小的安全区内坚持到最后的人获胜。你与最多 29 名 AI 选手离线竞技。可以利用建筑和车辆，被荧光弹击中淘汰后还能继续观战。一局约 8 分钟，无需联网，无需注册，没有抽卡（概率型道具）和应用内购买，也不收集任何个人信息。",
    "why": "对战在设备本机与 AI 选手进行，没有网络也能打开，无需注册，也不收集个人信息。"
   },
   "89": {
@@ -434,6 +439,20 @@
    "pitch": "Enter your birth date to see which countries you can apply to now and each age deadline, then get a checklist dated around your departure.",
    "summary": "A working holiday preparation app for Korean passport holders. From your birth date alone it shows which of the 29 partner countries you can apply to now and the age-deadline countdown for each. For every country you can check the age range, annual quota, length of stay, how and when to apply, proof of funds and fees (converted to won), main documents and minimum wage, each with its source and date. Enter your departure date and it builds a dated checklist covering passport, military service, bank balance proof, insurance, flights and visa steps. It also includes settlement guides for Australia, Canada, New Zealand, Japan, the UK, Ireland, Germany and France, a first-month budget calculator, English resume and cover letter drafts, and message templates for use abroad. No sign-up; what you enter stays on this device. The information is not official, so check each country's official guidance before applying.",
    "why": "Every item shows its source and date, and your birth date and checklist stay on this device with no sign-up."
+  },
+  "93": {
+   "title": "SendCheck",
+   "headline": "按家人实际收到的金额比较海外汇款。",
+   "pitch": "以同一汇款金额为准，把手续费和汇率中包含的成本分开，按家人实际收到的金额排序。",
+   "summary": "按家人收到的金额、而不只看手续费来比较海外汇款方式的计算器。以同一金额对比银行柜台、银行App、小额海外汇款App和快速汇款；只要抄下你所用汇款App报价里的3个数字，就能算出汇率中包含的成本。它不汇款，也不询问账号或姓名，支持17个国家和7种语言。",
+   "why": "同样的钱汇回家，换一种方式，家人收到的金额就不一样。只看手续费很难看出实际到账金额的差别，汇率中包含的成本也会产生影响，所以我们做了这个用数字显示差距的计算器。它不代为汇款，也不与任何汇款公司合作。"
+  },
+  "94": {
+   "title": "图表老师",
+   "headline": "一天一天地学懂图表指标。",
+   "pitch": "把练习股一天一天往后翻，进行虚拟买卖，用浅白的话弄懂当天指标的含义。",
+   "summary": "一款图表学习App：把虚拟练习股的图表一天一天往后翻，进行虚拟买卖，用浅白的话了解当天的RSI、MACD、移动平均线和布林带通常怎么解读。每天开放新的练习盘，另有7节课程、随堂测验和虚拟模拟账户。所有图表都是练习数据，没有真实行情，也没有下单功能。",
+   "why": "知道指标的名字，和理解它的含义是两回事。我们用练习数据代替真钱和真实行情，让你一天一天地做判断，同时也说明它的局限：仅凭指标无法知道下一步走势。这是一款教育App，不推荐买卖任何股票。"
   }
  },
  "categories": {
