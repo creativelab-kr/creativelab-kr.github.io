@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#F6F1EB;--ink:#3D3632;--sub:#6E625A;--line:#E6DCD2;--brand:#A8506A}
+@media (prefers-color-scheme:dark){:root{--bg:#1E1A18;--ink:#EFE7E0;--sub:#B3A69C;--line:#3B3430;--brand:#D98AA0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Noto Sans KR",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 8px}
+h2{font-size:20px;margin:32px 0 8px;color:var(--brand)}
+h3{font-size:17px;margin:20px 0 4px}
+p,li{margin:6px 0}
+.meta{color:var(--sub);font-size:15px}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top;font-size:16px}
+a{color:var(--brand)}
+</style>
+<title>루나사이클 개인정보 처리방침 · LunaCycle Privacy Policy</title>
+</head>
+<body>
+<main>
+<h1>루나사이클 개인정보 처리방침</h1>
+<p class="meta">최종 수정일: 2026년 12월 16일 · 운영: Creativelab · 문의: creativelab.choi@gmail.com · English and Japanese summaries are at the bottom.</p>
+
+<h2>요약</h2>
+<p>루나사이클은 <strong>계정이 없고, 기록을 받는 서버가 없습니다.</strong> 생리 주기·증상·기분·메모 같은 건강 기록은 앱을 설치한 이 기기 안에만 저장되며, 운영자를 포함한 누구에게도 전송되지 않습니다. 광고·분석(통계)·추적 도구를 쓰지 않고, 기록을 광고나 마케팅에 쓰지 않습니다.</p>
+
+<h2>1. 받지 않는 정보</h2>
+<ul>
+<li>이름·이메일·전화번호 등 신원 정보 (회원가입·로그인이 없습니다)</li>
+<li>광고 식별자, 기기 고유 식별자, 사용 통계, 오류 보고서</li>
+<li>위치, 연락처, 사진, 카메라, 마이크</li>
+<li>Apple 건강(HealthKit) 등 건강 플랫폼의 데이터 (읽지도 쓰지도 않습니다)</li>
+</ul>
+
+<h2>2. 이 기기 안에만 저장되는 정보</h2>
+<table>
+<tr><th>항목</th><th>쓰는 곳</th><th>저장 방식·삭제</th></tr>
+<tr><td>생년월일, 평균 주기·생리 기간 길이, 보호자 동의 여부(만 14세 미만)</td><td>이용 연령 확인, 처음 예상 계산</td><td>기기 안 앱 데이터베이스(SQLite). 설정 &gt; 모든 데이터 삭제 또는 앱 삭제</td></tr>
+<tr><td>생리 시작·끝 날짜</td><td>달력 표시, 예상일·통계 계산</td><td>같음</td></tr>
+<tr><td>하루 기록: 생리 양, 통증 정도, 기분, 증상, 메모</td><td>달력·통계·리포트 표시</td><td>같음</td></tr>
+<tr><td>PIN 잠금</td><td>앱 잠금</td><td>PIN 원문은 저장하지 않습니다. 임의 값(salt)과 함께 되돌릴 수 없게 계산한 값(해시)과 실패 횟수만 iOS 키체인에 저장합니다. 설정에서 PIN 끄기 또는 모든 데이터 삭제</td></tr>
+<tr><td>구독 상태(상품 종류, 체험·만료 시각, 거래 번호)</td><td>Premium 기능 열기</td><td>기기 안 앱 데이터베이스. 모든 데이터 삭제 또는 앱 삭제 (구독 자체는 App Store에서 관리)</td></tr>
+<tr><td>언어·화면(밝게/어둡게)·주 시작 요일·알림 설정</td><td>사용 환경 유지</td><td>같음</td></tr>
+</table>
+<p>앱 삭제 시 위 정보도 함께 삭제됩니다. 단, 기기 백업에 이미 들어간 사본은 아래 4항을 보세요.</p>
+
+<h2>3. 권한</h2>
+<p>루나사이클이 요청하는 권한은 <strong>알림 하나뿐</strong>이며, 설정에서 알림을 켤 때에만 묻습니다.</p>
+<ul>
+<li>목적: 생리 예상일·배란 예상일 전에 이 기기에서 표시하는 알림 (서버가 보내는 푸시가 아닙니다)</li>
+<li>알림 문구는 기본적으로 "루나사이클 알림이 있어요"처럼 민감한 단어를 숨깁니다.</li>
+<li>거부해도 기록·달력·통계 등 모든 기능이 그대로 동작합니다. 알림은 앱 안 안내로 대신합니다.</li>
+</ul>
+
+<h2>4. 기기 백업</h2>
+<p>앱이 직접 클라우드로 동기화하지 않으며, iCloud 저장소(CloudKit·iCloud Drive)를 쓰지 않습니다. 다만 iPhone의 기기 백업(iCloud 백업 또는 컴퓨터 백업)을 켜 두면 iOS가 앱 데이터를 사용자 본인의 기기 백업에 포함할 수 있습니다. 이 백업은 사용자의 Apple 계정·기기 설정에 따라 보호되며 운영자는 접근할 수 없습니다. 앱 데이터를 백업에 넣고 싶지 않으면 설정 &gt; Apple 계정 &gt; iCloud &gt; 백업 관리에서 루나사이클을 끌 수 있습니다.</p>
+
+<h2>5. 기기 밖으로 나가는 경우</h2>
+<ul>
+<li><strong>구독 결제·복원</strong>: Apple App Store와 직접 통신합니다. 결제 정보는 Apple이 처리하며 운영자는 받지 않습니다. 건강 기록은 전달되지 않습니다.</li>
+<li><strong>CSV 내보내기</strong>: 사용자가 직접 눌러 공유할 곳을 고른 경우에만 파일이 기기 밖으로 나갑니다. 파일에는 사용자가 입력한 기록이 들어 있으니 공유 상대를 확인해 주세요.</li>
+</ul>
+<p>그 밖의 네트워크 요청은 없습니다. 기록·예상·통계·알림은 비행기 모드에서도 똑같이 동작합니다.</p>
+
+<h2>6. 건강 관련 고지</h2>
+<p>루나사이클은 <strong>의료 기기가 아니며</strong> 의학적 진단·치료, <strong>피임</strong>, 임신 가능 여부를 판단하는 도구가 아닙니다. 다음 생리·배란·가임기 표시는 사용자가 입력한 기록으로 계산한 <strong>통계적 추정</strong>이며 오차가 있습니다. 피임 목적으로 사용하지 마세요. 건강에 걱정되는 점이 있으면 의료 전문가와 상담하세요.</p>
+
+<h2>7. 연령</h2>
+<p>만 10세 이상 60세 이하가 사용할 수 있고, 만 14세 미만은 법정대리인의 동의가 있을 때에만 시작할 수 있습니다(시작 화면에서 확인). 어떤 경우에도 정보는 기기 밖으로 나가지 않습니다.</p>
+
+<h2>8. 제3자 제공·판매·국외 이전</h2>
+<p>운영자는 어떤 개인정보도 받지 않으므로 제3자에게 제공하거나 판매하거나 국외로 이전하는 정보가 없습니다. 건강 기록을 광고·마케팅 목적으로 쓰지 않습니다.</p>
+
+<h2>9. 이용자의 권리</h2>
+<p>모든 정보가 이용자의 기기 안에 있으므로, 설정 &gt; 모든 데이터 삭제 또는 앱 삭제로 언제든 즉시 삭제할 수 있고, 설정 &gt; CSV 내보내기로 모든 기록을 내려받을 수 있습니다. PIN을 잊으면 서버가 없어 복구할 수 없으며, 데이터를 모두 지우고 처음부터 시작해야 합니다.</p>
+
+<h2>10. 방침 변경·문의</h2>
+<p>방침이 바뀌면 이 페이지의 최종 수정일을 고치고, 중요한 변경은 앱 업데이트 안내로 알립니다. 문의: <a href="mailto:creativelab.choi@gmail.com">creativelab.choi@gmail.com</a></p>
+
+<h2>English summary</h2>
+<p>LunaCycle has no account and no server that receives your records. Cycle dates, symptoms, mood, notes and settings are stored only on this device and are never sent to us or anyone else. There are no ads, analytics or tracking tools, and the app does not read or write Apple Health. The only permission it asks for is notifications (opt-in, shown locally, sensitive words hidden by default). Subscriptions are handled by the App Store; no health records are shared. CSV export leaves your device only when you choose to share the file. Your PIN is stored only as a one-way hash in the iOS Keychain. The app does not use iCloud storage, but if you have device backups turned on, iOS may include the app's data in your own backup. Delete everything anytime in Settings &gt; Delete All Data. LunaCycle is not a medical device and must not be used for contraception or diagnosis; predictions are statistical estimates. Contact: creativelab.choi@gmail.com</p>
+
+<h2>日本語の概要</h2>
+<p>ルナサイクルにはアカウントがなく、記録を受け取るサーバーもありません。生理周期・症状・気分・メモ・設定はこの端末の中だけに保存され、運営者を含め誰にも送信されません。広告・分析・追跡ツールは使用せず、Appleのヘルスケアも読み書きしません。求める権限は通知のみです(オン時のみ、端末内で表示、敏感な言葉は既定で非表示)。サブスクリプションはApp Storeが処理し、健康記録は共有されません。CSV書き出しは、ご自身で共有した場合にのみ端末の外に出ます。PINは一方向のハッシュとしてiOSのキーチェーンにのみ保存されます。iCloud保存は使いませんが、端末のバックアップをオンにしている場合、iOSがアプリのデータをご自身のバックアップに含めることがあります。設定 &gt; すべてのデータを削除でいつでも削除できます。本アプリは医療機器ではなく、避妊や診断には使えません。予想は統計的な推定です。お問い合わせ: creativelab.choi@gmail.com</p>
+</main>
+</body>
+</html>
