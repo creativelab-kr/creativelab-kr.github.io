@@ -456,6 +456,11 @@
    "vision": "L'intelligenza, in mano tua.",
    "lede": "Riconoscimento e ragionamento avvengono sul dispositivo. Anche quando la connessione cade, il pensiero non si ferma, e le tue parole e le tue foto restano con te."
   },
+  "solo": {
+   "name": "Piattaforma IA per aziende di una sola persona",
+   "vision": "L’azienda di una sola persona, che lavora come molte.",
+   "lede": "In CreativeLab una sola persona alla guida e diverse IA si dividono il lavoro per ruoli. Assegnare i compiti, approvare prima di eseguire, tenere traccia e verificare i risultati: stiamo preparando questo modo di lavorare perché anche altre piccole aziende possano usarlo."
+  },
   "platform": {
    "name": "Piattaforme e servizi",
    "vision": "Solido, anche dove non si vede.",

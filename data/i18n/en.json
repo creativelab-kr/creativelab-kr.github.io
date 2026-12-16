@@ -456,6 +456,11 @@
    "vision": "Intelligence, in your hand.",
    "lede": "Recognition and reasoning happen on the device. Even when the connection drops, thinking doesn't stop, and your words and photos stay with you."
   },
+  "solo": {
+   "name": "AI Solo Company Platform",
+   "vision": "One person's company, working like many.",
+   "lede": "At CreativeLab, one founder and several AIs share the work by role. We are preparing this way of working — dividing tasks, approving before anything runs, keeping records, and verifying results — in a form other small companies can use."
+  },
   "platform": {
    "name": "Platforms and Services",
    "vision": "Solid, even where you can't see.",

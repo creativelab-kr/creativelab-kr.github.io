@@ -456,6 +456,11 @@
    "vision": "Intelligenz, in Ihrer Hand.",
    "lede": "Erkennen und Schlussfolgern geschehen auf dem Gerät. Auch wenn die Verbindung abbricht, hört das Denken nicht auf, und Ihre Worte und Fotos bleiben bei Ihnen."
   },
+  "solo": {
+   "name": "KI-Plattform für Ein-Personen-Unternehmen",
+   "vision": "Das Unternehmen einer Person, das arbeitet wie viele.",
+   "lede": "Bei CreativeLab teilen sich eine Person an der Spitze und mehrere KIs die Arbeit nach Rollen. Aufgaben verteilen, vor der Ausführung freigeben, protokollieren und prüfen – diese Arbeitsweise bereiten wir so auf, dass auch andere kleine Unternehmen sie nutzen können."
+  },
   "platform": {
    "name": "Plattformen und Dienste",
    "vision": "Solide, auch dort, wo man es nicht sieht.",

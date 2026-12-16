@@ -456,6 +456,11 @@
    "vision": "L’intelligence, au creux de la main.",
    "lede": "La reconnaissance et le raisonnement se font sur l’appareil. Même quand la connexion est coupée, la réflexion ne s’arrête pas, et vos paroles et vos photos restent auprès de vous."
   },
+  "solo": {
+   "name": "Plateforme IA pour entreprise d’une seule personne",
+   "vision": "L’entreprise d’une seule personne, qui travaille comme plusieurs.",
+   "lede": "Chez CreativeLab, une seule personne à la tête et plusieurs IA se répartissent le travail par rôle. Répartir les tâches, valider avant d’exécuter, garder une trace et vérifier les résultats : nous préparons cette façon de travailler pour que d’autres petites entreprises puissent l’utiliser."
+  },
   "platform": {
    "name": "Plateformes et services",
    "vision": "Solide, même là où l’on ne voit pas.",

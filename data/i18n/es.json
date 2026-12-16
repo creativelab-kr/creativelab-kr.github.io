@@ -456,6 +456,11 @@
    "vision": "La inteligencia, en la palma de su mano.",
    "lede": "El reconocimiento y el razonamiento ocurren en el dispositivo. Aunque se corte la conexión, el pensamiento no se detiene, y sus palabras y fotos se quedan con usted."
   },
+  "solo": {
+   "name": "Plataforma de IA para empresas de una sola persona",
+   "vision": "La empresa de una persona, trabajando como muchas.",
+   "lede": "En CreativeLab, una sola persona al frente y varias IA se reparten el trabajo por funciones. Repartir tareas, aprobar antes de ejecutar, dejar registro y verificar los resultados: estamos preparando esta forma de trabajar para que otras empresas pequeñas también puedan usarla."
+  },
   "platform": {
    "name": "Plataformas y servicios",
    "vision": "Sólido, incluso donde no se ve.",
