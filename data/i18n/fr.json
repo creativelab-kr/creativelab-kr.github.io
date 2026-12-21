@@ -449,6 +449,13 @@
    "pitch": "Faites avancer une valeur simulée jour par jour, passez des ordres virtuels et voyez en mots simples ce que signifient les indicateurs du jour.",
    "summary": "Une app pour apprendre à lire les graphiques : faites avancer des valeurs simulées jour par jour, passez des ordres virtuels et découvrez en mots simples comment se lisent généralement ce jour-là le RSI, le MACD, les moyennes mobiles et les bandes de Bollinger. Un nouveau scénario d’entraînement est proposé chaque jour, avec 7 leçons, des quiz de contrôle et un compte d’entraînement virtuel. Tous les graphiques utilisent des données d’entraînement : pas de cours en direct ni d’ordres réels.",
    "why": "Connaître le nom d’un indicateur n’est pas la même chose que le comprendre. Avec des données d’entraînement au lieu d’argent réel ou de cours en direct, vous décidez jour après jour, et l’app explique aussi la limite : les indicateurs seuls ne prédisent pas le prochain mouvement. C’est une app éducative qui ne recommande d’acheter ni de vendre aucune valeur."
+  },
+  "95": {
+   "title": "Coach d'erreurs",
+   "headline": "Reprendre là où l'on s'est trompé.",
+   "pitch": "Résolvez chaque jour 5 questions d'annales de l'épreuve 2 de l'examen coréen d'agent immobilier, et refaites celles que vous ratez jusqu'à les réussir deux fois de suite.",
+   "summary": "Une application de carnet d'erreurs pour les candidats à l'épreuve 2 de l'examen national coréen d'agent immobilier. Elle contient 614 questions d'annales des sessions 2021 à 2026 (32e à 37e), publiées par HRD Korea, chacune indiquant l'année, la session et le numéro de question. Les questions ratées sont enregistrées automatiquement dans le carnet et marquées comme maîtrisées après deux bonnes réponses d'affilée. Les fiches d'explication citent les articles de loi concernés et expliquent chaque mauvaise option ; l'application propose aussi un rapport de réussite par chapitre et un widget de compte à rebours. Sans inscription, l'historique reste sur l'appareil. L'application est en coréen.",
+   "why": "Les points faibles les plus tenaces sont les questions déjà ratées une fois. Nous reprenons mot pour mot de vraies questions d'annales publiées et affichons d'abord les questions non faites et les chapitres faibles. Application d'étude non officielle : les explications ne sont pas officielles, vérifiez la loi en vigueur avant l'examen."
   }
  },
  "categories": {

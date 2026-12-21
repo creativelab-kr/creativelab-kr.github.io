@@ -449,6 +449,13 @@
    "pitch": "Step through a simulated stock day by day, make virtual trades, and learn what the day's indicators mean in plain language.",
    "summary": "A chart study app: step through simulated stocks one day at a time, make virtual trades, and learn in plain language how that day's RSI, MACD, moving averages and Bollinger Bands are generally read. A new practice scenario becomes available each day, alongside 7 lessons, knowledge-check quizzes and a virtual practice account. All charts use practice data; there are no live market prices or real trades.",
    "why": "Knowing the name of an indicator is not the same as understanding it. Using practice data instead of real money or live market prices, you make decisions one trading day at a time, and the app also explains the limit: indicators alone cannot tell you the next move. It is an educational app and does not recommend buying or selling any stock."
+  },
+  "95": {
+   "title": "Wrong-Answer Coach",
+   "headline": "Start again from the questions you missed.",
+   "pitch": "Solve 5 past questions from Korea's licensed real estate agent exam (part 2) each day, and keep retrying the ones you miss until you get them right twice in a row.",
+   "summary": "A wrong-answer notebook app for candidates taking part 2 of Korea's licensed real estate agent exam. It includes 614 past questions from the 2021–2026 exams (rounds 32–37), as published by HRD Korea, each labeled with its year, round and question number. Missed questions are saved to your notebook automatically and marked as mastered once you answer them correctly twice in a row. Explanation cards quote the relevant legal provisions and explain why each wrong option is wrong, and the app adds a per-chapter accuracy report and a D-day widget. There is no sign-up, and your study history stays on this device. The app is in Korean.",
+   "why": "The weak spots that last longest are the questions you have already missed once. We include real published past questions word for word and show unanswered questions and weak chapters first. This is an unofficial study app and its explanations are not official, so check the latest laws before your exam."
   }
  },
  "categories": {

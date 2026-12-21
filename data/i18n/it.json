@@ -449,6 +449,13 @@
    "pitch": "Fai avanzare un titolo simulato giorno per giorno, fai operazioni virtuali e scopri con parole semplici cosa significano gli indicatori di quel giorno.",
    "summary": "Un’app per studiare i grafici: fai avanzare titoli simulati giorno per giorno, fai operazioni virtuali e scopri con parole semplici come si leggono di solito quel giorno RSI, MACD, medie mobili e bande di Bollinger. Ogni giorno è disponibile un nuovo scenario di prova, con 7 lezioni, quiz di verifica e un conto di prova virtuale. Tutti i grafici usano dati di prova: niente prezzi di mercato in tempo reale né operazioni reali.",
    "why": "Conoscere il nome di un indicatore non è come capirlo. Con dati di prova al posto di denaro reale o prezzi in tempo reale decidi giorno dopo giorno, e l’app spiega anche il limite: gli indicatori da soli non prevedono la prossima mossa. È un’app educativa e non consiglia di comprare o vendere alcun titolo."
+  },
+  "95": {
+   "title": "Coach degli errori",
+   "headline": "Si riparte dalle domande sbagliate.",
+   "pitch": "Risolvi ogni giorno 5 domande d'esame passate della seconda prova dell'esame coreano per agenti immobiliari e ripeti quelle sbagliate finché non le indovini due volte di fila.",
+   "summary": "Un'app quaderno degli errori per chi affronta la seconda prova dell'esame statale coreano per agenti immobiliari. Contiene 614 domande d'esame delle sessioni 2021–2026 (dalla 32ª alla 37ª), pubblicate da HRD Korea, ognuna con anno, sessione e numero di domanda. Le domande sbagliate finiscono automaticamente nel quaderno e risultano superate dopo due risposte giuste di fila. Le schede di spiegazione citano gli articoli di legge pertinenti e spiegano ogni opzione errata; ci sono anche un report di precisione per capitolo e un widget con il conto alla rovescia. Nessuna registrazione, la cronologia di studio resta sul dispositivo. L'app è in coreano.",
+   "why": "I punti deboli più duri a sparire sono le domande già sbagliate una volta. Riportiamo parola per parola vere domande d'esame pubblicate e mostriamo per prime quelle non ancora svolte e i capitoli più deboli. È un'app di studio non ufficiale e le spiegazioni non sono ufficiali: prima dell'esame verifica le leggi aggiornate."
   }
  },
  "categories": {

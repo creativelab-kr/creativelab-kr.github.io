@@ -402,7 +402,7 @@ const FEATURED_LOSTWARD_AFTER = 85;
  * 최근 30일 매출 순 → 같으면 최근 30일 다운로드 순 → 숫자 없으면 그 전 순서(12/15 내부 실측, 숫자는 화면·소스에 쓰지 않음).
  * 여기 없는 새 출시 앱은 맨 뒤.
  */
-const LINEUP_ORDER = [1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 75, 91, 93, 21, 35];
+const LINEUP_ORDER = [1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 95, 75, 91, 93, 21, 35];
 
 function byId(id) {
     return state.projects.find(p => p.id === id);
@@ -1557,7 +1557,10 @@ function getDefaultProjects() {
           icon: 'assets/icons/sendcheck.png', links: {'appstore':'https://apps.apple.com/app/id6816329250'} },
         { id: 94, title: '차트선생', category: 'learn', status: '출시',
           summary: '가상 연습 종목의 차트를 하루씩 넘기며 가상으로 사고팔아 보고, 그날의 RSI·MACD·이동평균·볼린저 밴드가 일반적으로 어떻게 읽히는지 쉬운 말로 확인하는 차트 공부 앱. 날마다 새 연습 판이 열리고, 강의 7개와 확인 퀴즈, 가상 모의계좌를 갖췄습니다. 모든 차트는 연습 데이터이며 실제 시세나 주문 기능은 없습니다.',
-          icon: 'assets/icons/charttutor.png', links: {'appstore':'https://apps.apple.com/app/id6816328817'} }
+          icon: 'assets/icons/charttutor.png', links: {'appstore':'https://apps.apple.com/app/id6816328817'} },
+        { id: 95, title: '오답 코치', category: 'learn', status: '출시',
+          summary: '공인중개사 2차 시험 수험생을 위한 기출 오답노트 앱. 한국산업인력공단이 공개한 2021~2026년(제32~37회) 2차 기출 614문항을 연도·회차·문항 번호와 함께 풀고, 틀린 문제는 오답노트에 저장해 같은 문제를 두 번 연속 맞히면 극복으로 표시합니다. 해설 카드에 근거 조문 발췌와 보기별 오답 설명이 있고, 단원별 정답률 리포트와 D-day 위젯을 갖췄습니다. 회원가입 없이 학습 기록은 기기 안에만 저장됩니다.',
+          icon: 'assets/icons/certcoach.png', links: {'appstore':'https://apps.apple.com/app/id6847916918'} }
     ];
 }
 

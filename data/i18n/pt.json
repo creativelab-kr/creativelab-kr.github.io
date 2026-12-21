@@ -449,6 +449,13 @@
    "pitch": "Avance uma ação simulada dia a dia, faça operações virtuais e veja em palavras simples o que significam os indicadores do dia.",
    "summary": "Um app para estudar gráficos: avance ações simuladas dia a dia, faça operações virtuais e descubra em palavras simples como RSI, MACD, médias móveis e Bandas de Bollinger costumam ser lidos naquele dia. Todo dia há um novo cenário de treino, com 7 aulas, testes de revisão e uma conta de treino virtual. Todos os gráficos usam dados de treino; não há preços de mercado ao vivo nem operações reais.",
    "why": "Saber o nome de um indicador não é o mesmo que entendê-lo. Com dados de treino em vez de dinheiro real ou preços ao vivo, você decide dia a dia, e o app também explica o limite: os indicadores sozinhos não preveem o próximo movimento. É um app educativo e não recomenda comprar nem vender nenhuma ação."
+  },
+  "95": {
+   "title": "Coach de Erros",
+   "headline": "Recomece pelas questões que você errou.",
+   "pitch": "Resolva todo dia 5 questões de provas anteriores da segunda fase do exame coreano de corretor de imóveis e refaça as que errar até acertar duas vezes seguidas.",
+   "summary": "Um app de caderno de erros para quem vai fazer a segunda fase do exame oficial coreano de corretor de imóveis. Traz 614 questões das provas de 2021 a 2026 (32ª a 37ª edição), publicadas pela HRD Korea, cada uma com ano, edição e número da questão. As questões erradas vão automaticamente para o caderno e são marcadas como superadas depois de duas respostas certas seguidas. Os cartões de explicação citam os artigos de lei correspondentes e explicam cada alternativa errada; há também um relatório de acertos por capítulo e um widget de contagem regressiva. Sem cadastro, o histórico de estudo fica no aparelho. O app é em coreano.",
+   "why": "Os pontos fracos que mais duram são as questões que você já errou uma vez. Incluímos questões reais publicadas, palavra por palavra, e mostramos primeiro as que você ainda não fez e os capítulos mais fracos. É um app de estudo não oficial e as explicações não são oficiais; antes da prova, confira a legislação atualizada."
   }
  },
  "categories": {

@@ -449,6 +449,13 @@
    "pitch": "Eine simulierte Aktie Tag für Tag weiterschalten, virtuell handeln und in einfachen Worten sehen, was die Indikatoren des Tages bedeuten.",
    "summary": "Eine App zum Chart-Lernen: Schalten Sie simulierte Aktien Tag für Tag weiter, handeln Sie virtuell und erfahren Sie in einfachen Worten, wie RSI, MACD, gleitende Durchschnitte und Bollinger-Bänder an diesem Tag üblicherweise gelesen werden. Jeden Tag gibt es ein neues Übungsszenario, dazu 7 Lektionen, Wissensquiz und ein virtuelles Übungskonto. Alle Charts nutzen Übungsdaten; echte Kurse oder echte Orders gibt es nicht.",
    "why": "Den Namen eines Indikators zu kennen ist nicht dasselbe, wie ihn zu verstehen. Mit Übungsdaten statt echtem Geld oder Live-Kursen entscheiden Sie Tag für Tag, und die App erklärt auch die Grenze: Indikatoren allein sagen die nächste Bewegung nicht voraus. Es ist eine Lern-App und empfiehlt weder Kauf noch Verkauf einer Aktie."
+  },
+  "95": {
+   "title": "Fehler-Coach",
+   "headline": "Neu anfangen bei den Fragen, die danebengingen.",
+   "pitch": "Löse täglich 5 Originalfragen aus Teil 2 der koreanischen Maklerprüfung und wiederhole falsch beantwortete, bis du sie zweimal hintereinander richtig hast.",
+   "summary": "Eine Fehlerheft-App für Kandidatinnen und Kandidaten in Teil 2 der staatlichen koreanischen Immobilienmaklerprüfung. Sie enthält 614 Originalfragen der Prüfungen 2021–2026 (32. bis 37. Durchgang), wie von HRD Korea veröffentlicht, jeweils mit Jahr, Durchgang und Fragenummer. Falsch beantwortete Fragen landen automatisch im Fehlerheft und gelten als gemeistert, sobald du sie zweimal hintereinander richtig beantwortest. Erklärkarten zitieren die zugrunde liegenden Gesetzesstellen und erklären jede falsche Antwortoption; dazu kommen ein Bericht zur Trefferquote je Kapitel und ein D-Day-Widget. Keine Registrierung, der Lernverlauf bleibt auf dem Gerät. Die App ist auf Koreanisch.",
+   "why": "Am hartnäckigsten sind die Schwächen bei Fragen, die man schon einmal falsch beantwortet hat. Wir übernehmen veröffentlichte Originalfragen wortgetreu und zeigen noch offene Fragen und schwache Kapitel zuerst. Es ist eine inoffizielle Lern-App, die Erklärungen sind nicht amtlich; prüfe vor der Prüfung die aktuelle Rechtslage."
   }
  },
  "categories": {

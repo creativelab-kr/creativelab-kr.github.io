@@ -449,6 +449,13 @@
    "pitch": "Avanza un valor simulado día a día, haz operaciones virtuales y entiende con palabras sencillas qué significan los indicadores de ese día.",
    "summary": "Una app para estudiar gráficos: avanza valores simulados día a día, haz operaciones virtuales y descubre con palabras sencillas cómo se suelen interpretar ese día el RSI, el MACD, las medias móviles y las bandas de Bollinger. Cada día hay un nuevo escenario de práctica, con 7 lecciones, cuestionarios de repaso y una cuenta de práctica virtual. Todos los gráficos usan datos de práctica; no hay precios de mercado en vivo ni operaciones reales.",
    "why": "Conocer el nombre de un indicador no es lo mismo que entenderlo. Con datos de práctica en lugar de dinero real o precios en vivo, decides día a día, y la app también explica el límite: los indicadores por sí solos no anticipan el siguiente movimiento. Es una app educativa y no recomienda comprar ni vender ningún valor."
+  },
+  "95": {
+   "title": "Coach de errores",
+   "headline": "Volver a empezar por las preguntas falladas.",
+   "pitch": "Resuelve cada día 5 preguntas de exámenes anteriores de la segunda prueba del examen coreano de agente inmobiliario y repite las que falles hasta acertarlas dos veces seguidas.",
+   "summary": "Una app de cuaderno de errores para quienes preparan la segunda prueba del examen estatal coreano de agente inmobiliario. Incluye 614 preguntas de los exámenes de 2021 a 2026 (convocatorias 32.ª a 37.ª), publicadas por HRD Korea, cada una con su año, convocatoria y número de pregunta. Las preguntas falladas se guardan solas en el cuaderno y se marcan como superadas al acertarlas dos veces seguidas. Las tarjetas de explicación citan los artículos legales correspondientes y explican cada opción incorrecta; además hay un informe de aciertos por tema y un widget de cuenta atrás. Sin registro: el historial de estudio se queda en el dispositivo. La app está en coreano.",
+   "why": "Los puntos débiles que más duran son las preguntas que ya fallaste una vez. Incluimos preguntas reales publicadas, palabra por palabra, y mostramos primero las que aún no has hecho y los temas más flojos. Es una app de estudio no oficial y sus explicaciones no son oficiales; antes del examen, consulta la legislación vigente."
   }
  },
  "categories": {
