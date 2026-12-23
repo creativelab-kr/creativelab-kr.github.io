@@ -403,7 +403,8 @@ const FEATURED_LOSTWARD_AFTER = 85;
  * 여기 없는 새 출시 앱은 맨 뒤.
  */
 // 12/21 대표님 "모두 진행"(72 제안 '오답 코치를 모든 제품 맨 앞으로'): 새 출시 앱 95를 맨 앞에, 나머지는 인기·매출 순 그대로.
-const LINEUP_ORDER = [95, 1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 75, 91, 93, 21, 35];
+// 12/23 대표님 "루나사이클 승인됨, 회사 홈페이지 업데이트": 새 출시 앱 96을 맨 앞에.
+const LINEUP_ORDER = [96, 95, 1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 75, 91, 93, 21, 35];
 
 function byId(id) {
     return state.projects.find(p => p.id === id);
@@ -1561,7 +1562,10 @@ function getDefaultProjects() {
           icon: 'assets/icons/charttutor.png', links: {'appstore':'https://apps.apple.com/app/id6816328817'} },
         { id: 95, title: '오답 코치', category: 'learn', status: '출시',
           summary: '공인중개사 2차 시험 수험생을 위한 기출 오답노트 앱. 한국산업인력공단이 공개한 2021~2026년(제32~37회) 2차 기출 614문항을 연도·회차·문항 번호와 함께 풀고, 틀린 문제는 오답노트에 저장해 같은 문제를 두 번 연속 맞히면 극복으로 표시합니다. 해설 카드에 근거 조문 발췌와 보기별 오답 설명이 있고, 단원별 정답률 리포트와 D-day 위젯을 갖췄습니다. 회원가입 없이 학습 기록은 기기 안에만 저장됩니다.',
-          icon: 'assets/icons/certcoach.png', links: {'appstore':'https://apps.apple.com/app/id6847916918'} }
+          icon: 'assets/icons/certcoach.png', links: {'appstore':'https://apps.apple.com/app/id6847916918'} },
+        { id: 96, title: '루나사이클', category: 'health', status: '출시',
+          summary: '생리 주기와 그날의 몸 상태를 한 화면에서 짧게 기록하는 앱. 유량·통증·기분·증상·메모를 남기면 내 평균 주기로 다음 생리와 배란 예상일을 계산해 달력에 색과 기호로 함께 보여 줍니다. 회원가입 없이 기록은 기기 안에만 저장되고, PIN 잠금과 앱 전환 화면 가림, 내용이 드러나지 않는 알림 문구, CSV 내보내기를 갖췄습니다. 예상일은 통계적 추정이며 의료·피임·임신 계획 용도가 아닙니다.',
+          icon: 'assets/icons/lunacycle.png', links: {'appstore':'https://apps.apple.com/app/id6847916803'} }
     ];
 }
 

@@ -456,6 +456,13 @@
    "pitch": "Resuelve cada día 5 preguntas de exámenes anteriores de la segunda prueba del examen coreano de agente inmobiliario y repite las que falles hasta acertarlas dos veces seguidas.",
    "summary": "Una app de cuaderno de errores para quienes preparan la segunda prueba del examen estatal coreano de agente inmobiliario. Incluye 614 preguntas de los exámenes de 2021 a 2026 (convocatorias 32.ª a 37.ª), publicadas por HRD Korea, cada una con su año, convocatoria y número de pregunta. Las preguntas falladas se guardan solas en el cuaderno y se marcan como superadas al acertarlas dos veces seguidas. Las tarjetas de explicación citan los artículos legales correspondientes y explican cada opción incorrecta; además hay un informe de aciertos por tema y un widget de cuenta atrás. Sin registro: el historial de estudio se queda en el dispositivo. La app está en coreano.",
    "why": "Los puntos débiles que más duran son las preguntas que ya fallaste una vez. Incluimos preguntas reales publicadas, palabra por palabra, y mostramos primero las que aún no has hecho y los temas más flojos. Es una app de estudio no oficial y sus explicaciones no son oficiales; antes del examen, consulta la legislación vigente."
+  },
+  "96": {
+   "title": "LunaCycle",
+   "headline": "Tu ciclo se queda en tu teléfono.",
+   "pitch": "Anota tu regla y cómo te sientes en un momento y mira la próxima fecha estimada en el calendario.",
+   "summary": "Una app para anotar el ciclo y el estado del día en una sola pantalla. Registra flujo, dolor, ánimo, síntomas y notas; con tu propio promedio, la app estima la próxima regla y la ovulación y las muestra en el calendario con colores y símbolos. Sin registro: los datos se guardan solo en el dispositivo, con bloqueo por PIN, vista oculta al cambiar de app, avisos discretos y exportación a CSV. Las fechas son estimaciones estadísticas y no sirven para uso médico, anticoncepción ni planificación del embarazo. La app está en coreano, inglés y japonés.",
+   "why": "El registro de la regla es algo muy íntimo, por eso no hay cuenta ni servidor: todo queda en el dispositivo. Siempre puedes ver y editar tus registros anteriores, con o sin suscripción. Las estimaciones pueden fallar; no las uses para diagnósticos ni como anticonceptivo."
   }
  },
  "categories": {

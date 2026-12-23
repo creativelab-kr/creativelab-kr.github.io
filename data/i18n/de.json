@@ -456,6 +456,13 @@
    "pitch": "Löse täglich 5 Originalfragen aus Teil 2 der koreanischen Maklerprüfung und wiederhole falsch beantwortete, bis du sie zweimal hintereinander richtig hast.",
    "summary": "Eine Fehlerheft-App für Kandidatinnen und Kandidaten in Teil 2 der staatlichen koreanischen Immobilienmaklerprüfung. Sie enthält 614 Originalfragen der Prüfungen 2021–2026 (32. bis 37. Durchgang), wie von HRD Korea veröffentlicht, jeweils mit Jahr, Durchgang und Fragenummer. Falsch beantwortete Fragen landen automatisch im Fehlerheft und gelten als gemeistert, sobald du sie zweimal hintereinander richtig beantwortest. Erklärkarten zitieren die zugrunde liegenden Gesetzesstellen und erklären jede falsche Antwortoption; dazu kommen ein Bericht zur Trefferquote je Kapitel und ein D-Day-Widget. Keine Registrierung, der Lernverlauf bleibt auf dem Gerät. Die App ist auf Koreanisch.",
    "why": "Am hartnäckigsten sind die Schwächen bei Fragen, die man schon einmal falsch beantwortet hat. Wir übernehmen veröffentlichte Originalfragen wortgetreu und zeigen noch offene Fragen und schwache Kapitel zuerst. Es ist eine inoffizielle Lern-App, die Erklärungen sind nicht amtlich; prüfe vor der Prüfung die aktuelle Rechtslage."
+  },
+  "96": {
+   "title": "LunaCycle",
+   "headline": "Dein Zyklus bleibt auf deinem Handy.",
+   "pitch": "Halte Periode und Befinden kurz fest und sieh den nächsten erwarteten Termin im Kalender.",
+   "summary": "Eine App, die Zyklus und Tagesbefinden auf einem kurzen Bildschirm festhält. Du notierst Blutungsstärke, Schmerzen, Stimmung, Symptome und Notizen; die nächste Periode und der Eisprung werden aus deinem eigenen Durchschnitt geschätzt und im Kalender mit Farben und Symbolen gezeigt. Ohne Anmeldung, Einträge bleiben nur auf dem Gerät. Dazu PIN-Sperre, verdeckte Vorschau im App-Umschalter, unauffällige Mitteilungen und CSV-Export. Die Termine sind statistische Schätzungen und nicht für medizinische Zwecke, Verhütung oder Schwangerschaftsplanung gedacht. Die App gibt es auf Koreanisch, Englisch und Japanisch.",
+   "why": "Zyklusdaten sind sehr privat. Deshalb gibt es weder Konto noch Server, alles bleibt auf dem Gerät. Frühere Einträge kannst du jederzeit ansehen und ändern, mit oder ohne Abo. Schätzungen können falsch sein: Bitte nutze sie nicht für Diagnosen oder zur Verhütung."
   }
  },
  "categories": {

@@ -456,6 +456,13 @@
    "pitch": "Résolvez chaque jour 5 questions d'annales de l'épreuve 2 de l'examen coréen d'agent immobilier, et refaites celles que vous ratez jusqu'à les réussir deux fois de suite.",
    "summary": "Une application de carnet d'erreurs pour les candidats à l'épreuve 2 de l'examen national coréen d'agent immobilier. Elle contient 614 questions d'annales des sessions 2021 à 2026 (32e à 37e), publiées par HRD Korea, chacune indiquant l'année, la session et le numéro de question. Les questions ratées sont enregistrées automatiquement dans le carnet et marquées comme maîtrisées après deux bonnes réponses d'affilée. Les fiches d'explication citent les articles de loi concernés et expliquent chaque mauvaise option ; l'application propose aussi un rapport de réussite par chapitre et un widget de compte à rebours. Sans inscription, l'historique reste sur l'appareil. L'application est en coréen.",
    "why": "Les points faibles les plus tenaces sont les questions déjà ratées une fois. Nous reprenons mot pour mot de vraies questions d'annales publiées et affichons d'abord les questions non faites et les chapitres faibles. Application d'étude non officielle : les explications ne sont pas officielles, vérifiez la loi en vigueur avant l'examen."
+  },
+  "96": {
+   "title": "LunaCycle",
+   "headline": "Votre cycle reste sur votre téléphone.",
+   "pitch": "Notez vos règles et votre état du jour en quelques gestes, et voyez la prochaine date estimée dans le calendrier.",
+   "summary": "Une app pour noter son cycle et son état du jour sur un seul écran. Flux, douleurs, humeur, symptômes et notes : l'app estime les prochaines règles et l'ovulation à partir de votre propre moyenne et les affiche dans le calendrier avec des couleurs et des symboles. Sans inscription, les données restent uniquement sur l'appareil, avec verrouillage par code PIN, aperçu masqué dans le sélecteur d'apps, notifications discrètes et export CSV. Les dates sont des estimations statistiques, sans usage médical, contraceptif ou de planification de grossesse. L'app est disponible en coréen, en anglais et en japonais.",
+   "why": "Le suivi des règles est très intime. Nous l'avons donc conçu sans compte ni serveur : tout reste sur l'appareil. Vos anciennes notes restent consultables et modifiables à tout moment, avec ou sans abonnement. Les estimations peuvent être fausses : ne les utilisez pas pour un diagnostic ou une contraception."
   }
  },
  "categories": {

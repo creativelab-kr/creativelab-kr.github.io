@@ -456,6 +456,13 @@
    "pitch": "Resolva todo dia 5 questões de provas anteriores da segunda fase do exame coreano de corretor de imóveis e refaça as que errar até acertar duas vezes seguidas.",
    "summary": "Um app de caderno de erros para quem vai fazer a segunda fase do exame oficial coreano de corretor de imóveis. Traz 614 questões das provas de 2021 a 2026 (32ª a 37ª edição), publicadas pela HRD Korea, cada uma com ano, edição e número da questão. As questões erradas vão automaticamente para o caderno e são marcadas como superadas depois de duas respostas certas seguidas. Os cartões de explicação citam os artigos de lei correspondentes e explicam cada alternativa errada; há também um relatório de acertos por capítulo e um widget de contagem regressiva. Sem cadastro, o histórico de estudo fica no aparelho. O app é em coreano.",
    "why": "Os pontos fracos que mais duram são as questões que você já errou uma vez. Incluímos questões reais publicadas, palavra por palavra, e mostramos primeiro as que você ainda não fez e os capítulos mais fracos. É um app de estudo não oficial e as explicações não são oficiais; antes da prova, confira a legislação atualizada."
+  },
+  "96": {
+   "title": "LunaCycle",
+   "headline": "Seu ciclo fica no seu celular.",
+   "pitch": "Anote a menstruação e como você está em instantes e veja a próxima data estimada no calendário.",
+   "summary": "Um app para anotar o ciclo e o estado do dia em uma única tela. Registre fluxo, dor, humor, sintomas e notas; com a sua própria média, o app estima a próxima menstruação e a ovulação e mostra no calendário com cores e símbolos. Sem cadastro, os registros ficam só no aparelho, com bloqueio por PIN, prévia oculta na troca de apps, notificações discretas e exportação em CSV. As datas são estimativas estatísticas e não servem para uso médico, contracepção ou planejamento de gravidez. O app está em coreano, inglês e japonês.",
+   "why": "O registro menstrual é muito pessoal, por isso não há conta nem servidor: tudo fica no aparelho. Você sempre pode ver e editar registros antigos, com ou sem assinatura. As estimativas podem errar; não use para diagnóstico nem contracepção."
   }
  },
  "categories": {

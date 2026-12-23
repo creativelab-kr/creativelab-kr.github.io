@@ -456,6 +456,13 @@
    "pitch": "Solve 5 past questions from Korea's licensed real estate agent exam (part 2) each day, and keep retrying the ones you miss until you get them right twice in a row.",
    "summary": "A wrong-answer notebook app for candidates taking part 2 of Korea's licensed real estate agent exam. It includes 614 past questions from the 2021–2026 exams (rounds 32–37), as published by HRD Korea, each labeled with its year, round and question number. Missed questions are saved to your notebook automatically and marked as mastered once you answer them correctly twice in a row. Explanation cards quote the relevant legal provisions and explain why each wrong option is wrong, and the app adds a per-chapter accuracy report and a D-day widget. There is no sign-up, and your study history stays on this device. The app is in Korean.",
    "why": "The weak spots that last longest are the questions you have already missed once. We include real published past questions word for word and show unanswered questions and weak chapters first. This is an unofficial study app and its explanations are not official, so check the latest laws before your exam."
+  },
+  "96": {
+   "title": "LunaCycle",
+   "headline": "Your cycle stays on your phone.",
+   "pitch": "Log your period and how you feel in moments, and see the next expected date on a calendar.",
+   "summary": "A period log that keeps your cycle and daily condition on one short screen. Record flow, pain, mood, symptoms and notes, and the app uses your own average cycle to estimate your next period and ovulation, shown on a calendar with both colors and symbols. There is no sign-up and records are stored only on your device, with a PIN lock, a hidden app-switcher preview, discreet notification wording and CSV export. Dates are statistical estimates and are not for medical, contraception or pregnancy-planning use.",
+   "why": "A period log is one of the most private records there is, so we built it with no account and no server: everything stays on the device. You can always view and edit past records, with or without a subscription. Estimates can be wrong, so please do not use them for diagnosis or contraception."
   }
  },
  "categories": {
