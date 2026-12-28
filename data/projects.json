@@ -883,7 +883,7 @@
   "summary": "움직이기만 하면 자동으로 공격하는 생존 액션 게임. 레벨이 오를 때마다 카드를 골라 기술을 키우고, 60층 탑과 보스 러시, 균열 시간 도전 같은 여러 모드에 도전합니다. 자체 제작 캐릭터 64종을 모으고, 60분을 버티면 군주와 엔딩이 기다립니다.",
   "headline": "움직이면, 싸움이 시작됩니다.",
   "pitch": "움직이기만 하면 자동으로 공격하는 생존 액션. 몰려오는 무리 속에서 끝까지 버티세요.",
-  "icon": "assets/icons/lostward.png",
+  "icon": "assets/icons/lostward.png?v=bc42abd9e1",
   "shot": "assets/shots/lostward.webp",
   "links": {
    "appstore": "https://apps.apple.com/app/id6846908481"

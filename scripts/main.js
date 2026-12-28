@@ -1574,7 +1574,7 @@ function getDefaultProjects() {
           icon: 'assets/icons/lunacycle.png', links: {'appstore':'https://apps.apple.com/app/id6847916803'} },
         { id: 97, title: 'Lostward', category: 'game', status: '출시',
           summary: '움직이기만 하면 자동으로 공격하는 생존 액션 게임. 레벨이 오를 때마다 카드를 골라 기술을 키우고, 60층 탑과 보스 러시, 균열 시간 도전 같은 여러 모드에 도전합니다. 자체 제작 캐릭터 64종을 모으고, 60분을 버티면 군주와 엔딩이 기다립니다.',
-          icon: 'assets/icons/lostward.png', links: {'appstore':'https://apps.apple.com/app/id6846908481'} }
+          icon: 'assets/icons/lostward.png?v=bc42abd9e1', links: {'appstore':'https://apps.apple.com/app/id6846908481'} }
     ];
 }
 
