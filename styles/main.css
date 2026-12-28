@@ -950,6 +950,11 @@ a.lw-btn { text-decoration: none; }
 .footer-links a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 /* 학교·학원 안내는 한국어 전용 — 다른 언어 화면에서는 숨김 */
 html:not([lang="ko"]) .footer-edu { display: none; }
+/* 네이버 카페 링크(한국어 전용) */
+html:not([lang="ko"]) .footer-cafe, html:not([lang="ko"]) .shop-cafe { display: none; }
+.shop-cafe { margin: var(--sp-2) 0 0; }
+.shop-cafe a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-muted); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.shop-cafe a:hover, .shop-cafe a:focus-visible { color: var(--text); }
 
 /* ---------- 알림 ---------- */
 .toast {

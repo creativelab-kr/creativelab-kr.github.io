@@ -36,12 +36,12 @@
 
     <!-- 첫 화면 회전 링 맨 앞 폰 사진(가장 큰 요소)을 미리 받는다. 링 맨 앞 앱을 바꾸면 여기도 같이 바꾼다. -->
     <link rel="preload" as="image" href="assets/shots/lunacycle.webp" imagesrcset="assets/shots/lunacycle-360.webp 360w, assets/shots/lunacycle.webp 600w" imagesizes="(max-width: 767px) 210px, 340px" fetchpriority="high">
-    <link rel="preload" href="data/projects.json?v=83d75fce92" as="fetch" crossorigin>
-    <link rel="preload" href="data/categories.json?v=83d75fce92" as="fetch" crossorigin>
-    <link rel="preload" href="data/works.json?v=83d75fce92" as="fetch" crossorigin>
-    <link rel="preload" href="data/i18n/ko.json?v=83d75fce92" as="fetch" crossorigin>
+    <link rel="preload" href="data/projects.json?v=b1cbe3271f" as="fetch" crossorigin>
+    <link rel="preload" href="data/categories.json?v=b1cbe3271f" as="fetch" crossorigin>
+    <link rel="preload" href="data/works.json?v=b1cbe3271f" as="fetch" crossorigin>
+    <link rel="preload" href="data/i18n/ko.json?v=b1cbe3271f" as="fetch" crossorigin>
     <!-- Styles -->
-    <link rel="stylesheet" href="styles/main.css?v=83d75fce92">
+    <link rel="stylesheet" href="styles/main.css?v=b1cbe3271f">
 </head>
 <body>
     <a href="#main" class="skip-link" data-i18n="skip">본문으로 건너뛰기</a>
@@ -151,6 +151,8 @@
                     <div class="shop-text">
                         <p class="section-eyebrow" data-i18n="nav_links">구매·문의</p>
                         <h2 class="shop-title" id="shopTitle" data-i18n="shop_lead">사례집 구매와 함께 만들기 문의를 한곳에 모았습니다.</h2>
+                        <!-- 카페는 한국어 전용 — 다른 언어 화면에서는 숨김(12/28 대표님 '카페 알리기 시작') -->
+                        <p class="shop-cafe" lang="ko"><a href="https://cafe.naver.com/ai1founders" target="_blank" rel="noopener noreferrer">네이버 카페 「AI 시대 1인 창업가들」</a></p>
                     </div>
                     <div class="shop-actions">
                         <a class="btn btn-primary" href="#/links" data-i18n="shop_btn">구매·문의 보기</a>
@@ -244,6 +246,7 @@
                 <a href="https://creativelabkr.gumroad.com/l/launch-ko" target="_blank" rel="noopener noreferrer" data-i18n="footer_book" data-i18n-attr="href:book_url">책</a>
                 <a href="https://creativelabai.kr/ai-lab/" data-i18n="footer_lab">AI 연구소</a>
                 <a href="/edu/" class="footer-edu" lang="ko">학교·학원 문의</a>
+                <a href="https://cafe.naver.com/ai1founders" class="footer-cafe" lang="ko" target="_blank" rel="noopener noreferrer">네이버 카페 「AI 시대 1인 창업가들」</a>
                 <a id="contactLink" hidden data-i18n="footer_contact">문의</a>
             </nav>
             <nav class="footer-social" aria-label="SNS" data-i18n-attr="aria-label:footer_social_label">
@@ -257,6 +260,6 @@
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="scripts/main.js?v=83d75fce92"></script>
+    <script src="scripts/main.js?v=b1cbe3271f"></script>
 </body>
 </html>
