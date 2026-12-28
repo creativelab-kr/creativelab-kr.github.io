@@ -11,6 +11,7 @@
       "other": "/lostward/en/"
     },
     "game": {
+      "appstore": "https://apps.apple.com/app/id6846908481",
       "logo": "assets/lostward/logo.webp",
       "loop": "assets/lostward/teaser.mp4",
       "loopPoster": "assets/lostward/teaser-poster.webp",

@@ -92,7 +92,7 @@
   "lw_video": "Vídeo de jogo",
   "area_intro_video": "Vídeo de apresentação",
   "lw_soon": "Em breve",
-  "lw_store": "Em breve na App Store",
+  "lw_store": "Já na App Store",
   "lw_watch": "Ver o gameplay",
   "lw_pause": "Pausar vídeo",
   "lw_play": "Reproduzir vídeo",
@@ -463,6 +463,13 @@
    "pitch": "Anote a menstruação e como você está em instantes e veja a próxima data estimada no calendário.",
    "summary": "Um app para anotar o ciclo e o estado do dia em uma única tela. Registre fluxo, dor, humor, sintomas e notas; com a sua própria média, o app estima a próxima menstruação e a ovulação e mostra no calendário com cores e símbolos. Sem cadastro, os registros ficam só no aparelho, com bloqueio por PIN, prévia oculta na troca de apps, notificações discretas e exportação em CSV. As datas são estimativas estatísticas e não servem para uso médico, contracepção ou planejamento de gravidez. O app está em coreano, inglês e japonês.",
    "why": "O registro menstrual é muito pessoal, por isso não há conta nem servidor: tudo fica no aparelho. Você sempre pode ver e editar registros antigos, com ou sem assinatura. As estimativas podem errar; não use para diagnóstico nem contracepção."
+  },
+  "97": {
+   "title": "Lostward",
+   "headline": "Mova-se, e a luta começa.",
+   "pitch": "Um jogo de ação e sobrevivência em que você ataca automaticamente ao se mover. Resista à horda até o fim.",
+   "summary": "Um jogo de ação e sobrevivência em que você ataca automaticamente ao se mover. Escolha uma carta a cada nível para evoluir suas habilidades e encare modos como uma torre de 60 andares, a sequência de chefes e desafios de fenda contra o tempo. Reúna 64 personagens originais e resista 60 minutos para encontrar o senhor e chegar ao final.",
+   "why": "Contamos a história de uma vila aonde chegam os perdidos em duas formas, um jogo e um romance. O controle se resume a mover-se, para começar na hora, e as escolhas ficam nas cartas."
   }
  },
  "categories": {
@@ -764,7 +771,7 @@
    {
     "name": "Jogo",
     "title": "Mova-se, e a luta começa.",
-    "body": "Um jogo de ação e sobrevivência em que você ataca automaticamente ao se mover. 64 personagens originais, uma torre de 60 andares e um senhor à espera ao fim de 60 minutos. Em preparação para iOS.",
+    "body": "Um jogo de ação e sobrevivência em que você ataca automaticamente ao se mover. 64 personagens originais, uma torre de 60 andares e um senhor à espera ao fim de 60 minutos. Já disponível na App Store.",
     "alt": "Tela de Lostward: luta contra uma horda em um prado"
    },
    {

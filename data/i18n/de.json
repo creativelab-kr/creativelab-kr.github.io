@@ -92,7 +92,7 @@
   "lw_video": "Gameplay-Video",
   "area_intro_video": "Vorstellungsvideo",
   "lw_soon": "Demnächst",
-  "lw_store": "Demnächst im App Store",
+  "lw_store": "Jetzt im App Store",
   "lw_watch": "Gameplay ansehen",
   "lw_pause": "Video anhalten",
   "lw_play": "Video abspielen",
@@ -463,6 +463,13 @@
    "pitch": "Halte Periode und Befinden kurz fest und sieh den nächsten erwarteten Termin im Kalender.",
    "summary": "Eine App, die Zyklus und Tagesbefinden auf einem kurzen Bildschirm festhält. Du notierst Blutungsstärke, Schmerzen, Stimmung, Symptome und Notizen; die nächste Periode und der Eisprung werden aus deinem eigenen Durchschnitt geschätzt und im Kalender mit Farben und Symbolen gezeigt. Ohne Anmeldung, Einträge bleiben nur auf dem Gerät. Dazu PIN-Sperre, verdeckte Vorschau im App-Umschalter, unauffällige Mitteilungen und CSV-Export. Die Termine sind statistische Schätzungen und nicht für medizinische Zwecke, Verhütung oder Schwangerschaftsplanung gedacht. Die App gibt es auf Koreanisch, Englisch und Japanisch.",
    "why": "Zyklusdaten sind sehr privat. Deshalb gibt es weder Konto noch Server, alles bleibt auf dem Gerät. Frühere Einträge kannst du jederzeit ansehen und ändern, mit oder ohne Abo. Schätzungen können falsch sein: Bitte nutze sie nicht für Diagnosen oder zur Verhütung."
+  },
+  "97": {
+   "title": "Lostward",
+   "headline": "Beweg dich, und der Kampf beginnt.",
+   "pitch": "Ein Survival-Actionspiel, in dem du beim Bewegen automatisch angreifst. Halte im Schwarm bis zum Ende durch.",
+   "summary": "Ein Survival-Actionspiel, in dem du beim Bewegen automatisch angreifst. Wähle bei jedem Levelaufstieg eine Karte, um deine Fähigkeiten auszubauen, und stell dich Modi wie einem Turm mit 60 Etagen, dem Boss-Rush und Riss-Herausforderungen auf Zeit. Sammle 64 eigene Charaktere und halte 60 Minuten durch, um dem Fürsten zu begegnen und das Ende zu erreichen.",
+   "why": "Die Geschichte eines Dorfes, in dem Verirrte ankommen, erzählen wir als Spiel und als Roman. Die Steuerung beschränkt sich auf das Bewegen, damit du sofort loslegen kannst; die Entscheidungen stecken in den Karten."
   }
  },
  "categories": {
@@ -764,7 +771,7 @@
    {
     "name": "Spiel",
     "title": "Beweg dich, und der Kampf beginnt.",
-    "body": "Ein Survival-Actionspiel, in dem du beim Bewegen automatisch angreifst. 64 eigene Charaktere, ein Turm mit 60 Etagen und ein Fürst, der nach 60 Minuten wartet. Für iOS in Vorbereitung.",
+    "body": "Ein Survival-Actionspiel, in dem du beim Bewegen automatisch angreifst. 64 eigene Charaktere, ein Turm mit 60 Etagen und ein Fürst, der nach 60 Minuten wartet. Jetzt im App Store.",
     "alt": "Lostward-Spielszene: Kampf gegen einen Schwarm auf einer Wiese"
    },
    {

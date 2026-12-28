@@ -92,7 +92,7 @@
   "lw_video": "Gameplay video",
   "area_intro_video": "Intro video",
   "lw_soon": "Coming soon",
-  "lw_store": "Coming soon to the App Store",
+  "lw_store": "Now on the App Store",
   "lw_watch": "Watch gameplay",
   "lw_pause": "Pause video",
   "lw_play": "Play video",
@@ -463,6 +463,13 @@
    "pitch": "Log your period and how you feel in moments, and see the next expected date on a calendar.",
    "summary": "A period log that keeps your cycle and daily condition on one short screen. Record flow, pain, mood, symptoms and notes, and the app uses your own average cycle to estimate your next period and ovulation, shown on a calendar with both colors and symbols. There is no sign-up and records are stored only on your device, with a PIN lock, a hidden app-switcher preview, discreet notification wording and CSV export. Dates are statistical estimates and are not for medical, contraception or pregnancy-planning use.",
    "why": "A period log is one of the most private records there is, so we built it with no account and no server: everything stays on the device. You can always view and edit past records, with or without a subscription. Estimates can be wrong, so please do not use them for diagnosis or contraception."
+  },
+  "97": {
+   "title": "Lostward",
+   "headline": "Move, and the fight begins.",
+   "pitch": "A survival action game where you attack automatically as you move. Hold out against the swarm to the very end.",
+   "summary": "A survival action game where you attack automatically as you move. Pick a card at every level-up to grow your skills, and take on modes such as a 60-floor tower, boss rush and timed rift challenges. Collect 64 original characters, and last 60 minutes to face the lord and reach the ending.",
+   "why": "We told the story of a village where lost people arrive in two forms, a game and a novel. Controls come down to moving, so you can start right away, and the choices live in the cards."
   }
  },
  "categories": {
@@ -764,7 +771,7 @@
    {
     "name": "Game",
     "title": "Move, and the fight begins.",
-    "body": "A survival action game where you attack automatically as you move. 64 original characters, a 60-floor tower, and a lord waiting at the 60-minute mark. Coming to iOS.",
+    "body": "A survival action game where you attack automatically as you move. 64 original characters, a 60-floor tower, and a lord waiting at the 60-minute mark. Out now on the App Store.",
     "alt": "Lostward gameplay: fighting a swarm on a meadow"
    },
    {

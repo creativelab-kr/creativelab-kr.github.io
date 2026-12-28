@@ -92,7 +92,7 @@
   "lw_video": "Vídeo del juego",
   "area_intro_video": "Vídeo de presentación",
   "lw_soon": "Próximamente",
-  "lw_store": "Próximamente en el App Store",
+  "lw_store": "Ya en el App Store",
   "lw_watch": "Ver el gameplay",
   "lw_pause": "Pausar vídeo",
   "lw_play": "Reproducir vídeo",
@@ -463,6 +463,13 @@
    "pitch": "Anota tu regla y cómo te sientes en un momento y mira la próxima fecha estimada en el calendario.",
    "summary": "Una app para anotar el ciclo y el estado del día en una sola pantalla. Registra flujo, dolor, ánimo, síntomas y notas; con tu propio promedio, la app estima la próxima regla y la ovulación y las muestra en el calendario con colores y símbolos. Sin registro: los datos se guardan solo en el dispositivo, con bloqueo por PIN, vista oculta al cambiar de app, avisos discretos y exportación a CSV. Las fechas son estimaciones estadísticas y no sirven para uso médico, anticoncepción ni planificación del embarazo. La app está en coreano, inglés y japonés.",
    "why": "El registro de la regla es algo muy íntimo, por eso no hay cuenta ni servidor: todo queda en el dispositivo. Siempre puedes ver y editar tus registros anteriores, con o sin suscripción. Las estimaciones pueden fallar; no las uses para diagnósticos ni como anticonceptivo."
+  },
+  "97": {
+   "title": "Lostward",
+   "headline": "Muévete y empieza el combate.",
+   "pitch": "Un juego de acción y supervivencia en el que atacas automáticamente al moverte. Resiste hasta el final entre la horda.",
+   "summary": "Un juego de acción y supervivencia en el que atacas automáticamente al moverte. Elige una carta en cada subida de nivel para mejorar tus habilidades y prueba modos como una torre de 60 pisos, la sucesión de jefes y los desafíos de grieta contrarreloj. Reúne 64 personajes originales y resiste 60 minutos para encontrarte con el señor y llegar al final.",
+   "why": "Contamos la historia de un pueblo al que llegan los perdidos de dos formas: un juego y una novela. El control se reduce a moverse para empezar al instante, y las decisiones están en las cartas."
   }
  },
  "categories": {
@@ -764,7 +771,7 @@
    {
     "name": "Juego",
     "title": "Muévete y empieza el combate.",
-    "body": "Un juego de acción y supervivencia en el que atacas automáticamente al moverte. 64 personajes originales, una torre de 60 pisos y un señor que espera al cabo de 60 minutos. En preparación para iOS.",
+    "body": "Un juego de acción y supervivencia en el que atacas automáticamente al moverte. 64 personajes originales, una torre de 60 pisos y un señor que espera al cabo de 60 minutos. Ya disponible en el App Store.",
     "alt": "Pantalla de Lostward: combate contra una horda en un prado"
    },
    {

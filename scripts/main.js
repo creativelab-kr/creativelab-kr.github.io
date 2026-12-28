@@ -404,7 +404,8 @@ const FEATURED_LOSTWARD_AFTER = 85;
  */
 // 12/21 대표님 "모두 진행"(72 제안 '오답 코치를 모든 제품 맨 앞으로'): 새 출시 앱 95를 맨 앞에, 나머지는 인기·매출 순 그대로.
 // 12/23 대표님 "루나사이클 승인됨, 회사 홈페이지 업데이트": 새 출시 앱 96을 맨 앞에.
-const LINEUP_ORDER = [96, 95, 1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 75, 91, 93, 21, 35];
+// 12/28 대표님 "Lostward 앱 심사 통과 대대적인 홍보 홈페이지 업데이트 해": 새 출시 게임 97을 맨 앞에.
+const LINEUP_ORDER = [97, 96, 95, 1, 16, 17, 20, 72, 3, 18, 4, 73, 15, 5, 2, 41, 8, 14, 33, 13, 76, 36, 85, 32, 19, 89, 10, 81, 90, 9, 74, 6, 34, 11, 84, 7, 82, 12, 77, 78, 79, 80, 92, 31, 83, 88, 94, 75, 91, 93, 21, 35];
 
 function byId(id) {
     return state.projects.find(p => p.id === id);
@@ -531,7 +532,7 @@ function renderProducts() {
 }
 
 /**
- * Lostward 큰 타일 — /lostward 표지의 로고·한 줄·소개 글과 티저 첫 장면 그대로. 출시 전이라 받기 단추·가격은 없다.
+ * Lostward 큰 타일 — /lostward 표지의 로고·한 줄·소개 글과 티저 첫 장면 그대로. 12/28 App Store 출시로 받기 링크를 켬(가격은 쓰지 않음).
  */
 function lostwardTile(soft) {
     const c = state.categories.find(x => x.id === 'lostward');
@@ -545,6 +546,7 @@ function lostwardTile(soft) {
                 <p class="ftile-headline">${escapeHtml(c.vision)}</p>
                 <p class="ftile-pitch">${escapeHtml(c.lede)}</p>
                 <p class="tile-links">
+                    ${c.game.appstore ? `<a class="tile-link" href="${encodeURI(c.game.appstore)}" target="_blank" rel="noopener">${escapeHtml(t('link_appstore'))} ${ICONS.chevronSmall}</a>` : ''}
                     <a class="tile-link" href="#/c/lostward">${escapeHtml(t('more'))} ${ICONS.chevronSmall}</a>
                     ${site ? `<a class="tile-link" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
                 </p>
@@ -1018,7 +1020,7 @@ function renderCategoryView(categoryId) {
 /**
  * 게임 소개 화면(Lostward) — apple.com 제품 페이지 구성(12/14 대표님 "애플 스타일로… 앱 스토어 처럼 만들면 안되고 동영상 있으니 확인해서").
  * 큰 로고·제목 → 티저 10초(소리 끈 채 반복, 대표님 12/14 17:2x "메인 상단 티저 영상으로 교체") → 하이라이트(가로로 넘김) → 소리 있는 플레이 영상 → 소설 → 마무리.
- * 영상은 App Store 심사에 낸 실기기 녹화를 편집한 것. 숫자 칸은 대표님 12/14 17:2x "지워"로 뺌. 출시 전이라 받기 단추는 없다.
+ * 영상은 App Store 심사에 낸 실기기 녹화를 편집한 것. 숫자 칸은 대표님 12/14 17:2x "지워"로 뺌. 받기 단추는 12/28 App Store 출시로 켬.
  */
 function gamePage(category) {
     const g = category.game;
@@ -1038,7 +1040,8 @@ function gamePage(category) {
                 <h1 class="lw-title">${escapeHtml(category.vision)}</h1>
                 <p class="lw-lede">${escapeHtml(category.lede)}</p>
                 <div class="lw-actions">
-                    <button type="button" class="lw-btn" data-lw-watch>${play}<span>${escapeHtml(t('lw_watch'))}</span></button>
+                    ${g.appstore ? `<a class="lw-btn" href="${encodeURI(g.appstore)}" target="_blank" rel="noopener">${escapeHtml(t('link_appstore'))}</a>` : ''}
+                    <button type="button" class="lw-btn lw-btn-quiet" data-lw-watch>${play}<span>${escapeHtml(t('lw_watch'))}</span></button>
                     ${site ? `<a class="lw-more" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
                 </div>
                 <p class="lw-soon">${escapeHtml(t('lw_store'))}</p>
@@ -1080,7 +1083,10 @@ function gamePage(category) {
             <section class="lw-sec lw-close">
                 <img class="lw-logo" src="${encodeURI(g.logo)}" alt="" width="1428" height="408" loading="lazy" decoding="async">
                 <p class="lw-soon">${escapeHtml(t('lw_store'))}</p>
-                ${site ? `<a class="lw-btn" href="${site}">${escapeHtml(t('lw_site'))}</a>` : ''}
+                <div class="lw-actions">
+                    ${g.appstore ? `<a class="lw-btn" href="${encodeURI(g.appstore)}" target="_blank" rel="noopener">${escapeHtml(t('link_appstore'))}</a>` : ''}
+                    ${site ? `<a class="lw-more" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
+                </div>
             </section>
             </article>`;
 }
@@ -1386,7 +1392,7 @@ function escapeHtml(text) {
 function getDefaultCategories() {
     // data/categories.json 과 같은 내용. 그 파일을 고치면 여기도 같이 고친다.
     return [
-        {"id": "lostward", "group": "domain", "name": "Lostward", "vision": "잃어버린 것은, 이 마을 아래로.", "lede": "길 잃은 사람들이 도착하는 마을의 이야기. 생존 액션 게임 Lostward와 소설 「문 아래의 발소리」로 이어지는 크리에이티브랩의 세계입니다.", "image": "assets/areas/lostward.webp", "site": {"ko": "/lostward/", "other": "/lostward/en/"}, "game": {"logo": "assets/lostward/logo.webp", "loop": "assets/lostward/teaser.mp4", "loopPoster": "assets/lostward/teaser-poster.webp", "film": {"ko":"lostward/media/gameplay-ko.mp4","other":"lostward/media/gameplay-en.mp4"}, "yt": {"ko":"T67Vk-T506w","other":"edDaokTJd1Q"}, "filmPoster": {"ko":"lostward/media/gameplay-poster-ko.jpg","other":"lostward/media/gameplay-poster-en.jpg"}, "hl": {"ko": "assets/lostward/hl-ko-", "other": "assets/lostward/hl-en-"}, "novel": "assets/works/lostward-novel.webp", "story": {"ko": "/lostward/story/#sample", "other": "/lostward/en/story/#sample"}}},
+        {"id": "lostward", "group": "domain", "name": "Lostward", "vision": "잃어버린 것은, 이 마을 아래로.", "lede": "길 잃은 사람들이 도착하는 마을의 이야기. 생존 액션 게임 Lostward와 소설 「문 아래의 발소리」로 이어지는 크리에이티브랩의 세계입니다.", "image": "assets/areas/lostward.webp", "site": {"ko": "/lostward/", "other": "/lostward/en/"}, "game": {"appstore": "https://apps.apple.com/app/id6846908481", "logo": "assets/lostward/logo.webp", "loop": "assets/lostward/teaser.mp4", "loopPoster": "assets/lostward/teaser-poster.webp", "film": {"ko":"lostward/media/gameplay-ko.mp4","other":"lostward/media/gameplay-en.mp4"}, "yt": {"ko":"T67Vk-T506w","other":"edDaokTJd1Q"}, "filmPoster": {"ko":"lostward/media/gameplay-poster-ko.jpg","other":"lostward/media/gameplay-poster-en.jpg"}, "hl": {"ko": "assets/lostward/hl-ko-", "other": "assets/lostward/hl-en-"}, "novel": "assets/works/lostward-novel.webp", "story": {"ko": "/lostward/story/#sample", "other": "/lostward/en/story/#sample"}}},
         {"id": "ai", "group": "domain", "name": "AI · 인프라", "vision": "지능을, 손안에.", "lede": "인식과 추론이 기기 안에서 일어납니다. 연결이 끊겨도 생각은 멈추지 않고, 당신의 말과 사진은 당신 곁에 남습니다.", "image": "assets/areas/ai.webp"},
         {"id": "solo", "group": "domain", "lead": true, "name": "AI 1인 기업 플랫폼", "vision": "한 사람의 회사를, 여럿이 일하듯.", "lede": "크리에이티브랩은 대표 한 사람과 여러 AI가 역할을 나눠 일합니다. 일을 나누고, 실행 전에 승인받고, 기록하고, 검증하는 이 운영 체계를 다른 작은 회사도 쓸 수 있는 모습으로 준비하고 있습니다.", "image": "assets/areas/solo.webp", "video": {"src": "assets/areas/solo-intro.mp4", "poster": "assets/areas/solo-intro-poster.jpg", "ratio": "16 / 9", "caption": "area_intro_video", "track": {"src": "assets/areas/solo-intro-en.vtt", "lang": "en", "label": "English"}}},
         {"id": "platform", "group": "domain", "name": "플랫폼 · 서비스", "vision": "보이지 않는 곳까지, 단단하게.", "lede": "사람과 사람, 조직 안의 일을 잇는 바탕. 화면 뒤의 구조까지 같은 기준으로 다듬습니다.", "image": "assets/areas/platform.webp"},
@@ -1565,7 +1571,10 @@ function getDefaultProjects() {
           icon: 'assets/icons/certcoach.png', links: {'appstore':'https://apps.apple.com/app/id6847916918'} },
         { id: 96, title: '루나사이클', category: 'health', status: '출시',
           summary: '생리 주기와 그날의 몸 상태를 한 화면에서 짧게 기록하는 앱. 유량·통증·기분·증상·메모를 남기면 내 평균 주기로 다음 생리와 배란 예상일을 계산해 달력에 색과 기호로 함께 보여 줍니다. 회원가입 없이 기록은 기기 안에만 저장되고, PIN 잠금과 앱 전환 화면 가림, 내용이 드러나지 않는 알림 문구, CSV 내보내기를 갖췄습니다. 예상일은 통계적 추정이며 의료·피임·임신 계획 용도가 아닙니다.',
-          icon: 'assets/icons/lunacycle.png', links: {'appstore':'https://apps.apple.com/app/id6847916803'} }
+          icon: 'assets/icons/lunacycle.png', links: {'appstore':'https://apps.apple.com/app/id6847916803'} },
+        { id: 97, title: 'Lostward', category: 'game', status: '출시',
+          summary: '움직이기만 하면 자동으로 공격하는 생존 액션 게임. 레벨이 오를 때마다 카드를 골라 기술을 키우고, 60층 탑과 보스 러시, 균열 시간 도전 같은 여러 모드에 도전합니다. 자체 제작 캐릭터 64종을 모으고, 60분을 버티면 군주와 엔딩이 기다립니다.',
+          icon: 'assets/icons/lostward.png', links: {'appstore':'https://apps.apple.com/app/id6846908481'} }
     ];
 }
 
