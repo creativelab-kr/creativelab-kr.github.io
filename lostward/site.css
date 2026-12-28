@@ -342,6 +342,8 @@ body.t-game {
 /* 유튜브 플레이 영상(누르기 전에는 그림만, 누르면 youtube-nocookie 재생기) */
 .yt { position: relative; display: block; width: 100%; aspect-ratio: 1280 / 576; overflow: hidden; border-radius: clamp(12px, 2vw, 22px); background: #0d1222; }
 .yt img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* 1.0.1 영상은 16:9 — 재생할 때만 칸을 맞춘다 */
+.yt:has(iframe) { aspect-ratio: 16 / 9; }
 .yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .yt-btn { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; background: rgba(13, 18, 34, .72); color: #fff; transition: transform .2s ease, background .2s ease; }
 .yt-btn svg { width: 34px; height: 34px; margin-left: 4px; }
