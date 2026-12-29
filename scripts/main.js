@@ -552,15 +552,15 @@ function lostwardTile(soft) {
                     ${site ? `<a class="tile-link" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
                 </p>
             </div>
-            <div class="ftile-media ftile-media-wide">${c.game.theme ? `<div class="ftile-films">
+            <div class="ftile-media ftile-media-wide"><img src="${encodeURI(c.game.loopPoster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                ${c.game.theme ? `<div class="ftile-films">
                 <figure><div class="ftile-film lw-film">${filmLink(c.game.theme.yt, t('lw_theme'), themeLoop(c.game, c.game.theme.loop))}
                     <button type="button" class="lw-toggle" data-film-toggle aria-label="${escapeHtml(t('lw_pause'))}"></button></div>
                     <figcaption>${escapeHtml(t('lw_theme'))}</figcaption></figure>
                 ${c.game.yt ? `<figure><div class="ftile-film lw-film">${filmLink(state.lang === 'ko' ? c.game.yt.ko : c.game.yt.other, t('lw_video'),
                     `<img src="${encodeURI(state.lang === 'ko' ? c.game.filmPoster.ko : c.game.filmPoster.other)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`)}</div>
                     <figcaption>${escapeHtml(t('lw_video'))}</figcaption></figure>` : ''}
-                </div>`
-                : `<img src="${encodeURI(c.game.loopPoster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`}</div>
+                </div>` : ''}</div>
         </article>`;
 }
 
@@ -743,9 +743,9 @@ function renderLineup() {
 function areaTile(category) {
     const names = worksOf(category.id).slice(0, 2).map(w => escapeHtml(w.name));
     return `<a class="atile" href="#/c/${encodeURIComponent(category.id)}">
-        <span class="atile-media">${category.game && category.game.theme ? themeLoop(category.game, category.game.theme.loopSmall) : `<img src="${encodeURI(category.image)}"
+        <span class="atile-media"><img src="${encodeURI(category.image)}"
             srcset="${variant(category.image, 720)} 720w, ${encodeURI(category.image)} 1440w" sizes="(max-width: 767px) 300px, 380px" alt="" width="1440" height="900"
-            loading="lazy" decoding="async">`}</span>
+            loading="lazy" decoding="async"></span>
         <span class="atile-copy">
             <span class="atile-name">${escapeHtml(category.name)}</span>
             <span class="atile-vision">${escapeHtml(category.vision)}</span>
@@ -988,7 +988,7 @@ function setupAreaParallax() {
     const apply = () => {
         queued = false;
         const vh = window.innerHeight;
-        document.querySelectorAll('.atile-media img, .atile-media video, .area-hero img').forEach((img) => {
+        document.querySelectorAll('.atile-media img, .area-hero img').forEach((img) => {
             const r = img.parentElement.getBoundingClientRect();
             if (r.bottom < 0 || r.top > vh) return;
             const t = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));

@@ -18,8 +18,7 @@
       "theme": {
         "yt": "5KsXLEua6j8",
         "loop": "assets/lostward/theme-loop.mp4",
-        "loopSmall": "assets/lostward/theme-loop-360.mp4",
-        "poster": "assets/lostward/theme-poster.webp"
+            "poster": "assets/lostward/theme-poster.webp"
       },
       "film": {
         "ko": "lostward/media/gameplay-ko.mp4",
