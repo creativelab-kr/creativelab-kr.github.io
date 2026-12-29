@@ -224,6 +224,7 @@ async function initializeApp() {
     setupReveal();
     setupRing();
     setupAreaParallax();
+    setupFilmLoops();
 }
 
 /**
@@ -551,9 +552,48 @@ function lostwardTile(soft) {
                     ${site ? `<a class="tile-link" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
                 </p>
             </div>
-            <div class="ftile-media ftile-media-wide"><img src="${encodeURI(c.game.loopPoster)}" alt=""
-                width="1280" height="720" loading="lazy" decoding="async"></div>
+            <div class="ftile-media ftile-media-wide">${c.game.theme ? `<div class="ftile-film lw-film">${themeLink(c.game, themeLoop(c.game, c.game.theme.loop))}
+                <button type="button" class="lw-toggle" data-film-toggle aria-label="${escapeHtml(t('lw_pause'))}"></button></div>`
+                : `<img src="${encodeURI(c.game.loopPoster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`}</div>
         </article>`;
+}
+
+/** 주제가 영상의 소리 없는 짧은 반복 장면(12/29 대표님 "하단에서 lostward 이미지 -> 동영상으로"). 화면에 들어올 때만 받아서 재생한다. */
+function themeLoop(g, src) {
+    return `<video class="film-loop" muted loop playsinline preload="none" poster="${encodeURI(g.theme.poster)}" data-src="${encodeURI(src)}" width="1280" height="720" aria-hidden="true" tabindex="-1"></video>`;
+}
+
+/** 누르면 그 자리에서 소리 있는 주제가 전체 영상(YouTube)이 나온다. */
+function themeLink(g, inner) {
+    const label = escapeHtml(t('lw_theme'));
+    return `<a class="yt" href="https://www.youtube.com/watch?v=${encodeURI(g.theme.yt)}" data-yt="${escapeHtml(g.theme.yt)}" data-title="${label}" aria-label="${label} (YouTube)" target="_blank" rel="noopener">${inner}<span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></a>`;
+}
+
+/** 보일 때만 재생, 벗어나면 멈춤. 움직임 줄이기·데이터 절약이면 첫 장면 그림만 두고 단추로 재생한다. */
+function setupFilmLoops() {
+    const loops = Array.from(document.querySelectorAll('video.film-loop'));
+    const toggle = document.querySelector('[data-film-toggle]');
+    if (!loops.length || !('IntersectionObserver' in window)) return;
+    let off = window.matchMedia('(prefers-reduced-motion: reduce)').matches || Boolean(navigator.connection && navigator.connection.saveData);
+    const seen = new Set();
+    const apply = (v) => {
+        if (off || !seen.has(v)) { v.pause(); return; }
+        if (!v.src) v.src = v.dataset.src;
+        v.muted = true;
+        v.play().catch(() => {});
+    };
+    const show = () => {
+        if (!toggle) return;
+        toggle.innerHTML = off ? svg('<path d="M8 5.5v13l11-6.5z"/>', 16) : svg('<path d="M9 6v12M15 6v12"/>', 16);
+        toggle.setAttribute('aria-label', t(off ? 'lw_play' : 'lw_pause'));
+    };
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+        if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target);
+        apply(e.target);
+    }), { threshold: 0.25 });
+    loops.forEach((v) => io.observe(v));
+    if (toggle) toggle.addEventListener('click', () => { off = !off; loops.forEach(apply); show(); });
+    show();
 }
 
 /** 캐러셀 카드 하나. 화면 사진이 있으면 폰 틀, 없으면 앱 아이콘을 크게. */
@@ -697,9 +737,9 @@ function renderLineup() {
 function areaTile(category) {
     const names = worksOf(category.id).slice(0, 2).map(w => escapeHtml(w.name));
     return `<a class="atile" href="#/c/${encodeURIComponent(category.id)}">
-        <span class="atile-media"><img src="${encodeURI(category.image)}"
+        <span class="atile-media">${category.game && category.game.theme ? themeLoop(category.game, category.game.theme.loopSmall) : `<img src="${encodeURI(category.image)}"
             srcset="${variant(category.image, 720)} 720w, ${encodeURI(category.image)} 1440w" sizes="(max-width: 767px) 300px, 380px" alt="" width="1440" height="900"
-            loading="lazy" decoding="async"></span>
+            loading="lazy" decoding="async">`}</span>
         <span class="atile-copy">
             <span class="atile-name">${escapeHtml(category.name)}</span>
             <span class="atile-vision">${escapeHtml(category.vision)}</span>
@@ -942,7 +982,7 @@ function setupAreaParallax() {
     const apply = () => {
         queued = false;
         const vh = window.innerHeight;
-        document.querySelectorAll('.atile-media img, .area-hero img').forEach((img) => {
+        document.querySelectorAll('.atile-media img, .atile-media video, .area-hero img').forEach((img) => {
             const r = img.parentElement.getBoundingClientRect();
             if (r.bottom < 0 || r.top > vh) return;
             const t = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
@@ -1064,6 +1104,11 @@ function gamePage(category) {
                 </div>
                 <div class="lw-cards" tabindex="0">${hl}</div>
             </section>
+            ${g.theme ? `<section class="lw-sec lw-film" id="lwTheme" aria-labelledby="lwThemeH">
+                <h2 class="lw-h" id="lwThemeH">${escapeHtml(t('lw_theme_h'))}</h2>
+                <p class="lw-sub">${escapeHtml(t('lw_theme_s'))}</p>
+                <div class="ftile-film">${themeLink(g, `<img src="${encodeURI(g.theme.poster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`)}</div>
+            </section>` : ''}
             <section class="lw-sec lw-film" id="lwFilm" aria-labelledby="lwFilmH">
                 <h2 class="lw-h" id="lwFilmH">${escapeHtml(t('lw_film_h'))}</h2>
                 <p class="lw-sub">${escapeHtml(t('lw_film_s'))}</p>

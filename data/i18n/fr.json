@@ -114,7 +114,10 @@
   "lw_story_link": "Lire le début (en coréen)",
   "lw_teaser": "Teaser · 10 secondes",
   "lw_sound_on": "Activer le son",
-  "lw_sound_off": "Couper le son"
+  "lw_sound_off": "Couper le son",
+  "lw_theme": "Film du thème musical",
+  "lw_theme_h": "Le thème musical, en images.",
+  "lw_theme_s": "Cinq voyageurs descendent sous la ville où se rassemblent les choses perdues. Chanté en coréen. Images et chanson créées avec des outils d’IA ; ce ne sont pas des images du jeu."
  },
  "projects": {
   "1": {

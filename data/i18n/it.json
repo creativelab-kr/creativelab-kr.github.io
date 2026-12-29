@@ -114,7 +114,10 @@
   "lw_story_link": "Leggi l’inizio (in coreano)",
   "lw_teaser": "Teaser · 10 secondi",
   "lw_sound_on": "Attiva audio",
-  "lw_sound_off": "Disattiva audio"
+  "lw_sound_off": "Disattiva audio",
+  "lw_theme": "Video della sigla",
+  "lw_theme_h": "La sigla, in un filmato.",
+  "lw_theme_s": "Cinque viaggiatori scendono sotto la città dove si raccolgono le cose perdute. Cantata in coreano. Immagini e canzone create con strumenti di IA; non sono riprese di gioco."
  },
  "projects": {
   "1": {

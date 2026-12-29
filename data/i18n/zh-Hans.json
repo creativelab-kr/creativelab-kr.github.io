@@ -114,7 +114,10 @@
   "lw_story_link": "试读序章（韩文）",
   "lw_teaser": "预告片 · 10 秒",
   "lw_sound_on": "打开声音",
-  "lw_sound_off": "关闭声音"
+  "lw_sound_off": "关闭声音",
+  "lw_theme": "主题曲影片",
+  "lw_theme_h": "主题曲，化为影像。",
+  "lw_theme_s": "五个人走向失物汇聚之镇的地下。歌曲为韩语演唱。画面与歌曲由 AI 工具制作，并非实际游戏画面。"
  },
  "projects": {
   "1": {

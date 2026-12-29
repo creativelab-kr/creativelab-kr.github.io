@@ -114,7 +114,10 @@
   "lw_story_link": "試讀序章（韓文）",
   "lw_teaser": "預告片 · 10 秒",
   "lw_sound_on": "開啟聲音",
-  "lw_sound_off": "關閉聲音"
+  "lw_sound_off": "關閉聲音",
+  "lw_theme": "主題曲影片",
+  "lw_theme_h": "主題曲，化為影像。",
+  "lw_theme_s": "五個人走向失物匯聚之鎮的地底。歌曲以韓語演唱。畫面與歌曲由 AI 工具製作，並非實際遊戲畫面。"
  },
  "projects": {
   "1": {

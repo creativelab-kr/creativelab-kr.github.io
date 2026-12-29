@@ -114,7 +114,10 @@
   "lw_story_link": "Leer el comienzo (en coreano)",
   "lw_teaser": "Tráiler · 10 segundos",
   "lw_sound_on": "Activar sonido",
-  "lw_sound_off": "Desactivar sonido"
+  "lw_sound_off": "Desactivar sonido",
+  "lw_theme": "Vídeo del tema musical",
+  "lw_theme_h": "El tema musical, en imágenes.",
+  "lw_theme_s": "Cinco viajeros descienden bajo el pueblo donde se reúnen las cosas perdidas. Cantado en coreano. Imágenes y canción creadas con herramientas de IA; no son escenas del juego."
  },
  "projects": {
   "1": {

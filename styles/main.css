@@ -628,14 +628,14 @@ a { color: inherit; text-decoration: none; }
 }
 @media (hover: hover) {
     .atile:hover { box-shadow: 0 16px 40px rgba(0, 0, 0, .09); transform: translateY(-3px); }
-    .atile:hover .atile-media img { scale: 1.035; }
+    .atile:hover .atile-media img, .atile:hover .atile-media video { scale: 1.035; }
 }
 .atile-media {
     display: block;
     aspect-ratio: 16 / 10;
     overflow: hidden;
 }
-.atile-media img, .area-hero img {
+.atile-media img, .atile-media video, .area-hero img {
     width: 100%; height: 100%;
     object-fit: cover;
     /* 시차로 몇 픽셀 움직여도 가장자리가 드러나지 않게 조금 키워 두고, 아래는 바탕으로 녹인다. */
@@ -1190,3 +1190,13 @@ html:not([lang="ko"]) .footer-cafe, html:not([lang="ko"]) .shop-cafe { display: 
 .lw-film .yt:hover .yt-btn, .lw-film .yt:focus-visible .yt-btn { transform: scale(1.06); background: rgba(13, 18, 34, .88); }
 .lw-film .yt:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .lw-film .yt-btn { transition: none; } }
+
+/* ---------- Lostward 주제가 영상(12/29) ---------- */
+.ftile-film { position: relative; width: min(100%, 960px); margin-inline: auto; }
+.lw-sec .ftile-film { width: 100%; }
+.ftile-film .yt { aspect-ratio: 16 / 9; }
+.ftile-media .ftile-film .yt { margin-top: 0; }
+.ftile-film .yt video { display: block; margin: 0; border-radius: 0; aspect-ratio: auto; width: 100%; height: 100%; object-fit: cover; }
+.ftile-film .lw-toggle { color: #ece5d5; position: absolute; right: 12px; bottom: 12px; }
+.ftile-film:has(iframe) .lw-toggle { display: none; }
+.atile-media video { display: block; background: #0d1222; }

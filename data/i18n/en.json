@@ -114,7 +114,10 @@
   "lw_story_link": "Read the opening",
   "lw_teaser": "Teaser · 10 seconds",
   "lw_sound_on": "Turn sound on",
-  "lw_sound_off": "Turn sound off"
+  "lw_sound_off": "Turn sound off",
+  "lw_theme": "Theme song film",
+  "lw_theme_h": "The theme song, on film.",
+  "lw_theme_s": "Five travelers head down beneath the town where lost things gather. Sung in Korean. Visuals and song made with AI tools; not gameplay footage."
  },
  "projects": {
   "1": {
