@@ -552,8 +552,14 @@ function lostwardTile(soft) {
                     ${site ? `<a class="tile-link" href="${site}">${escapeHtml(t('lw_site'))} ${ICONS.chevronSmall}</a>` : ''}
                 </p>
             </div>
-            <div class="ftile-media ftile-media-wide">${c.game.theme ? `<div class="ftile-film lw-film">${themeLink(c.game, themeLoop(c.game, c.game.theme.loop))}
-                <button type="button" class="lw-toggle" data-film-toggle aria-label="${escapeHtml(t('lw_pause'))}"></button></div>`
+            <div class="ftile-media ftile-media-wide">${c.game.theme ? `<div class="ftile-films">
+                <figure><div class="ftile-film lw-film">${filmLink(c.game.theme.yt, t('lw_theme'), themeLoop(c.game, c.game.theme.loop))}
+                    <button type="button" class="lw-toggle" data-film-toggle aria-label="${escapeHtml(t('lw_pause'))}"></button></div>
+                    <figcaption>${escapeHtml(t('lw_theme'))}</figcaption></figure>
+                ${c.game.yt ? `<figure><div class="ftile-film lw-film">${filmLink(state.lang === 'ko' ? c.game.yt.ko : c.game.yt.other, t('lw_video'),
+                    `<img src="${encodeURI(state.lang === 'ko' ? c.game.filmPoster.ko : c.game.filmPoster.other)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`)}</div>
+                    <figcaption>${escapeHtml(t('lw_video'))}</figcaption></figure>` : ''}
+                </div>`
                 : `<img src="${encodeURI(c.game.loopPoster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`}</div>
         </article>`;
 }
@@ -563,10 +569,10 @@ function themeLoop(g, src) {
     return `<video class="film-loop" muted loop playsinline preload="none" poster="${encodeURI(g.theme.poster)}" data-src="${encodeURI(src)}" width="1280" height="720" aria-hidden="true" tabindex="-1"></video>`;
 }
 
-/** 누르면 그 자리에서 소리 있는 주제가 전체 영상(YouTube)이 나온다. */
-function themeLink(g, inner) {
-    const label = escapeHtml(t('lw_theme'));
-    return `<a class="yt" href="https://www.youtube.com/watch?v=${encodeURI(g.theme.yt)}" data-yt="${escapeHtml(g.theme.yt)}" data-title="${label}" aria-label="${label} (YouTube)" target="_blank" rel="noopener">${inner}<span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></a>`;
+/** 누르면 그 자리에서 소리 있는 전체 영상(YouTube)이 나온다. */
+function filmLink(id, name, inner) {
+    const label = escapeHtml(name);
+    return `<a class="yt" href="https://www.youtube.com/watch?v=${encodeURI(id)}" data-yt="${escapeHtml(id)}" data-title="${label}" aria-label="${label} (YouTube)" target="_blank" rel="noopener">${inner}<span class="yt-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></a>`;
 }
 
 /** 보일 때만 재생, 벗어나면 멈춤. 움직임 줄이기·데이터 절약이면 첫 장면 그림만 두고 단추로 재생한다. */
@@ -1107,7 +1113,7 @@ function gamePage(category) {
             ${g.theme ? `<section class="lw-sec lw-film" id="lwTheme" aria-labelledby="lwThemeH">
                 <h2 class="lw-h" id="lwThemeH">${escapeHtml(t('lw_theme_h'))}</h2>
                 <p class="lw-sub">${escapeHtml(t('lw_theme_s'))}</p>
-                <div class="ftile-film">${themeLink(g, `<img src="${encodeURI(g.theme.poster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`)}</div>
+                <div class="ftile-film">${filmLink(g.theme.yt, t('lw_theme'), `<img src="${encodeURI(g.theme.poster)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`)}</div>
             </section>` : ''}
             <section class="lw-sec lw-film" id="lwFilm" aria-labelledby="lwFilmH">
                 <h2 class="lw-h" id="lwFilmH">${escapeHtml(t('lw_film_h'))}</h2>
