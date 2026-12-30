@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘의 분실물 · Lostward</title>
+<meta name="description" content="잃어버린 것이 흘러드는 마을 Lostward의 짧은 이야기 여덟 편. 이 페이지에서 끝까지 읽을 수 있어요.">
+<meta property="og:title" content="오늘의 분실물 · Lostward">
+<meta property="og:description" content="잃어버린 것이 흘러드는 마을 Lostward의 짧은 이야기 여덟 편. 이 페이지에서 끝까지 읽을 수 있어요.">
+<meta property="og:image" content="https://creativelabai.kr/lostward/img/cover.jpg">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../img/lw-icon.png?v=bc42abd9e1">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="../"><img src="../img/lw-icon.png?v=bc42abd9e1" alt="" width="28" height="28">Lostward</a>
+  <nav aria-label="menu"><a href="../notice/">공지사항</a><a href="../story/">이야기</a><a href="../game/">게임</a><a class="lang" href="../en/story/" lang="en">English</a><button type="button" class="bgm" aria-pressed="false" data-src="../media/theme.mp3" data-on="음악 켜기" data-off="음악 끄기" title="Lostward 주제가 · 2분 59초"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>음악 켜기</span></button></nav>
+</header>
+<main id="top">
+  <section class="block first">
+    <p class="eyebrow">이야기 · 외전 · Lostward</p>
+    <h1 class="h2">오늘의 분실물</h1>
+    <p class="body">마을 아래에서 올라온 잃어버린 물건이 매일 하나씩 주인을 찾는다. 1권 「문 아래의 발소리」 뒤의 이야기 여덟 편을 여기서 끝까지 읽을 수 있어요.</p>
+    <p class="note">1권의 결말이 조금씩 나와요. 1권을 먼저 읽고 싶다면 <a href="../read/">서장과 1장</a>부터 보세요.</p>
+    <ol class="rd-list">
+      <li><a href="1/"><span class="n">1</span><strong>다음 주엔 꼭</strong><span>받는 사람 칸이 물에 씻긴 엽서 한 장. 기다린 사람을 찾는다고 하니 온 마을이 줄을 선다.</span></a></li>
+      <li><a href="2/"><span class="n">2</span><strong>이끼 한 줌</strong><span>관리소 바닥에 난 초록 발자국. 조금씩, 문 쪽으로 걸어가고 있다.</span></a></li>
+      <li><a href="3/"><span class="n">3</span><strong>말랑이가 따라온 날</strong><span>돌려보내려 할수록 따라오는 말랑이 한 마리. 누가 언제 못 운 눈물일까.</span></a></li>
+      <li><a href="4/"><span class="n">4</span><strong>왼쪽 양말</strong><span>왼쪽 양말 한 짝. 그러면 오른쪽을 신은 사람도 어딘가에 있다.</span></a></li>
+      <li><a href="5/"><span class="n">5</span><strong>기름 한 병</strong><span>이틀 늦은 약속. 기다리던 자물쇠가 빈 병을 들고 찾아왔다.</span></a></li>
+      <li><a href="6/"><span class="n">6</span><strong>노래 반 소절</strong><span>병에 담긴 노래의 뚜껑이 열렸다. 온 마을이 사흘째 같은 데서 멈춘다.</span></a></li>
+      <li><a href="7/"><span class="n">7</span><strong>두 주인의 나침반</strong><span>나침반 하나에 주인이 둘. 빌린 사람과 빌려준 사람, 누구에게 돌려줄까.</span></a></li>
+      <li><a href="8/"><span class="n">8</span><strong>한나의 밥그릇</strong><span>늘 비뚤어지는 숟가락 하나. 예순 해 만에 그 까닭을 안다.</span></a></li>
+    </ol>
+    <p class="note">글과 그림은 크리에이티브랩이 생성형 AI 도구를 써서 만들고, 여러 차례 읽고 고쳐 다듬었어요.</p>
+  </section>
+</main>
+<footer class="foot">
+  <p><a class="mail" href="#" data-u="creativelab.choi" data-d="gmail.com">메일로 문의하기</a> · <a href="https://creativelab-lee.github.io/lostward-privacy/">개인정보처리방침</a></p>
+  <p>© 크리에이티브랩 · <a href="https://creativelabai.kr/">크리에이티브랩 홈페이지</a></p>
+</footer>
+<script>document.querySelectorAll('a.mail').forEach(function(a){a.href='mailto:'+a.dataset.u+'@'+a.dataset.d;});</script>
+<script>(function(){var b=document.querySelector('.bgm');if(!b)return;var K='lw-bgm',a=new Audio(b.dataset.src),off=false,st=0;
+a.loop=true;a.volume=.35;a.preload='auto';
+try{off=localStorage.getItem(K)==='off'}catch(e){}try{st=parseFloat(sessionStorage.getItem(K))||0}catch(e){}
+if(st)a.addEventListener('loadedmetadata',function(){try{a.currentTime=st%(a.duration||1e9)}catch(e){}},{once:true});
+function ui(){var on=!a.paused;b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('span').textContent=on?b.dataset.off:b.dataset.on}
+function play(){var p=a.play();if(p)p.catch(ui)}
+a.addEventListener('play',ui);a.addEventListener('pause',ui);
+b.addEventListener('click',function(){if(a.paused){off=false;try{localStorage.removeItem(K)}catch(e){}play()}else{off=true;try{localStorage.setItem(K,'off')}catch(e){}a.pause()}});
+function first(e){if(e.target.closest&&e.target.closest('.bgm,video,.yt,.lw-toggle,[data-lw-watch]'))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!off&&a.paused)play()}
+if(!off){play();document.addEventListener('pointerdown',first,true);document.addEventListener('keydown',first,true)}
+var held=false;function chk(){var loud=[].some.call(document.querySelectorAll('video'),function(v){return !v.paused&&!v.muted});if(loud){if(!a.paused){held=true;a.pause()}}else if(held&&!off){held=false;play()}}
+document.querySelectorAll('video').forEach(function(v){['play','pause','volumechange','ended'].forEach(function(n){v.addEventListener(n,chk)})});
+document.addEventListener('lw-yt',function(){held=false;if(!a.paused)a.pause()});
+addEventListener('pagehide',function(){try{sessionStorage.setItem(K,String(a.currentTime||0))}catch(e){}});ui()})();</script><script>document.addEventListener('click',function(e){var y=e.target.closest&&e.target.closest('a.yt[data-yt]');if(!y)return;e.preventDefault();
+var d=document.createElement('div');d.className='yt on';var f=document.createElement('iframe');
+f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(y.dataset.yt)+'?autoplay=1&rel=0&playsinline=1';f.title=y.dataset.title||'';
+f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+d.appendChild(f);y.replaceWith(d);document.dispatchEvent(new Event('lw-yt'))});</script>
+</body>
+</html>
