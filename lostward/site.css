@@ -330,6 +330,11 @@ body.t-game {
 .lw-eyebrow { margin: 0 0 8px; font-size: 14px; font-weight: 600; color: var(--accent); }
 .lw-story p:not(.lw-eyebrow):not(.links) { margin: 12px 0 0; line-height: 1.6; color: var(--ink-2); }
 .lw-story .links { margin-top: 18px; }
+.lw-steps { margin: clamp(20px, 3vw, 28px) 0 0; padding-left: 1.4em; max-width: 40em; font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+.lw-steps li + li { margin-top: 10px; }
+.lw-steps b { color: var(--ink); font-weight: 600; }
+.lw-actions-start { justify-content: flex-start; }
+.lw-fine { margin: 20px 0 0; max-width: 44em; font-size: 15px; line-height: 1.6; color: var(--ink-2); }
 #news .notices { margin-left: 0; }
 #news .links { margin-top: 18px; }
 .lw-close { padding: clamp(40px, 6vw, 72px) var(--gutter); border-radius: var(--radius); background: var(--card); text-align: center; }
