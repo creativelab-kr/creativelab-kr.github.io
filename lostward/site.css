@@ -358,3 +358,21 @@ body.t-game {
 .cm-pages img { width: 100%; border-radius: clamp(6px, 1.2vw, 12px); background: var(--card); }
 .cm-end .cta { justify-content: center; }
 @media (max-width: 640px) { .cm-ep { padding-inline: 8px; } }
+
+/* 글 읽기 쪽(서장·1장, 외전) */
+.rd .sample + .sample { margin-top: clamp(40px, 7vw, 80px); }
+.rd .sample { scroll-margin-top: 80px; }
+.rd .sample .eyebrow { text-align: center; font-family: var(--sans); font-size: 15px; text-indent: 0; }
+.rd .sample h1.h3 { font-family: var(--serif); text-align: center; margin-bottom: 1.2em; }
+.rd .sample h2.h3 { font-family: var(--serif); text-align: center; margin-bottom: 1em; }
+.rd-art { margin: 0 auto 28px; max-width: 420px; }
+.rd-art img { width: 100%; height: auto; border-radius: 12px; }
+.sample hr { border: 0; text-align: center; margin: 2em 0; }
+.sample hr::before { content: "· · ·"; color: var(--ink-2); letter-spacing: .4em; }
+.sample p.ledger { text-indent: 0; margin-top: 2em; padding-top: 1.2em; border-top: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 22%, transparent); font-size: 17px; }
+.rd-list { list-style: none; padding: 0; margin: 28px 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.rd-list a { display: grid; align-content: start; grid-template-columns: auto 1fr; gap: 4px 14px; height: 100%; box-sizing: border-box; padding: 20px 22px; background: var(--card); border-radius: var(--radius); color: inherit; text-decoration: none; }
+.rd-list .n { font-family: var(--serif); font-size: 26px; line-height: 1.2; color: var(--ink-2); grid-row: span 2; }
+.rd-list strong { font-family: var(--serif); font-size: 21px; }
+.rd-list a span:last-child { color: var(--ink-2); font-size: 17px; line-height: 1.55; }
+.rd-list a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
