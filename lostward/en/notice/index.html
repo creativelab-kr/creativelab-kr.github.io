@@ -17,19 +17,29 @@
   <a class="brand" href="../../en/"><img src="../../img/lw-icon.png?v=bc42abd9e1" alt="" width="28" height="28">Lostward</a>
   <nav aria-label="menu"><a href="../../en/notice/" aria-current="page">Notices</a><a href="../../en/story/">Story</a><a href="../../en/game/">Game</a><a class="lang" href="../../notice/" lang="ko">한국어</a><button type="button" class="bgm" aria-pressed="false" data-src="../../media/theme.mp3" data-on="Music on" data-off="Music off" title="Lostward theme song · 2:59"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg><span>Music on</span></button></nav>
 </header>
-<main id="top">
+<main id="top" class="board">
   <section class="block first">
-    <p class="eyebrow">Notices</p>
-    <h1 class="h2">Notices</h1>
-    <p class="body">News and updates from Lostward.</p>
+    <h1 class="h2">News &amp; help</h1>
+    <p class="body">Read the latest news, find quick answers, and tell us what you think.</p>
+    <ul class="jump"><li><a href="#news">News</a></li><li><a href="#faq">Questions</a></li><li><a href="#ask">Send feedback</a></li></ul>
+  </section>
+  <section class="block"><h2 id="news">News</h2>
     <div class="notices"><details class="notice" open><summary><time datetime="2026-12-28">2026.12.28</time><span>Lostward is out on the App Store</span></summary><p>Lostward, a survival action game where you attack automatically as you move, is now available on iPhone.</p><p>Pick a card at every level-up to grow your skills, and take on modes such as the 60-floor tower and boss rush. Last 60 minutes and the lord and the ending await.</p><p><a class="more" href="https://apps.apple.com/app/id6846908481" target="_blank" rel="noopener">Get it on the App Store<span class="sr">(new window)</span></a></p></details><details class="notice"><summary><time datetime="2026-12-14">2026.12.14</time><span>The Lostward website is open</span></summary><p>Welcome to Lostward, the story of a town where lost travelers arrive.</p><p>Find news under Notices, the novel under Story, and the survival action game under Game.</p></details></div>
+  </section>
+  <section class="block"><h2 id="faq">Questions</h2>
+    <div class="notices"><details class="notice"><summary><span>Where can I play?</span></summary><p>On iPhone, get it on the App Store. The Android version is in closed testing, so only people who signed up as testers can install it.</p></details><details class="notice"><summary><span>Do I need an account?</span></summary><p>No. Just start playing. Your progress is saved only on your device.</p></details><details class="notice"><summary><span>Can I move my progress to another device?</span></summary><p>Create a save code in Settings and paste it on the other device. Deleting the app also deletes the progress on that device, so make a save code first.</p></details><details class="notice"><summary><span>Which languages are supported?</span></summary><p>English, Korean, Simplified Chinese and Traditional Chinese.</p></details><details class="notice"><summary><span>The text is too small.</span></summary><p>You can change the text size in Settings.</p></details></div>
+  </section>
+  <section class="block"><h2 id="ask">Send feedback</h2>
+    <p class="body">Tell us about bugs, rough edges, or things you wish for. This opens your mail app, and your message is not made public. Answers that help everyone are posted in News.</p>
+    <div class="asks"><a class="mail ask" href="#" data-u="creativelab.choi" data-d="gmail.com" data-q="subject=%5BLostward%5D%20Bug%20report&amp;body=Device%20and%20version%3A%0AWhen%20and%20on%20which%20screen%3A%0AWhat%20happened%3A%0A"><b>Report a bug</b><span>Tell us when it happened and which screen you were on, so we can find it faster.</span></a><a class="mail ask" href="#" data-u="creativelab.choi" data-d="gmail.com" data-q="subject=%5BLostward%5D%20Feedback"><b>Share an idea</b><span>Difficulty, sound, text: tell us what you would change.</span></a></div>
+    
   </section>
 </main>
 <footer class="foot">
   <p><a class="mail" href="#" data-u="creativelab.choi" data-d="gmail.com">Contact us by email</a> · <a href="https://creativelab-lee.github.io/lostward-privacy/">Privacy policy</a></p>
   <p>© creativelab · <a href="https://creativelabai.kr/">creativelab website</a></p>
 </footer>
-<script>document.querySelectorAll('a.mail').forEach(function(a){a.href='mailto:'+a.dataset.u+'@'+a.dataset.d;});</script>
+<script>document.querySelectorAll('a.mail').forEach(function(a){a.href='mailto:'+a.dataset.u+'@'+a.dataset.d+(a.dataset.q?'?'+a.dataset.q:'');});</script>
 <script>(function(){var b=document.querySelector('.bgm');if(!b)return;var K='lw-bgm',a=new Audio(b.dataset.src),off=false,st=0;
 a.loop=true;a.volume=.35;a.preload='auto';
 try{off=localStorage.getItem(K)==='off'}catch(e){}try{st=parseFloat(sessionStorage.getItem(K))||0}catch(e){}
